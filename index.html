@@ -1682,6 +1682,11 @@ setTimeout(function(){
     </div>
   </div>
 
+  <!-- Live voice mode (real ElevenLabs agent) -->
+  <div style="padding:10px 20px 2px;display:flex;justify-content:center;background:var(--bg);flex-shrink:0;">
+    <button onclick="openKeenLive()" style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(180deg,#FD8A5B 0%,#FC652E 48%,#EC5620 100%);box-shadow:0 4px 0 #BF4418,0 8px 14px rgba(252,101,46,.34),inset 0 1px 0 rgba(255,255,255,.5);color:#0B2F5E;border:none;border-radius:50px;padding:10px 20px;font-size:13px;font-weight:700;font-family:'Jost',sans-serif;cursor:pointer;touch-action:manipulation;">🎙️ Hablar en vivo con Keen</button>
+  </div>
+
   <!-- Vale avatar + message -->
   <div style="flex:1;display:flex;flex-direction:column;padding:20px;overflow:hidden;">
 
@@ -1736,6 +1741,16 @@ setTimeout(function(){
     </div>
 
   </div>
+</div>
+
+<!-- ══ Live voice overlay: real-time conversation with Keen (ElevenLabs agent) ══ -->
+<div id="keenLive" style="display:none;position:fixed;inset:0;z-index:9999;flex-direction:column;align-items:center;justify-content:flex-start;background:linear-gradient(160deg,#01539D 0%,#0B2F5E 55%,#071F45 100%);padding:max(44px,env(safe-area-inset-top)) 22px max(24px,env(safe-area-inset-bottom));">
+  <button onclick="closeKeenLive()" aria-label="Close" style="position:absolute;top:max(44px,env(safe-area-inset-top));right:18px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.14);border:none;color:#fff;font-size:18px;cursor:pointer;">✕</button>
+  <div class="keen-face" role="img" aria-label="Keen" style="width:84px;height:84px;border-radius:50%;margin-top:6px;box-shadow:0 0 0 3px rgba(255,255,255,.22),0 10px 24px rgba(0,0,0,.35);"></div>
+  <div style="font-family:'Jost',sans-serif;font-size:22px;font-weight:800;color:#fff;margin-top:14px;">Keen <span style="color:#FC652E;">Live</span></div>
+  <div style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.55);margin-top:4px;">Think in English · Speak in English</div>
+  <div id="keenLiveMount" style="margin-top:26px;width:100%;display:flex;justify-content:center;flex:1;align-items:center;"></div>
+  <div id="keenLiveNote" style="font-family:'Jost',sans-serif;font-size:12px;color:rgba(255,255,255,.6);text-align:center;line-height:1.5;max-width:300px;"></div>
 </div>
 
 <div id="verbConv" class="sb hidden">
@@ -3961,6 +3976,44 @@ async function fcShowSummary() {
   }
 
   speakText("Great job! You completed the conversation practice.");
+}
+
+// ══ Live voice conversation with Keen (ElevenLabs Conversational AI) ══
+const KEEN_AGENT_ID = 'agent_0401m9xxte3behmazmqe6rpbnmf2';
+let keenLiveLoaded = false;
+
+function openKeenLive(){
+  try{ stopMic(); }catch(e){}
+  try{ if(window.speechSynthesis) speechSynthesis.cancel(); }catch(e){}
+  const ov = document.getElementById('keenLive');
+  const mount = document.getElementById('keenLiveMount');
+  const note = document.getElementById('keenLiveNote');
+  ov.style.display = 'flex';
+
+  // Inject the ElevenLabs widget once
+  if(!mount.querySelector('elevenlabs-convai')){
+    const el = document.createElement('elevenlabs-convai');
+    el.setAttribute('agent-id', KEEN_AGENT_ID);
+    mount.appendChild(el);
+  }
+  if(!keenLiveLoaded){
+    keenLiveLoaded = true;
+    const s = document.createElement('script');
+    s.src = 'https://unpkg.com/@elevenlabs/convai-widget-embed';
+    s.async = true; s.type = 'text/javascript';
+    s.onerror = ()=>{ note.textContent = 'No se pudo cargar el modo de voz. Revisa tu conexión e inténtalo de nuevo.'; };
+    document.body.appendChild(s);
+    note.textContent = 'Toca el botón para empezar a hablar. Keen te escucha y responde en voz.';
+    setTimeout(()=>{ if(note) note.textContent=''; }, 6000);
+  }
+}
+
+function closeKeenLive(){
+  const ov = document.getElementById('keenLive');
+  if(ov) ov.style.display = 'none';
+  // End any active conversation by removing the widget instance
+  const mount = document.getElementById('keenLiveMount');
+  if(mount) mount.innerHTML = '';
 }
 
 
