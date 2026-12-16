@@ -1267,6 +1267,14 @@ setTimeout(function(){
     <div class="whead">Think.<br><span class="g">Speak.</span><br><span class="o">English.</span></div>
     <div class="wdesc"><strong>No translation.</strong> Your brain connects directly in English.</div>
     <button class="btnpri" onclick="showLessons()">Start lessons ↗</button>
+    <button onclick="startValeConvo()" ontouchstart="startValeConvo()" style="width:100%;display:flex;align-items:center;gap:14px;background:linear-gradient(180deg,#1a6cbd 0%,#01539D 52%,#013f78 100%);box-shadow:0 5px 0 #012f5b,0 10px 18px rgba(1,83,157,.4),inset 0 1px 0 rgba(255,255,255,.28);border:none;border-radius:22px;padding:14px 16px;margin-bottom:16px;cursor:pointer;text-align:left;font-family:'Jost',sans-serif;touch-action:manipulation;">
+      <div class="keen-face" role="img" aria-label="Keen" style="width:46px;height:46px;border-radius:50%;flex-shrink:0;box-shadow:0 0 0 2px rgba(255,255,255,.3);"></div>
+      <div style="flex:1;">
+        <div style="font-size:15px;font-weight:800;color:#fff;line-height:1.2;">Practica hablando con Keen</div>
+        <div style="font-size:11px;color:rgba(255,255,255,.72);font-family:'DM Mono',monospace;letter-spacing:.5px;margin-top:3px;">Conversación y voz en vivo</div>
+      </div>
+      <span style="font-size:22px;flex-shrink:0;">🎙️</span>
+    </button>
     <div class="wstats">
       <div class="ws"><span class="v" id="statWords">0</span><span class="l">Words</span></div>
       <div class="ws"><span class="v" id="statLessons">0</span><span class="l">Lessons</span></div>
@@ -3779,7 +3787,12 @@ let fcCurrentLesson = null;
 function startValeConvo() {
   fcRound = 0;
   fcAnswers = [];
-  fcCurrentLesson = curLesson;
+  // Fallback topic when opened from Home with no active lesson,
+  // so question generation never hangs on an empty lesson.
+  var _fallback = (typeof LESSONS!=='undefined' && LESSONS.length)
+    ? (LESSONS.find(function(l){return l.id===(typeof getFirstUnlocked==='function'?getFirstUnlocked():LESSONS[0].id);}) || LESSONS[0])
+    : null;
+  fcCurrentLesson = curLesson || _fallback;
   showScreen('freeConv');
   fcReset();
   fcGenerateQuestions();
