@@ -1221,16 +1221,23 @@ setTimeout(function(){
 
 <!-- VALE INTRO — primera vez post-código -->
 <div id="valeIntro" class="sb hidden">
-  <div class="vi-inner" style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;padding:36px 28px max(26px,env(safe-area-inset-bottom));text-align:center;">
-    <div class="keen-stage" role="img" aria-label="Keen"><div class="keen-figure"></div></div>
-    <div class="vi-name" style="font-family:'Jost',sans-serif;font-size:46px;font-weight:800;color:#fff;letter-spacing:-1.5px;margin:18px 0 2px;">I'm <span style="color:var(--ac)">Keen</span></div>
-    <div class="vi-role" style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:rgba(252,101,46,.65);margin-bottom:18px;">AI ENGLISH TEACHER</div>
-    <div style="background:rgba(255,255,255,.07);border:1px solid rgba(252,101,46,.18);border-radius:18px 18px 18px 4px;padding:16px 20px;max-width:300px;width:100%;position:relative;">
-      <p id="valeText" style="font-size:15px;color:rgba(255,255,255,.85);line-height:1.7;margin:0;letter-spacing:.1px;"></p>
+  <div style="display:flex;flex-direction:column;height:100%;background:linear-gradient(165deg,#01539D 0%,#0B2F5E 54%,#071F45 100%);padding:max(40px,env(safe-area-inset-top)) 26px max(28px,env(safe-area-inset-bottom));">
+    <!-- top bar -->
+    <div style="display:flex;align-items:center;flex-shrink:0;">
+      <button onclick="goHome()" ontouchstart="goHome()" aria-label="Volver" style="background:rgba(255,255,255,.12);border:none;color:#fff;width:38px;height:38px;border-radius:50%;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;touch-action:manipulation;">←</button>
     </div>
-    <button class="vi-btn" id="valeBtn" onclick="goFromVale()" ontouchstart="goFromVale()" style="margin-top:18px;max-width:300px;">
-      Let's start! →
-    </button>
+    <!-- hero -->
+    <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:0;">
+      <div class="keen-stage" role="img" aria-label="Keen" style="width:188px;height:338px;"><div class="keen-figure"></div></div>
+      <div style="font-family:'Jost',sans-serif;font-size:54px;font-weight:800;color:#fff;letter-spacing:-2px;margin-top:4px;line-height:1;">Keen</div>
+      <div style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:rgba(252,101,46,.78);margin-top:11px;">Tu maestra de inglés con IA</div>
+      <p style="font-size:15px;color:rgba(255,255,255,.72);line-height:1.65;max-width:290px;margin:16px 0 0;">Practica hablando conmigo: yo pregunto, tú respondes y te ayudo a mejorar — <span style="color:#fff;font-weight:600;">think in English</span>.</p>
+    </div>
+    <!-- actions -->
+    <div style="flex-shrink:0;display:flex;flex-direction:column;gap:12px;">
+      <button onclick="startValeConvo()" ontouchstart="startValeConvo()" style="width:100%;display:flex;align-items:center;justify-content:center;gap:10px;background:#fff;color:#0B2F5E;border:none;border-radius:50px;padding:17px;font-size:16px;font-weight:800;font-family:'Jost',sans-serif;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.3);touch-action:manipulation;">Practicar conversación <span style="font-size:18px;">→</span></button>
+      <button onclick="openKeenLive()" ontouchstart="openKeenLive()" style="width:100%;display:flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(180deg,#FD8A5B 0%,#FC652E 48%,#EC5620 100%);color:#0B2F5E;border:none;border-radius:50px;padding:16px;font-size:15px;font-weight:800;font-family:'Jost',sans-serif;cursor:pointer;box-shadow:0 6px 0 #BF4418,0 10px 18px rgba(252,101,46,.4),inset 0 1px 0 rgba(255,255,255,.5);touch-action:manipulation;">🎙️ Hablar en vivo</button>
+    </div>
   </div>
 </div>
 
@@ -1267,7 +1274,7 @@ setTimeout(function(){
     <div class="whead">Think.<br><span class="g">Speak.</span><br><span class="o">English.</span></div>
     <div class="wdesc"><strong>No translation.</strong> Your brain connects directly in English.</div>
     <button class="btnpri" onclick="showLessons()">Start lessons ↗</button>
-    <button onclick="startValeConvo()" ontouchstart="startValeConvo()" style="width:100%;display:flex;align-items:center;gap:14px;background:linear-gradient(180deg,#1a6cbd 0%,#01539D 52%,#013f78 100%);box-shadow:0 5px 0 #012f5b,0 10px 18px rgba(1,83,157,.4),inset 0 1px 0 rgba(255,255,255,.28);border:none;border-radius:22px;padding:14px 16px;margin-bottom:16px;cursor:pointer;text-align:left;font-family:'Jost',sans-serif;touch-action:manipulation;">
+    <button onclick="openKeenLobby()" ontouchstart="openKeenLobby()" style="width:100%;display:flex;align-items:center;gap:14px;background:linear-gradient(180deg,#1a6cbd 0%,#01539D 52%,#013f78 100%);box-shadow:0 5px 0 #012f5b,0 10px 18px rgba(1,83,157,.4),inset 0 1px 0 rgba(255,255,255,.28);border:none;border-radius:22px;padding:14px 16px;margin-bottom:16px;cursor:pointer;text-align:left;font-family:'Jost',sans-serif;touch-action:manipulation;">
       <div class="keen-face" role="img" aria-label="Keen" style="width:46px;height:46px;border-radius:50%;flex-shrink:0;box-shadow:0 0 0 2px rgba(255,255,255,.3);"></div>
       <div style="flex:1;">
         <div style="font-size:15px;font-weight:800;color:#fff;line-height:1.2;">Practica hablando con Keen</div>
@@ -1677,55 +1684,55 @@ setTimeout(function(){
 <!-- ══ VALE FREE CONVERSATION ══════════════════════════ -->
 <div id="freeConv" class="sb hidden">
   <!-- Header -->
-  <div style="padding:max(52px,env(safe-area-inset-top)) 20px 14px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0;background:var(--bg);border-bottom:1px solid var(--border);">
-    <button onclick="exitFreeConvo()" style="background:#e0e0e0;border:1.5px solid rgba(0,0,0,.12);color:#1a1a1a;padding:7px 16px;border-radius:20px;font-size:12px;cursor:pointer;font-family:'Jost',sans-serif;font-weight:600;">← Exit</button>
+  <div style="padding:max(48px,env(safe-area-inset-top)) 20px 14px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0;background:linear-gradient(180deg,#01539D 0%,#0B2F5E 100%);">
+    <button onclick="exitFreeConvo()" style="background:rgba(255,255,255,.14);border:none;color:#fff;padding:8px 16px;border-radius:20px;font-size:12px;cursor:pointer;font-family:'Jost',sans-serif;font-weight:600;touch-action:manipulation;">← Salir</button>
     <div style="text-align:center;">
-      <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(0,0,0,.4);">Free Conversation</div>
-      <div id="fcRoundLabel" style="font-family:'Jost',sans-serif;font-size:13px;font-weight:700;color:#0B2F5E;">with Keen</div>
+      <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.5);">Role Play</div>
+      <div id="fcRoundLabel" style="font-family:'Jost',sans-serif;font-size:13px;font-weight:700;color:#fff;">with Keen</div>
     </div>
     <div id="fcDots" style="display:flex;gap:5px;">
-      <div id="fcDot0" style="width:8px;height:8px;border-radius:50%;background:rgba(0,0,0,.15);transition:background .3s;"></div>
-      <div id="fcDot1" style="width:8px;height:8px;border-radius:50%;background:rgba(0,0,0,.15);transition:background .3s;"></div>
-      <div id="fcDot2" style="width:8px;height:8px;border-radius:50%;background:rgba(0,0,0,.15);transition:background .3s;"></div>
+      <div id="fcDot0" style="width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.22);transition:background .3s;"></div>
+      <div id="fcDot1" style="width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.22);transition:background .3s;"></div>
+      <div id="fcDot2" style="width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.22);transition:background .3s;"></div>
     </div>
   </div>
 
   <!-- Live voice mode (real ElevenLabs agent) -->
-  <div style="padding:10px 20px 2px;display:flex;justify-content:center;background:var(--bg);flex-shrink:0;">
+  <div style="padding:14px 20px 4px;display:flex;justify-content:center;background:#0B2F5E;flex-shrink:0;">
     <button onclick="openKeenLive()" style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(180deg,#FD8A5B 0%,#FC652E 48%,#EC5620 100%);box-shadow:0 4px 0 #BF4418,0 8px 14px rgba(252,101,46,.34),inset 0 1px 0 rgba(255,255,255,.5);color:#0B2F5E;border:none;border-radius:50px;padding:10px 20px;font-size:13px;font-weight:700;font-family:'Jost',sans-serif;cursor:pointer;touch-action:manipulation;">🎙️ Hablar en vivo con Keen</button>
   </div>
 
-  <!-- Vale avatar + message -->
-  <div style="flex:1;display:flex;flex-direction:column;padding:20px;overflow:hidden;">
+  <!-- Conversation body -->
+  <div style="flex:1;display:flex;flex-direction:column;padding:24px 20px;overflow:hidden;background:linear-gradient(180deg,#0B2F5E 0%,#071F45 100%);">
 
-    <!-- Vale bubble -->
-    <div style="display:flex;align-items:flex-start;gap:12px;margin-bottom:20px;">
-      <div class="keen-face" role="img" aria-label="Keen" style="width:44px;height:44px;border-radius:50%;flex-shrink:0;box-shadow:0 0 0 2px rgba(1,83,157,.22);"></div>
+    <!-- Keen bubble -->
+    <div style="display:flex;align-items:flex-start;gap:12px;margin-bottom:22px;">
+      <div class="keen-face" role="img" aria-label="Keen" style="width:44px;height:44px;border-radius:50%;flex-shrink:0;box-shadow:0 0 0 2px rgba(255,255,255,.22);"></div>
       <div style="flex:1;">
-        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(0,0,0,.4);margin-bottom:6px;">Keen</div>
-        <div id="fcValeMsg" style="background:#fff;border:1.5px solid rgba(0,0,0,.1);border-radius:0 16px 16px 16px;padding:14px 16px;font-size:15px;color:#0B2F5E;line-height:1.6;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-          <div style="display:flex;gap:4px;align-items:center;"><div style="width:6px;height:6px;border-radius:50%;background:#aaa;animation:typing 1.2s ease-in-out infinite;"></div><div style="width:6px;height:6px;border-radius:50%;background:#aaa;animation:typing 1.2s ease-in-out .2s infinite;"></div><div style="width:6px;height:6px;border-radius:50%;background:#aaa;animation:typing 1.2s ease-in-out .4s infinite;"></div></div>
+        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:6px;">Keen</div>
+        <div id="fcValeMsg" style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:0 16px 16px 16px;padding:14px 16px;font-size:15px;color:#fff;line-height:1.6;">
+          <div style="display:flex;gap:4px;align-items:center;"><div style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55);animation:typing 1.2s ease-in-out infinite;"></div><div style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55);animation:typing 1.2s ease-in-out .2s infinite;"></div><div style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55);animation:typing 1.2s ease-in-out .4s infinite;"></div></div>
         </div>
       </div>
     </div>
 
     <!-- Student response area -->
-    <div id="fcStudentArea" style="display:none;margin-bottom:16px;">
+    <div id="fcStudentArea" style="display:none;margin-bottom:18px;">
       <div style="display:flex;align-items:flex-start;gap:12px;justify-content:flex-end;">
         <div style="flex:1;text-align:right;">
-          <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(0,0,0,.4);margin-bottom:6px;">You</div>
-          <div id="fcStudentMsg" style="display:inline-block;background:#01539D;color:#fff;border-radius:16px 0 16px 16px;padding:14px 16px;font-size:15px;line-height:1.6;max-width:85%;text-align:left;"></div>
+          <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:6px;">You</div>
+          <div id="fcStudentMsg" style="display:inline-block;background:linear-gradient(180deg,#FD8A5B 0%,#FC652E 100%);color:#0B2F5E;font-weight:600;border-radius:16px 0 16px 16px;padding:14px 16px;font-size:15px;line-height:1.6;max-width:85%;text-align:left;"></div>
         </div>
-        <div style="width:44px;height:44px;border-radius:50%;background:var(--ac);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:20px;">🧑</div>
+        <div style="width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:20px;">🧑</div>
       </div>
     </div>
 
-    <!-- Vale feedback -->
+    <!-- Keen feedback -->
     <div id="fcFeedbackArea" style="display:none;margin-bottom:16px;">
       <div style="display:flex;align-items:flex-start;gap:12px;">
-        <div class="keen-face" role="img" aria-label="Keen" style="width:44px;height:44px;border-radius:50%;flex-shrink:0;box-shadow:0 0 0 2px rgba(1,83,157,.22);"></div>
+        <div class="keen-face" role="img" aria-label="Keen" style="width:44px;height:44px;border-radius:50%;flex-shrink:0;box-shadow:0 0 0 2px rgba(255,255,255,.22);"></div>
         <div style="flex:1;">
-          <div id="fcFeedbackMsg" style="background:#fff;border:1.5px solid rgba(0,0,0,.1);border-radius:0 16px 16px 16px;padding:14px 16px;font-size:14px;color:#0B2F5E;line-height:1.6;box-shadow:0 2px 8px rgba(0,0,0,.06);"></div>
+          <div id="fcFeedbackMsg" style="background:rgba(252,101,46,.12);border:1px solid rgba(252,101,46,.28);border-radius:0 16px 16px 16px;padding:14px 16px;font-size:14px;color:#fff;line-height:1.6;"></div>
         </div>
       </div>
     </div>
@@ -1733,19 +1740,19 @@ setTimeout(function(){
     <div style="flex:1;"></div>
 
     <!-- Mic + controls -->
-    <div id="fcMicArea" style="display:flex;flex-direction:column;align-items:center;gap:12px;padding-bottom:max(20px,env(safe-area-inset-bottom));">
-      <div id="fcHint" style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(0,0,0,.35);">Press to speak</div>
-      <button id="fcMic" onclick="fcRecord()" style="width:80px;height:80px;border-radius:50%;background:radial-gradient(circle at 35% 28%,#3a86d0 0%,#01539D 55%,#013f78 100%);border:none;color:#fff;font-size:32px;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 0 #012f5b,0 12px 22px rgba(1,83,157,.42),inset 0 2px 4px rgba(255,255,255,.28);transition:all .15s;touch-action:manipulation;">🎤</button>
+    <div id="fcMicArea" style="display:flex;flex-direction:column;align-items:center;gap:14px;padding-bottom:max(20px,env(safe-area-inset-bottom));">
+      <div id="fcHint" style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.45);">Press to speak</div>
+      <button id="fcMic" onclick="fcRecord()" style="width:82px;height:82px;border-radius:50%;background:radial-gradient(circle at 35% 28%,#FD8A5B 0%,#FC652E 55%,#EC5620 100%);border:none;color:#0B2F5E;font-size:32px;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 0 #BF4418,0 12px 26px rgba(252,101,46,.5),inset 0 2px 4px rgba(255,255,255,.4);transition:all .15s;touch-action:manipulation;">🎤</button>
       <div id="fcWave" class="wv hidden"></div>
     </div>
 
     <!-- Final feedback screen -->
     <div id="fcFinalArea" style="display:none;flex-direction:column;gap:12px;padding-bottom:max(20px,env(safe-area-inset-bottom));">
-      <div style="background:#fff;border:1.5px solid rgba(0,0,0,.1);border-radius:20px;padding:20px;box-shadow:0 2px 8px rgba(0,0,0,.06);">
-        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(0,0,0,.4);margin-bottom:10px;">🎙️ Session Summary</div>
-        <div id="fcSummary" style="font-size:14px;color:#0B2F5E;line-height:1.7;"></div>
+      <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:20px;">
+        <div style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:rgba(252,101,46,.8);margin-bottom:10px;">🎙️ Session Summary</div>
+        <div id="fcSummary" style="font-size:14px;color:#fff;line-height:1.7;"></div>
       </div>
-      <button onclick="exitFreeConvo()" style="width:100%;background:linear-gradient(180deg,#1a6cbd 0%,#01539D 52%,#013f78 100%);box-shadow:0 5px 0 #012f5b,0 10px 18px rgba(1,83,157,.4),inset 0 1px 0 rgba(255,255,255,.28);color:#fff;border:none;border-radius:50px;padding:16px;font-size:15px;font-weight:700;font-family:'Jost',sans-serif;cursor:pointer;">Done ✓</button>
+      <button onclick="exitFreeConvo()" style="width:100%;background:#fff;color:#0B2F5E;box-shadow:0 8px 20px rgba(0,0,0,.28);border:none;border-radius:50px;padding:16px;font-size:15px;font-weight:800;font-family:'Jost',sans-serif;cursor:pointer;touch-action:manipulation;">Done ✓</button>
     </div>
 
   </div>
@@ -1865,7 +1872,7 @@ function showScreen(id){
       else{el.classList.add('hidden');el.style.display='none';}
     });
   }
-  const nav=document.getElementById('bnav');if(id==='ob'||id==='splash'||id==='verbConv'||id==='verbDetail'||id==='verbQuiz'){nav.classList.remove('on');return;}nav.classList.add('on');['home','lessons','progress','verbs'].forEach(n=>document.getElementById('nav-'+n)?.classList.remove('active'));if(id==='welcome')document.getElementById('nav-home')?.classList.add('active');if(id==='ll'||id==='learn')document.getElementById('nav-lessons')?.classList.add('active');if(id==='prog'||id==='aif'||id==='celeb')document.getElementById('nav-progress')?.classList.add('active');
+  const nav=document.getElementById('bnav');if(id==='ob'||id==='splash'||id==='valeIntro'||id==='freeConv'||id==='verbConv'||id==='verbDetail'||id==='verbQuiz'){nav.classList.remove('on');return;}nav.classList.add('on');['home','lessons','progress','verbs'].forEach(n=>document.getElementById('nav-'+n)?.classList.remove('active'));if(id==='welcome')document.getElementById('nav-home')?.classList.add('active');if(id==='ll'||id==='learn')document.getElementById('nav-lessons')?.classList.add('active');if(id==='prog'||id==='aif'||id==='celeb')document.getElementById('nav-progress')?.classList.add('active');
   if(id==='verbs'||id==='verbConv'||id==='verbPractice'||id==='verbDetail'||id==='verbQuiz')document.getElementById('nav-verbs')?.classList.add('active');}
 function goHome(){stopMic();showScreen('welcome');updateHome();}
 function goLessons(){stopMic();showLessons();}
@@ -3798,9 +3805,13 @@ function startValeConvo() {
   fcGenerateQuestions();
 }
 
+function openKeenLobby() {
+  if(typeof stopMic === 'function') stopMic();
+  showScreen('valeIntro');
+}
+
 function exitFreeConvo() {
-  showScreen('welcome');
-  updateHome();
+  showScreen('valeIntro');
 }
 
 function fcReset() {
@@ -3858,7 +3869,7 @@ function fcShowQuestion(idx) {
   // Update dots
   for(let i=0;i<3;i++){
     const dot = document.getElementById('fcDot'+i);
-    if(dot) dot.style.background = i < idx ? '#007700' : i === idx ? '#0B2F5E' : 'rgba(0,0,0,.15)';
+    if(dot) dot.style.background = i < idx ? '#4ADE80' : i === idx ? '#FC652E' : 'rgba(255,255,255,.22)';
   }
 
   document.getElementById('fcRoundLabel').textContent = 'Question ' + (idx+1) + ' of 3';
