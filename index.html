@@ -1282,6 +1282,15 @@ setTimeout(function(){
       </div>
       <span style="font-size:22px;flex-shrink:0;">🎙️</span>
     </button>
+    <!-- NIVEL II — acceso (se desbloquea al terminar Nivel I) -->
+    <button id="lvl2Card" onclick="openLevel2()" ontouchstart="openLevel2()" style="width:100%;display:flex;align-items:center;gap:14px;background:linear-gradient(180deg,#143a66 0%,#0B2F5E 55%,#071f45 100%);box-shadow:0 5px 0 #05152f,0 10px 18px rgba(11,47,94,.4),inset 0 1px 0 rgba(255,255,255,.18);border:none;border-radius:22px;padding:14px 16px;margin-bottom:16px;cursor:pointer;text-align:left;font-family:'Jost',sans-serif;touch-action:manipulation;">
+      <div style="width:46px;height:46px;border-radius:14px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:22px;background:rgba(252,101,46,.18);box-shadow:inset 0 0 0 1px rgba(252,101,46,.4);">📘</div>
+      <div style="flex:1;">
+        <div style="font-size:15px;font-weight:800;color:#fff;line-height:1.2;">Nivel II</div>
+        <div id="lvl2Sub" style="font-size:11px;color:rgba(255,255,255,.72);font-family:'DM Mono',monospace;letter-spacing:.5px;margin-top:3px;">Comprobando acceso…</div>
+      </div>
+      <span id="lvl2Lock" style="font-size:20px;flex-shrink:0;">🔒</span>
+    </button>
     <div class="wstats">
       <div class="ws"><span class="v" id="statWords">0</span><span class="l">Words</span></div>
       <div class="ws"><span class="v" id="statLessons">0</span><span class="l">Lessons</span></div>
@@ -1308,6 +1317,35 @@ setTimeout(function(){
     <div class="ptrack"><div class="pfill2" id="pgFill" style="width:0%"></div></div>
   </div>
   <div class="llscroll" id="llScroll"></div>
+</div>
+
+<!-- NIVEL II — LISTA DE LECCIONES (dark premium) -->
+<div id="lvl2map" class="sb hidden" style="background:linear-gradient(180deg,#0B2F5E 0%,#071F45 100%);">
+  <div style="display:flex;align-items:center;gap:12px;padding:18px 18px 10px;">
+    <button onclick="goHome()" style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#fff;border-radius:12px;padding:8px 14px;font-family:'Jost',sans-serif;font-weight:700;cursor:pointer;">← Inicio</button>
+    <div style="flex:1;">
+      <div style="font-size:22px;font-weight:800;color:#fff;line-height:1;">Nivel II</div>
+      <div style="font-size:11px;color:rgba(255,255,255,.6);font-family:'DM Mono',monospace;letter-spacing:1px;margin-top:3px;">INTERMEDIATE · GRAMMAR & READING</div>
+    </div>
+  </div>
+  <div id="lvl2List" style="padding:8px 18px 30px;overflow-y:auto;flex:1;"></div>
+</div>
+
+<!-- REPRODUCTOR DE LECCIÓN (Niveles II/III) -->
+<div id="lessonPlay" class="sb hidden" style="background:linear-gradient(180deg,#0B2F5E 0%,#071F45 100%);">
+  <div style="display:flex;align-items:center;gap:12px;padding:16px 18px 8px;border-bottom:1px solid rgba(255,255,255,.08);">
+    <button id="lpBack" style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#fff;border-radius:12px;padding:8px 14px;font-family:'Jost',sans-serif;font-weight:700;cursor:pointer;">← Salir</button>
+    <div style="flex:1;">
+      <div id="lpTitle" style="font-size:18px;font-weight:800;color:#fff;line-height:1.1;">Lesson</div>
+      <div id="lpProgress" style="font-size:11px;color:rgba(255,255,255,.6);font-family:'DM Mono',monospace;letter-spacing:1px;margin-top:2px;">Part 1 / 1</div>
+    </div>
+    <div class="keen-face" role="img" aria-label="Keen" style="width:40px;height:40px;border-radius:50%;flex-shrink:0;box-shadow:0 0 0 2px rgba(252,101,46,.35);"></div>
+  </div>
+  <div id="lpBody" style="padding:18px;overflow-y:auto;flex:1;"></div>
+  <div style="padding:12px 18px 20px;display:flex;gap:10px;border-top:1px solid rgba(255,255,255,.08);">
+    <button id="lpPrev" style="flex:1;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#fff;border-radius:14px;padding:13px;font-family:'Jost',sans-serif;font-weight:700;font-size:15px;cursor:pointer;">← Anterior</button>
+    <button id="lpNext" style="flex:2;background:linear-gradient(180deg,#FD8A5B 0%,#FC652E 100%);border:none;color:#0B2F5E;border-radius:14px;padding:13px;font-family:'Jost',sans-serif;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 4px 0 #c73d10;">Siguiente →</button>
+  </div>
 </div>
 
 <!-- LEARN -->
@@ -1852,7 +1890,7 @@ function obHide(){
   if(ob) ob.style.display='none';
 }
 
-const SCREENS=['freeConv','valeIntro','splash','welcome','ll','learn','aif','celeb','prog','verbs','verbConv','verbPractice','verbDetail','verbQuiz'];
+const SCREENS=['freeConv','valeIntro','splash','welcome','ll','learn','aif','celeb','prog','verbs','verbConv','verbPractice','verbDetail','verbQuiz','lvl2map','lessonPlay'];
 function showScreen(id){
   // Handle ob (outside device) separately
   var obEl=document.getElementById('ob');
@@ -1872,12 +1910,182 @@ function showScreen(id){
       else{el.classList.add('hidden');el.style.display='none';}
     });
   }
-  const nav=document.getElementById('bnav');if(id==='ob'||id==='splash'||id==='valeIntro'||id==='freeConv'||id==='verbConv'||id==='verbDetail'||id==='verbQuiz'){nav.classList.remove('on');return;}nav.classList.add('on');['home','lessons','progress','verbs'].forEach(n=>document.getElementById('nav-'+n)?.classList.remove('active'));if(id==='welcome')document.getElementById('nav-home')?.classList.add('active');if(id==='ll'||id==='learn')document.getElementById('nav-lessons')?.classList.add('active');if(id==='prog'||id==='aif'||id==='celeb')document.getElementById('nav-progress')?.classList.add('active');
+  const nav=document.getElementById('bnav');if(id==='ob'||id==='splash'||id==='valeIntro'||id==='freeConv'||id==='verbConv'||id==='verbDetail'||id==='verbQuiz'||id==='lvl2map'||id==='lessonPlay'){nav.classList.remove('on');return;}nav.classList.add('on');['home','lessons','progress','verbs'].forEach(n=>document.getElementById('nav-'+n)?.classList.remove('active'));if(id==='welcome')document.getElementById('nav-home')?.classList.add('active');if(id==='ll'||id==='learn')document.getElementById('nav-lessons')?.classList.add('active');if(id==='prog'||id==='aif'||id==='celeb')document.getElementById('nav-progress')?.classList.add('active');
   if(id==='verbs'||id==='verbConv'||id==='verbPractice'||id==='verbDetail'||id==='verbQuiz')document.getElementById('nav-verbs')?.classList.add('active');}
 function goHome(){stopMic();showScreen('welcome');updateHome();}
 function goLessons(){stopMic();showLessons();}
 function goProgress(){stopMic();showScreen('prog');renderProgress();}
-function updateHome(){checkStreak();document.getElementById('homeXP').textContent=game.xp||0;document.getElementById('homeStreak').textContent=game.streak||1;document.getElementById('statWords').textContent=doneW();document.getElementById('statLessons').textContent=doneL();const as=avgSc();document.getElementById('statScore').textContent=as>0?as+'%':'—';}
+function updateHome(){checkStreak();document.getElementById('homeXP').textContent=game.xp||0;document.getElementById('homeStreak').textContent=game.streak||1;document.getElementById('statWords').textContent=doneW();document.getElementById('statLessons').textContent=doneL();const as=avgSc();document.getElementById('statScore').textContent=as>0?as+'%':'—';refreshLevel2Card();}
+
+/* ════════════════════════════════════════════════════════════
+   NIVEL II / III — contenido protegido (Supabase vía Netlify fn)
+   El contenido NUNCA vive en este archivo; se pide a la función.
+   ════════════════════════════════════════════════════════════ */
+const CONTENT_FN = '/.netlify/functions/content';
+let _lvl2 = { unlocked:false, lessons:0 };
+
+async function contentCall(payload){
+  const sid = getStudentId();
+  const res = await fetch(CONTENT_FN, {
+    method:'POST', headers:{'Content-Type':'application/json'},
+    body: JSON.stringify(Object.assign({studentId:sid}, payload))
+  });
+  return res.json();
+}
+
+// Actualiza la tarjeta de Nivel II en el inicio (candado / desbloqueado)
+async function refreshLevel2Card(){
+  const sub = document.getElementById('lvl2Sub');
+  const lock = document.getElementById('lvl2Lock');
+  if(!sub) return;
+  try{
+    const st = await contentCall({action:'status'});
+    if(st && st.levels && st.levels[2]){
+      _lvl2.unlocked = !!st.levels[2].unlocked;
+      _lvl2.lessons  = st.levels[2].lessons||0;
+      if(_lvl2.unlocked){
+        sub.textContent = _lvl2.lessons + (_lvl2.lessons===1?' lección disponible':' lecciones disponibles');
+        lock.textContent = '→';
+      } else {
+        const d = st.level1Done||0, t = st.level1Total||35;
+        sub.textContent = 'Termina Nivel I para abrir  ·  '+d+'/'+t;
+        lock.textContent = '🔒';
+      }
+    } else { sub.textContent='Disponible pronto'; lock.textContent='🔒'; }
+  }catch(e){ sub.textContent='Disponible pronto'; lock.textContent='🔒'; }
+}
+
+async function openLevel2(){
+  if(!_lvl2.unlocked){
+    // Admin siempre entra; alumno ve el candado
+    const sid = getStudentId();
+    if(sid!=='ADMI'){ alert('El Nivel II se abre al terminar el Nivel I. ¡Sigue practicando! 💪'); return; }
+  }
+  showScreen('lvl2map');
+  const box = document.getElementById('lvl2List');
+  box.innerHTML = '<div style="color:rgba(255,255,255,.6);text-align:center;padding:40px 0;font-family:\'DM Mono\',monospace;">Cargando…</div>';
+  try{
+    const data = await contentCall({action:'list', level:2});
+    if(data.locked){ box.innerHTML='<div style="color:rgba(255,255,255,.7);text-align:center;padding:40px 0;">🔒 Termina el Nivel I primero.</div>'; return; }
+    const list = data.lessons||[];
+    if(!list.length){ box.innerHTML='<div style="color:rgba(255,255,255,.7);text-align:center;padding:40px 0;">Pronto cargaremos las lecciones.</div>'; return; }
+    box.innerHTML = list.map(l=>`
+      <button onclick="openLesson(2,${l.lesson_no})" ontouchstart="openLesson(2,${l.lesson_no})" style="width:100%;display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px;margin-bottom:12px;cursor:pointer;text-align:left;font-family:'Jost',sans-serif;">
+        <div style="width:40px;height:40px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:${l.done?'#0B2F5E':'#fff'};background:${l.done?'#FC652E':'rgba(252,101,46,.18)'};box-shadow:${l.done?'none':'inset 0 0 0 1px rgba(252,101,46,.4)'};">${l.done?'✓':l.lesson_no}</div>
+        <div style="flex:1;">
+          <div style="font-size:16px;font-weight:800;color:#fff;line-height:1.2;">Lesson ${l.lesson_no}</div>
+          <div style="font-size:12px;color:rgba(255,255,255,.65);margin-top:2px;">${l.title||''}</div>
+        </div>
+        <span style="font-size:18px;color:rgba(255,255,255,.4);">›</span>
+      </button>`).join('');
+  }catch(e){ box.innerHTML='<div style="color:rgba(255,255,255,.7);text-align:center;padding:40px 0;">No se pudo cargar. Revisa tu conexión.</div>'; }
+}
+
+/* ── Reproductor de lección ── */
+let _lp = { data:null, idx:0, level:2, no:1 };
+
+async function openLesson(level, no){
+  _lp = { data:null, idx:0, level:level, no:no };
+  showScreen('lessonPlay');
+  const body = document.getElementById('lpBody');
+  body.innerHTML = '<div style="color:rgba(255,255,255,.6);text-align:center;padding:40px 0;font-family:\'DM Mono\',monospace;">Cargando lección…</div>';
+  document.getElementById('lpBack').onclick = ()=>openLevel2();
+  try{
+    const data = (typeof __PILOT_LESSON!=='undefined' && __PILOT_LESSON) ? __PILOT_LESSON
+               : await contentCall({action:'lesson', level:level, lesson_no:no});
+    if(data.locked){ body.innerHTML='<div style="color:rgba(255,255,255,.7);text-align:center;padding:40px 0;">🔒 Nivel bloqueado.</div>'; return; }
+    if(data.error || !data.parts){ body.innerHTML='<div style="color:rgba(255,255,255,.7);text-align:center;padding:40px 0;">'+(data.error||'Lección no disponible')+'</div>'; return; }
+    _lp.data = data;
+    document.getElementById('lpTitle').textContent = 'Lesson '+data.lesson_no+' · '+(data.title||'');
+    renderPart();
+  }catch(e){ body.innerHTML='<div style="color:rgba(255,255,255,.7);text-align:center;padding:40px 0;">No se pudo cargar.</div>'; }
+}
+
+function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+function renderPart(){
+  const d = _lp.data; if(!d) return;
+  const parts = d.parts||[];
+  const p = parts[_lp.idx];
+  const body = document.getElementById('lpBody');
+  document.getElementById('lpProgress').textContent = 'Parte '+(_lp.idx+1)+' / '+parts.length;
+  let html = '';
+  const chip = (t)=>`<div style="display:inline-block;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1.5px;color:#FC652E;background:rgba(252,101,46,.14);border:1px solid rgba(252,101,46,.3);border-radius:999px;padding:4px 10px;margin-bottom:12px;text-transform:uppercase;">${t}</div>`;
+  const spk = (txt)=>`<button onclick="speak('${esc(txt).replace(/'/g,"\\'")}')" style="background:rgba(252,101,46,.9);border:none;border-radius:10px;width:34px;height:34px;flex-shrink:0;cursor:pointer;color:#0B2F5E;font-size:15px;">🔊</button>`;
+
+  if(p.title) html += `<div style="font-size:20px;font-weight:800;color:#fff;margin-bottom:4px;">${esc(p.title)}</div>`;
+  if(p.subtitle) html += `<div style="font-size:12px;color:rgba(255,255,255,.55);font-family:'DM Mono',monospace;margin-bottom:14px;">${esc(p.subtitle)}</div>`;
+
+  if(p.type==='dialogue'){
+    html += chip('Listen & Repeat');
+    html += (p.lines||[]).map(l=>`
+      <div style="display:flex;gap:10px;align-items:flex-start;margin-bottom:12px;">
+        ${spk(l.t)}
+        <div style="flex:1;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:12px 14px;">
+          <div style="font-size:11px;color:#FC652E;font-weight:800;margin-bottom:3px;">${esc(l.s)}</div>
+          <div style="font-size:16px;color:#fff;line-height:1.4;">${esc(l.t)}</div>
+        </div>
+      </div>`).join('');
+  } else if(p.type==='reading'){
+    html += chip('Reading');
+    html += `<div style="display:flex;gap:10px;align-items:flex-start;">
+        ${spk(p.text)}
+        <div style="flex:1;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:16px;font-size:16px;color:#fff;line-height:1.6;">${esc(p.text)}</div>
+      </div>`;
+  } else if(p.type==='grammar'){
+    html += chip('Observe');
+    if(p.note) html += `<div style="font-size:14px;color:rgba(255,255,255,.8);margin-bottom:14px;line-height:1.5;">${esc(p.note)}</div>`;
+    html += (p.examples||[]).map(ex=>`
+      <div style="display:flex;gap:10px;align-items:center;margin-bottom:10px;">
+        ${spk(ex)}
+        <div style="flex:1;background:rgba(252,101,46,.1);border:1px solid rgba(252,101,46,.25);border-radius:12px;padding:12px 14px;font-size:16px;color:#fff;">${esc(ex)}</div>
+      </div>`).join('');
+  } else if(p.type==='questions'){
+    html += chip('Answer');
+    html += (p.items||[]).map((q,i)=>`
+      <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px;margin-bottom:10px;">
+        <div style="display:flex;gap:10px;align-items:center;">
+          ${spk(q)}
+          <div style="flex:1;font-size:16px;color:#fff;">${i+1}. ${esc(q)}</div>
+        </div>
+        <input type="text" placeholder="Your answer…" style="width:100%;margin-top:10px;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:10px 12px;color:#fff;font-family:'Jost',sans-serif;font-size:15px;outline:none;">
+      </div>`).join('');
+  } else if(p.type==='make_sentences'){
+    html += chip('Make your own');
+    if(p.note) html += `<div style="font-size:14px;color:rgba(255,255,255,.8);margin-bottom:12px;line-height:1.5;">${esc(p.note)}</div>`;
+    if(p.bank && p.bank.length){
+      html += `<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">`+
+        p.bank.map(b=>`<span onclick="speak('${esc(b).replace(/'/g,"\\'")}')" style="font-size:13px;color:#fff;background:rgba(252,101,46,.14);border:1px solid rgba(252,101,46,.3);border-radius:999px;padding:6px 12px;cursor:pointer;">${esc(b)}</span>`).join('')+
+        `</div>`;
+    }
+    html += (p.prompts||[]).map(pr=>`
+      <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:12px 14px;margin-bottom:10px;">
+        <div style="font-size:13px;color:#FC652E;font-weight:700;margin-bottom:8px;">${esc(pr)}</div>
+        <input type="text" placeholder="Write your sentence…" style="width:100%;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:10px 12px;color:#fff;font-family:'Jost',sans-serif;font-size:15px;outline:none;">
+      </div>`).join('');
+  } else {
+    html += `<div style="color:rgba(255,255,255,.7);">${esc(JSON.stringify(p))}</div>`;
+  }
+  body.innerHTML = html;
+  body.scrollTop = 0;
+
+  const prev = document.getElementById('lpPrev');
+  const next = document.getElementById('lpNext');
+  prev.style.visibility = _lp.idx===0 ? 'hidden' : 'visible';
+  prev.onclick = ()=>{ if(_lp.idx>0){ _lp.idx--; renderPart(); } };
+  const last = _lp.idx === parts.length-1;
+  next.textContent = last ? 'Terminar ✓' : 'Siguiente →';
+  next.onclick = ()=>{ if(last){ finishLesson(); } else { _lp.idx++; renderPart(); } };
+}
+
+function finishLesson(){
+  try{
+    done['l'+_lp.level+'_'+_lp.no] = true;
+    if(typeof addXP==='function') addXP(20);
+    if(typeof saveDone==='function') saveDone();
+  }catch(e){}
+  openLevel2();
+}
 
 function showCodeScreen() {
   var cs = document.getElementById('codeScreen');
