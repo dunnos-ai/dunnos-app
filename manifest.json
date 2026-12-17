@@ -4,8 +4,8 @@
   "description": "Learn English with the Direct Progressive Method. Think in English. Speak in English.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0d0d0d",
-  "theme_color": "#0d0d0d",
+  "background_color": "#0B2F5E",
+  "theme_color": "#0B2F5E",
   "orientation": "portrait",
   "lang": "en",
   "icons": [

@@ -1283,7 +1283,7 @@ setTimeout(function(){
       <span style="font-size:22px;flex-shrink:0;">🎙️</span>
     </button>
     <!-- NIVEL II — acceso (se desbloquea al terminar Nivel I) -->
-    <button id="lvl2Card" onclick="openLevel2()" ontouchstart="openLevel2()" style="width:100%;display:flex;align-items:center;gap:14px;background:linear-gradient(180deg,#143a66 0%,#0B2F5E 55%,#071f45 100%);box-shadow:0 5px 0 #05152f,0 10px 18px rgba(11,47,94,.4),inset 0 1px 0 rgba(255,255,255,.18);border:none;border-radius:22px;padding:14px 16px;margin-bottom:16px;cursor:pointer;text-align:left;font-family:'Jost',sans-serif;touch-action:manipulation;">
+    <button type="button" id="lvl2Card" onclick="openLevel2()" style="width:100%;display:flex;align-items:center;gap:14px;background:linear-gradient(180deg,#143a66 0%,#0B2F5E 55%,#071f45 100%);box-shadow:0 5px 0 #05152f,0 10px 18px rgba(11,47,94,.4),inset 0 1px 0 rgba(255,255,255,.18);border:none;border-radius:22px;padding:14px 16px;margin-bottom:16px;cursor:pointer;text-align:left;font-family:'Jost',sans-serif;touch-action:manipulation;-webkit-tap-highlight-color:transparent;">
       <div style="width:46px;height:46px;border-radius:14px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:22px;background:rgba(252,101,46,.18);box-shadow:inset 0 0 0 1px rgba(252,101,46,.4);">📘</div>
       <div style="flex:1;">
         <div style="font-size:15px;font-weight:800;color:#fff;line-height:1.2;">Nivel II</div>
@@ -1328,7 +1328,7 @@ setTimeout(function(){
       <div style="font-size:11px;color:rgba(255,255,255,.6);font-family:'DM Mono',monospace;letter-spacing:1px;margin-top:3px;">INTERMEDIATE · GRAMMAR & READING</div>
     </div>
   </div>
-  <div id="lvl2List" style="padding:8px 18px 30px;overflow-y:auto;flex:1;"></div>
+  <div id="lvl2List" style="padding:8px 18px 30px;overflow-y:auto;-webkit-overflow-scrolling:touch;flex:1;min-height:0;"></div>
 </div>
 
 <!-- REPRODUCTOR DE LECCIÓN (Niveles II/III) -->
@@ -1341,7 +1341,7 @@ setTimeout(function(){
     </div>
     <div class="keen-face" role="img" aria-label="Keen" style="width:40px;height:40px;border-radius:50%;flex-shrink:0;box-shadow:0 0 0 2px rgba(252,101,46,.35);"></div>
   </div>
-  <div id="lpBody" style="padding:18px;overflow-y:auto;flex:1;"></div>
+  <div id="lpBody" style="padding:18px;overflow-y:auto;-webkit-overflow-scrolling:touch;flex:1;min-height:0;"></div>
   <div style="padding:12px 18px 20px;display:flex;gap:10px;border-top:1px solid rgba(255,255,255,.08);">
     <button id="lpPrev" style="flex:1;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#fff;border-radius:14px;padding:13px;font-family:'Jost',sans-serif;font-weight:700;font-size:15px;cursor:pointer;">← Anterior</button>
     <button id="lpNext" style="flex:2;background:linear-gradient(180deg,#FD8A5B 0%,#FC652E 100%);border:none;color:#0B2F5E;border-radius:14px;padding:13px;font-family:'Jost',sans-serif;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 4px 0 #c73d10;">Siguiente →</button>
@@ -1970,7 +1970,7 @@ async function openLevel2(){
     const list = data.lessons||[];
     if(!list.length){ box.innerHTML='<div style="color:rgba(255,255,255,.7);text-align:center;padding:40px 0;">Pronto cargaremos las lecciones.</div>'; return; }
     box.innerHTML = list.map(l=>`
-      <button onclick="openLesson(2,${l.lesson_no})" ontouchstart="openLesson(2,${l.lesson_no})" style="width:100%;display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px;margin-bottom:12px;cursor:pointer;text-align:left;font-family:'Jost',sans-serif;">
+      <button type="button" onclick="openLesson(2,${l.lesson_no})" style="width:100%;display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px;margin-bottom:12px;cursor:pointer;text-align:left;font-family:'Jost',sans-serif;touch-action:manipulation;-webkit-tap-highlight-color:transparent;">
         <div style="width:40px;height:40px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;color:${l.done?'#0B2F5E':'#fff'};background:${l.done?'#FC652E':'rgba(252,101,46,.18)'};box-shadow:${l.done?'none':'inset 0 0 0 1px rgba(252,101,46,.4)'};">${l.done?'✓':l.lesson_no}</div>
         <div style="flex:1;">
           <div style="font-size:16px;font-weight:800;color:#fff;line-height:1.2;">Lesson ${l.lesson_no}</div>
@@ -1991,8 +1991,7 @@ async function openLesson(level, no){
   body.innerHTML = '<div style="color:rgba(255,255,255,.6);text-align:center;padding:40px 0;font-family:\'DM Mono\',monospace;">Cargando lección…</div>';
   document.getElementById('lpBack').onclick = ()=>openLevel2();
   try{
-    const data = (typeof __PILOT_LESSON!=='undefined' && __PILOT_LESSON) ? __PILOT_LESSON
-               : await contentCall({action:'lesson', level:level, lesson_no:no});
+    const data = await contentCall({action:'lesson', level:level, lesson_no:no});
     if(data.locked){ body.innerHTML='<div style="color:rgba(255,255,255,.7);text-align:center;padding:40px 0;">🔒 Nivel bloqueado.</div>'; return; }
     if(data.error || !data.parts){ body.innerHTML='<div style="color:rgba(255,255,255,.7);text-align:center;padding:40px 0;">'+(data.error||'Lección no disponible')+'</div>'; return; }
     _lp.data = data;
@@ -2002,6 +2001,8 @@ async function openLesson(level, no){
 }
 
 function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+// Escapa texto para ir DENTRO de onclick="speak('...')" — maneja \ ' " & < > y saltos de línea.
+function spkArg(s){ return String(s==null?'':s).replace(/\\/g,'\\\\').replace(/'/g,"\\'").replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/[\r\n]+/g,' '); }
 
 function renderPart(){
   const d = _lp.data; if(!d) return;
@@ -2011,7 +2012,7 @@ function renderPart(){
   document.getElementById('lpProgress').textContent = 'Parte '+(_lp.idx+1)+' / '+parts.length;
   let html = '';
   const chip = (t)=>`<div style="display:inline-block;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:1.5px;color:#FC652E;background:rgba(252,101,46,.14);border:1px solid rgba(252,101,46,.3);border-radius:999px;padding:4px 10px;margin-bottom:12px;text-transform:uppercase;">${t}</div>`;
-  const spk = (txt)=>`<button onclick="speak('${esc(txt).replace(/'/g,"\\'")}')" style="background:rgba(252,101,46,.9);border:none;border-radius:10px;width:34px;height:34px;flex-shrink:0;cursor:pointer;color:#0B2F5E;font-size:15px;">🔊</button>`;
+  const spk = (txt)=>`<button type="button" onclick="speak('${spkArg(txt)}')" style="background:rgba(252,101,46,.9);border:none;border-radius:10px;width:34px;height:34px;flex-shrink:0;cursor:pointer;color:#0B2F5E;font-size:15px;touch-action:manipulation;-webkit-tap-highlight-color:transparent;">🔊</button>`;
 
   if(p.title) html += `<div style="font-size:20px;font-weight:800;color:#fff;margin-bottom:4px;">${esc(p.title)}</div>`;
   if(p.subtitle) html += `<div style="font-size:12px;color:rgba(255,255,255,.55);font-family:'DM Mono',monospace;margin-bottom:14px;">${esc(p.subtitle)}</div>`;
@@ -2048,21 +2049,49 @@ function renderPart(){
           ${spk(q)}
           <div style="flex:1;font-size:16px;color:#fff;">${i+1}. ${esc(q)}</div>
         </div>
-        <input type="text" placeholder="Your answer…" style="width:100%;margin-top:10px;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:10px 12px;color:#fff;font-family:'Jost',sans-serif;font-size:15px;outline:none;">
+        <input type="text" placeholder="Your answer…" style="width:100%;margin-top:10px;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:10px 12px;color:#fff;font-family:'Jost',sans-serif;font-size:16px;outline:none;">
       </div>`).join('');
   } else if(p.type==='make_sentences'){
     html += chip('Make your own');
     if(p.note) html += `<div style="font-size:14px;color:rgba(255,255,255,.8);margin-bottom:12px;line-height:1.5;">${esc(p.note)}</div>`;
     if(p.bank && p.bank.length){
       html += `<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">`+
-        p.bank.map(b=>`<span onclick="speak('${esc(b).replace(/'/g,"\\'")}')" style="font-size:13px;color:#fff;background:rgba(252,101,46,.14);border:1px solid rgba(252,101,46,.3);border-radius:999px;padding:6px 12px;cursor:pointer;">${esc(b)}</span>`).join('')+
+        p.bank.map(b=>`<span onclick="speak('${spkArg(b)}')" style="font-size:13px;color:#fff;background:rgba(252,101,46,.14);border:1px solid rgba(252,101,46,.3);border-radius:999px;padding:6px 12px;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;">${esc(b)}</span>`).join('')+
         `</div>`;
     }
     html += (p.prompts||[]).map(pr=>`
       <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:12px 14px;margin-bottom:10px;">
         <div style="font-size:13px;color:#FC652E;font-weight:700;margin-bottom:8px;">${esc(pr)}</div>
-        <input type="text" placeholder="Write your sentence…" style="width:100%;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:10px 12px;color:#fff;font-family:'Jost',sans-serif;font-size:15px;outline:none;">
+        <input type="text" placeholder="Write your sentence…" style="width:100%;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:10px 12px;color:#fff;font-family:'Jost',sans-serif;font-size:16px;outline:none;">
       </div>`).join('');
+  } else if(p.type==='vocab'){
+    html += chip('Vocabulary');
+    if(p.note) html += `<div style="font-size:14px;color:rgba(255,255,255,.8);margin-bottom:12px;line-height:1.5;">${esc(p.note)}</div>`;
+    html += (p.words||[]).map(w=>`
+      <div style="display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:11px 14px;margin-bottom:9px;">
+        ${w.e?`<span style="font-size:24px;flex-shrink:0;">${esc(w.e)}</span>`:spk(w.w)}
+        <div style="flex:1;">
+          <div style="font-size:16px;font-weight:700;color:#fff;line-height:1.2;">${esc(w.w)}</div>
+          ${w.es?`<div style="font-size:13px;color:rgba(255,255,255,.6);margin-top:1px;">${esc(w.es)}</div>`:''}
+        </div>
+        ${w.e?spk(w.w):''}
+      </div>`).join('');
+  } else if(p.type==='fill_blanks'){
+    html += chip('Fill in the blanks');
+    if(p.note) html += `<div style="font-size:14px;color:rgba(255,255,255,.8);margin-bottom:12px;line-height:1.5;">${esc(p.note)}</div>`;
+    html += (p.items||[]).map((it,i)=>{
+      const sentence = (typeof it==='string') ? it : (it.text||it.sentence||'');
+      const ans = (typeof it==='object' && it.answer) ? it.answer : '';
+      const parts2 = esc(sentence).split('___');
+      const line = parts2.length>1
+        ? parts2.join('<span style="display:inline-block;min-width:70px;border-bottom:2px solid #FC652E;margin:0 4px;">&nbsp;</span>')
+        : esc(sentence);
+      return `<div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px;margin-bottom:10px;">
+        <div style="font-size:16px;color:#fff;line-height:1.7;">${i+1}. ${line}</div>
+        <input type="text" placeholder="Your answer…" style="width:100%;margin-top:10px;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:10px 12px;color:#fff;font-family:'Jost',sans-serif;font-size:16px;outline:none;">
+        ${ans?`<button onclick="this.nextElementSibling.style.display='block';this.style.display='none'" style="margin-top:8px;background:none;border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.7);border-radius:8px;padding:5px 10px;font-size:12px;cursor:pointer;">Ver respuesta</button><div style="display:none;margin-top:8px;color:#4ADE80;font-size:14px;font-weight:700;">${esc(ans)}</div>`:''}
+      </div>`;
+    }).join('');
   } else {
     html += `<div style="color:rgba(255,255,255,.7);">${esc(JSON.stringify(p))}</div>`;
   }
