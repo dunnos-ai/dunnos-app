@@ -73,3 +73,15 @@ natural lip sync (A/E/I/O/U, M/B/P closures), natural blinks, broad but precise 
 follow soft arcs, fingers follow with slight delay, feet stay planted. Stable camera with a slow push-in.
 No morphing, no extra fingers, no limb stretching, keep white skin and costume identical every frame.
 ```
+
+## Audiciones de voz (19 dic 2026) — pendientes de elegir
+
+Diseñadas con `eleven_ttv_v4`, español latino neutro, a partir de los perfiles del Prompt Maestro V2 §03.
+Al elegir una por personaje se guarda en la biblioteca y su `voice_id` queda fijo para toda la serie.
+
+| Personaje | Opción 1 | Opción 2 | Opción 3 |
+|---|---|---|---|
+| KEEN (teacher) | `ESUQknrgaW6oWAXJAAVE` | `ZCYlizRg3CXrFv0yIOhf` | `7lGmbXhudhB0hY2hzvRB` |
+| LORRY (teacher) | `ogTlVDiWa2634y020kp2` | `WWoo3cdxDjvcSfTxpouP` | `KI5JLQ2RsrOGXXd3dZT1` |
+| MADDY (student) | `H5yvoKiV99Tqp07ePWpl` | `9TWY66njqQryUcZaLTww` | `UT3jkIjDnD32nsQgZ6xB` |
+| RITTER (student) | `r76Jz192tQRHxGGUQnvq` | `VZLmtYgUd8FKBz7GhlcC` | `nPgWaruw0lcF4Jw0Haxx` |
