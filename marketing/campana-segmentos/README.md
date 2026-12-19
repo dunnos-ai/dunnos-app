@@ -13,9 +13,16 @@ Base de estilo: `DUNNO_Brandbook_3D` V1.2 + `Prompt Maestro V2` + `DUNNO_Sistema
 | `LORRY_DUNNO` | Teacher | `LORRY DUNNO` — `ogTlVDiWa2634y020kp2` | Voz aprobada · sin referencia 3D aprobada |
 | `MADDY_DUNNO` | Student | `MADDY DUNNO` — `H5yvoKiV99Tqp07ePWpl` | Voz aprobada · sin referencia 3D aprobada |
 | `RITTER_DUNNO` | Student | `RITTER DUNNO` — `r76Jz192tQRHxGGUQnvq` | Voz aprobada · sin referencia 3D aprobada |
+| `INGENIERO_DUNNO_V01` | Variante de segmento (video 01) | por definir (¿ISAAC GM?) | Referencia del usuario (19 dic 2026): casco blanco, chaleco amarillo #FFEE15 con reflejantes grises y bolsillo con plumas, camisa azul claro con mangas dobladas, pantalón marino con dobladillo, zapatos marinos, planos enrollados en la mano, mano en la cadera. Fondo gris lavanda, pose 3/4. |
 
 Regla del Prompt Maestro: cada Dunno lleva siempre **la misma** voz y referencia. Mientras un
 personaje no tenga voz aprobada, sus tomas son "audición", no continuidad final.
+
+## Referencias de estilo
+
+Las variantes por segmento (ingeniero, doctor, abogado…) siguen el estilo de `ISAAC_DUNNO_V01` e `INGENIERO_DUNNO_V01`:
+acabado de tela mate tipo fieltro, cabello esculpido en masas, manos grandes, fondo gris lavanda claro, prompt maestro
+exacto del brandbook p. 07 + control negativo, siempre con la referencia de Isaac adjunta.
 
 ## Fórmula del guion (8–12 s, ~25–30 palabras)
 
