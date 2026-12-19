@@ -14,7 +14,12 @@ Base de estilo: `DUNNO_Brandbook_3D` V1.2 + `Prompt Maestro V2` + `DUNNO_Sistema
 | `MADDY_DUNNO` | Student | `MADDY DUNNO` — `H5yvoKiV99Tqp07ePWpl` | Voz aprobada · sin referencia 3D aprobada |
 | `RITTER_DUNNO` | Student | `RITTER DUNNO` — `r76Jz192tQRHxGGUQnvq` | Voz aprobada · sin referencia 3D aprobada |
 | `ALE_DUNNO_V01` | Teacher joven (conductora sugerida del video 02, doctores) | `ALE DUNNO` — `TPhgPYo3ZqWKJ88xIrNn` | Referencia del usuario (19 dic 2026): cabello largo ondulado marino suelto sobre el hombro, jumpsuit crema de manga corta doblada con cuello camisero y botones, cinturón café con hebilla dorada, tres pulseras doradas en la muñeca derecha, pantalón amplio con dobladillo, zapatos marinos. Fondo gris lavanda, pose 3/4. QA: quitar el rubor rosa de las mejillas (brandbook: sin blush). |
-| `INGENIERO_DUNNO_V01` | Variante de segmento (video 01) | por definir (¿ISAAC GM?) | Referencia del usuario (19 dic 2026): casco blanco, chaleco amarillo #FFEE15 con reflejantes grises y bolsillo con plumas, camisa azul claro con mangas dobladas, pantalón marino con dobladillo, zapatos marinos, planos enrollados en la mano, mano en la cadera. Fondo gris lavanda, pose 3/4. |
+| `INGENIERO_DUNNO_V01` | Variante de segmento (video 01) | Voz secundaria masculina — `Rafael` `cNznIG9rD3DMeUKxykRI` | Referencia del usuario (19 dic 2026): casco blanco, chaleco amarillo #FFEE15 con reflejantes grises y bolsillo con plumas, camisa azul claro con mangas dobladas, pantalón marino con dobladillo, zapatos marinos, planos enrollados en la mano, mano en la cadera. Fondo gris lavanda, pose 3/4. |
+
+**Personajes secundarios** (variantes por segmento: ingeniero, doctor, abogado…): voz neutral de biblioteca,
+siempre la misma según el género del personaje.
+- Masculina: `Rafael – Warm, Dynamic, Persuasive` — `cNznIG9rD3DMeUKxykRI` (joven, latino neutro, publicidad)
+- Femenina: `Naty – Warm & Natural Latin Spanish` — `gEYQg8jsDksPmY0nq1Ep` (joven, cálida, latino neutro)
 
 Regla del Prompt Maestro: cada Dunno lleva siempre **la misma** voz y referencia. Mientras un
 personaje no tenga voz aprobada, sus tomas son "audición", no continuidad final.
