@@ -9,9 +9,10 @@ Base de estilo: `DUNNO_Brandbook_3D` V1.2 + `Prompt Maestro V2` + `DUNNO_Sistema
 | ID | Papel | Voz (ElevenLabs) | Estado |
 |---|---|---|---|
 | `ISAAC_DUNNO_V01` | Host / fundador. Camisa blanca, corbata y tirantes marinos, pantalón marino con dobladillo, zapatos marinos. | `ISAAC GM` — `BXTfMKk858qoIMwDtjtH` (alt: `ISAAC GM 2` — `wnfvlKHTnwRwz0NgHnVb`) | Referencia aprobada: `refs/ISAAC_DUNNO_V01.png` |
-| `KEEN_DUNNO` | Teacher | pendiente de voz real | Sin referencia 3D aprobada |
-| `LORRY_DUNNO` | Teacher | pendiente | Sin referencia 3D aprobada |
-| `MADDY_DUNNO` / `RITTER_DUNNO` | Students | pendiente | Sin referencia 3D aprobada |
+| `KEEN_DUNNO` | Teacher | `KEEN DUNNO` — `ZCYlizRg3CXrFv0yIOhf` | Voz aprobada · sin referencia 3D aprobada |
+| `LORRY_DUNNO` | Teacher | `LORRY DUNNO` — `ogTlVDiWa2634y020kp2` | Voz aprobada · sin referencia 3D aprobada |
+| `MADDY_DUNNO` | Student | `MADDY DUNNO` — `H5yvoKiV99Tqp07ePWpl` | Voz aprobada · sin referencia 3D aprobada |
+| `RITTER_DUNNO` | Student | `RITTER DUNNO` — `r76Jz192tQRHxGGUQnvq` | Voz aprobada · sin referencia 3D aprobada |
 
 Regla del Prompt Maestro: cada Dunno lleva siempre **la misma** voz y referencia. Mientras un
 personaje no tenga voz aprobada, sus tomas son "audición", no continuidad final.
@@ -74,7 +75,7 @@ follow soft arcs, fingers follow with slight delay, feet stay planted. Stable ca
 No morphing, no extra fingers, no limb stretching, keep white skin and costume identical every frame.
 ```
 
-## Audiciones de voz (19 dic 2026) — pendientes de elegir
+## Audiciones de voz (19 dic 2026) — elegidas: Keen 2, Lorry 1, Maddy 1, Ritter 1
 
 Diseñadas con `eleven_ttv_v4`, español latino neutro, a partir de los perfiles del Prompt Maestro V2 §03.
 Al elegir una por personaje se guarda en la biblioteca y su `voice_id` queda fijo para toda la serie.
