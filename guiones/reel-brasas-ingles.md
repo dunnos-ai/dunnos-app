@@ -32,7 +32,7 @@ Pega este bloque al inicio de cada prompt de imagen o video:
 | 7 | 29–35 s | Si te rodeas de gente que dice "yo no sirvo para el inglés", te roba las ganas sin que lo notes. | Surround yourself with people who say "I'm just bad at English," and they drain your drive without you noticing. | **te roba las ganas** |
 | 8 | 35–40 s | Pero júntate con gente que ya habla, que practica, que se equivoca en voz alta… | But get close to people who already speak, who practice, who make mistakes out loud… | **en voz alta** |
 | 9 | 40–45 s | …y su fuego no te quema: te enciende. | …and their fire doesn't burn you: it lights you up. | **te enciende** / **lights you up** |
-| 10 | 45–52 s | A mí me pasó: [TU HISTORIA EN UNA FRASE, p. ej. "entré a un grupo que solo hablaba inglés y en tres meses dejé de traducir en mi cabeza"]. | It happened to me: [YOUR ONE-LINE STORY]. | **me pasó** |
+| 10 | 43–54 s | Lo veo cada semana: alguien llega sin atreverse a decir ni una frase… y unas semanas después, practicando con su grupo, ya está contando su día en inglés. | I see it every week: someone walks in too nervous to say a single sentence… and a few weeks later, practicing with their group, they're telling their day in English. | **con su grupo** / **en inglés** |
 | 11 | 52–57 s | Por eso Inglés Individual no es clase: es práctica y entrenamiento en grupos de máximo 6. A tu ritmo, pero nunca solo. | That's why Inglés Individual isn't a class: it's practice and training in groups of six, max. Your own pace, never alone. | **nunca solo** / **never alone** |
 | 12 | 57–60 s | Comenta **FUEGO** y te mando cómo empezar. | Comment **FIRE** and I'll send you how to start. | **FUEGO** / **FIRE** |
 
@@ -104,7 +104,7 @@ Same campfire scene, darker and calmer. Large empty space in the center for the 
 > A study followed almost five thousand people for twenty years: mood spreads between friends, like fire.
 > Surround yourself with people who say "I'm just bad at English," and they drain your drive without you noticing.
 > But get close to people who already speak, who practice, who make mistakes out loud… and their fire doesn't burn you: it lights you up.
-> It happened to me: [your one-line story].
+> I see it every week: someone walks in too nervous to say a single sentence… and a few weeks later, practicing with their group, they're telling their day in English.
 > That's why Inglés Individual isn't a class: it's practice and training in groups of six, max. Your own pace, never alone.
 > Comment **FIRE** and I'll send you how to start.
 
