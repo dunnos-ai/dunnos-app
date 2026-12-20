@@ -87,7 +87,7 @@ for i, (t0, t1, photo, s, anchor, zoom, plates) in enumerate(SEGS):
     nfr = int(round(dur * FPS))
     fc = [
         f"[0]scale={W*2}:{H*2},zoompan=z='1+{zoom}*on/{nfr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},setsar=1[bg]",
-        f"[1]fps={FPS},scale={iw}:{ih},chromakey=0x00FF00:0.18:0.08,despill=type=green[is]",
+        f"[1]fps={FPS}{',tpad=stop_mode=clone:stop_duration=4' if isaac_is_video else ''},scale={iw}:{ih},chromakey=0x00FF00:0.18:0.08,despill=type=green[is]",
         f"[2]scale=-1:-1[sh]",
         f"[bg][sh]overlay=x={ix + iw//2 - 350}:y={feet_y - 85}[b1]",
         f"[b1][is]overlay=x={ix}:y={iy}:shortest=1[v0]",
@@ -115,6 +115,6 @@ for i, (t0, t1, photo, s, anchor, zoom, plates) in enumerate(SEGS):
 lst = os.path.join(SEG, "list.txt")
 open(lst, "w").write("".join(f"file '{f}'\n" for f in segfiles))
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-i", voice,
-                "-filter_complex", "[1]apad[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                "-filter_complex", "[1:a]apad[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
                 "-shortest", "-movflags", "+faststart", out], check=True)
 print("ok", out)

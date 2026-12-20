@@ -78,6 +78,12 @@ Flows de ElevenLabs: video 01 `tlROBWYxnmdnw7aSDEKn` · video 02 `3OiY2px9oodft4
 |---|---|---|---|---|
 | 01 Ingenieros · Monterrey | `iNF5NAmMLFPLVnT3FM7q` (gpt-image-2.5 + ref. ingeniero) | HeyGen Avatar 6 Turbo `qw40zXnrhBoyMXA2tNV9`, 12.8 s, 1080×1920 | ~2,185 | Listo para post (logo + subtítulos) |
 
+| Reel Isaac · Chihuahua | Isaac sobre verde `3NA6ycMTF5mxjPGPF3Eg` + fotos reales de las sedes | HeyGen `ITglq5RxZMNRvu1136re` (11.9 s) + edición `tools/build_reel.py` | ~2,370 | Listo (13.6 s) |
+
+**Técnica "Dunnos en el mundo real":** generar al Dunno sobre verde croma (#00FF00) con su referencia, animarlo con HeyGen
+(conserva el verde), recortarlo con `chromakey` y ponerlo sobre fotos reales. Así el wordmark de Inglés Individual que aparece
+es el letrero real de la foto, nunca uno generado. Textos en DM Sans Bold/Black, marino #072A77 con lima #BBF000.
+
 Nota: `bytedance-omnihuman-v1.5` no está disponible en la región de la cuenta; HeyGen Avatar 6 Turbo es el modelo por defecto (≈150 créditos/s).
 
 ## Bloque de prompt — keyframe
