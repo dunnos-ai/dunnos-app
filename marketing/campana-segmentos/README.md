@@ -161,3 +161,19 @@ Variaciones del bloque de animación (se agrega una línea al bloque base):
 
 Antes de producir una serie, generar 4 keyframes de la misma escena con casillas distintas (una imagen ≈ créditos bajos)
 y elegir; solo la elegida pasa a HeyGen (≈150 créditos/s).
+
+## Edición con efectos — `tools/build_edit.py`
+
+Replica el estilo del reel `Ingeniero_Monterrey_v3`: titulares Anton en cajas negra/verde con pop, subtítulos
+palabra por palabra con resaltado verde, insignias con íconos (Lucide), cortinillas tipo plano con barrido,
+zoom "punch" en cada titular, wordmark arriba al decir la marca y tarjeta final "Agenda tu evaluación gratis".
+
+```
+python3 tools/build_edit.py specs/01_ingeniero.json salida/video01_ingeniero_efectos.mp4
+```
+
+Para un video nuevo: (1) transcribir la voz con ElevenLabs Scribe (`creative_transcribe_audio`) y guardar `words`
+en `specs/NN_words.json`; (2) copiar `specs/01_ingeniero.json` y cambiar textos, tiempos (`at` = inicio de la palabra),
+íconos y cortinillas; (3) correr el script. `shift_y` baja al personaje cuando el video trae poco aire arriba.
+Carpeta `assets`: Anton.ttf, DMSans-Bold.ttf, SpaceMono-Bold.ttf, wordmark_black/white.png (wordmark oficial;
+el actual está recortado de la tarjeta final del reel v3) y el paquete npm `lucide-static` en `lucide/`.
