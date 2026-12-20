@@ -177,3 +177,32 @@ en `specs/NN_words.json`; (2) copiar `specs/01_ingeniero.json` y cambiar textos,
 íconos y cortinillas; (3) correr el script. `shift_y` baja al personaje cuando el video trae poco aire arriba.
 Carpeta `assets`: Anton.ttf, DMSans-Bold.ttf, SpaceMono-Bold.ttf, wordmark_black/white.png (wordmark oficial;
 el actual está recortado de la tarjeta final del reel v3) y el paquete npm `lucide-static` en `lucide/`.
+
+## Formato Dunno Reel v1 (estándar para TikTok e Instagram Reels) — aprobado 20 dic 2026
+
+Lo que cambia entre videos es el contenido (personaje, escena, textos, íconos); la estructura y la edición no.
+`tools/build_edit.py` revisa el spec y se niega a renderizar si rompe una regla (`"ignore_format": true` para saltarlo).
+Muestra: `salida/video01_ingeniero_formato_v1.mp4` (spec `specs/01_ingeniero.json`).
+
+**Técnico:** 1080×1920, 30 fps, MP4 H.264/AAC, 15–20 s con cierre. Zona segura x 60–960, y 220–1500.
+
+| Bloque | Tiempo | Contenido |
+|---|---|---|
+| 1 Gancho | 0–2 s | Dunno ya en movimiento + titular de 2 partes (negro + verde) que nombra al público |
+| 2 Dato | 2–6 s | 1–2 titulares con el dato o el problema |
+| 3 Cortinilla | ~0.7 s | 1 cortinilla blueprint con la idea clave (máx. 2 por video) |
+| 4 Método | 6–12 s | 2 titulares de cómo funciona |
+| 5 Marca | ~1.5 s | wordmark arriba al decir "Inglés Individual" |
+| 6 Cierre | 2.5 s | AGENDA TU / EVALUACIÓN / GRATIS. + wordmark + URL |
+
+**Reglas:** titulares Anton negro/verde, y≈300, un renglón, máx. 4 palabras, pop al decir la palabra ·
+subtítulos DM Sans Bold, 1–3 palabras, palabra activa en verde · punch-zoom solo al cambiar titular ·
+máx. 1 ícono por titular, a la izquierda (derecha solo con dos ideas a la vez) · cortinilla: título 1 palabra,
+subtítulo ≤5 · paleta verde #009C4C, negro #0D1120, morado #687AD6, blanco, crema · audio: voz + "whoosh"
+en cortinillas y cierre (+ música con licencia opcional: `"music"`, `"music_gain"`).
+
+**Al generar escenas nuevas:** pedir encuadre con aire arriba (cabeza en el tercio medio, ~30 % libre arriba)
+para no tener que usar `shift_y`. Añadir al prompt: `Leave the top 30% of the frame as clean background for titles.`
+
+**Ganchos para rotar:** "¿Eres [profesión]?" · "Lo que nadie te dice de…" · "Deja de [error] si quieres [resultado]" ·
+"POV: tu jefe te habla en inglés" · "¿Sabías que [dato]?"

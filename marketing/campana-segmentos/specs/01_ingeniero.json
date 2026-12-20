@@ -1,169 +1,26 @@
 {
+  "formato": "Dunno Reel v1",
   "video": "../salida/video01_ingeniero_monterrey.mp4",
   "words": "01_ingeniero_words.json",
   "assets": "/tmp/claude-0/s/203021271104/scratchpad/edit/assets",
+  "shift_y": 250,
   "headlines": [
-    {
-      "t0": 0.05,
-      "t1": 1.3,
-      "parts": [
-        {
-          "text": "¿ERES",
-          "style": "dark",
-          "at": 0.08
-        },
-        {
-          "text": "INGENIERO?",
-          "style": "green",
-          "at": 0.56
-        }
-      ]
-    },
-    {
-      "t0": 1.3,
-      "t1": 3.4,
-      "parts": [
-        {
-          "text": "DE 24 A 35 AÑOS",
-          "style": "green",
-          "at": 1.36
-        }
-      ]
-    },
-    {
-      "t0": 3.4,
-      "t1": 5.62,
-      "parts": [
-        {
-          "text": "LOS MEJORES",
-          "style": "dark",
-          "at": 4.08
-        },
-        {
-          "text": "PROYECTOS",
-          "style": "green",
-          "at": 4.64
-        }
-      ]
-    },
-    {
-      "t0": 6.5,
-      "t1": 8.3,
-      "parts": [
-        {
-          "text": "MÉTODO",
-          "style": "dark",
-          "at": 6.69
-        },
-        {
-          "text": "SISTEMATIZADO",
-          "style": "green",
-          "at": 7.4
-        }
-      ]
-    },
-    {
-      "t0": 8.3,
-      "t1": 10.18,
-      "parts": [
-        {
-          "text": "PASO A PASO",
-          "style": "green",
-          "at": 8.88
-        }
-      ]
-    },
-    {
-      "t0": 10.9,
-      "t1": 11.65,
-      "parts": [
-        {
-          "text": "OBRA",
-          "style": "dark",
-          "at": 10.9
-        },
-        {
-          "text": "BIEN PLANEADA",
-          "style": "green",
-          "at": 10.96
-        }
-      ]
-    }
+    {"bloque": "1 gancho", "t0": 0.05, "t1": 1.30, "parts": [{"text": "¿ERES", "style": "dark", "at": 0.08}, {"text": "INGENIERO?", "style": "green", "at": 0.56}]},
+    {"bloque": "2 dato", "t0": 1.30, "t1": 3.40, "parts": [{"text": "24 A 35 AÑOS", "style": "green", "at": 1.36}]},
+    {"bloque": "2 dato", "t0": 3.40, "t1": 5.62, "parts": [{"text": "LOS MEJORES", "style": "dark", "at": 4.08}, {"text": "PROYECTOS", "style": "green", "at": 4.64}]},
+    {"bloque": "4 método", "t0": 6.50, "t1": 8.30, "parts": [{"text": "MÉTODO", "style": "dark", "at": 6.69}, {"text": "SISTEMATIZADO", "style": "green", "at": 7.40}]},
+    {"bloque": "4 método", "t0": 8.30, "t1": 11.65, "parts": [{"text": "PASO A PASO", "style": "green", "at": 8.88}]}
   ],
   "icons": [
-    {
-      "t0": 0.56,
-      "t1": 3.4,
-      "icon": "bridge",
-      "side": "L"
-    },
-    {
-      "t0": 1.36,
-      "t1": 3.4,
-      "icon": "calendar-range",
-      "side": "R",
-      "color": "purple"
-    },
-    {
-      "t0": 4.64,
-      "t1": 5.62,
-      "icon": "building-2",
-      "side": "L"
-    },
-    {
-      "t0": 6.69,
-      "t1": 8.3,
-      "icon": "cog",
-      "side": "L"
-    },
-    {
-      "t0": 7.4,
-      "t1": 8.3,
-      "icon": "list-checks",
-      "side": "R",
-      "color": "purple"
-    },
-    {
-      "t0": 8.88,
-      "t1": 10.18,
-      "icon": "stairs-arrow-up-right",
-      "side": "L"
-    },
-    {
-      "t0": 10.96,
-      "t1": 11.65,
-      "icon": "drafting-compass",
-      "side": "R",
-      "color": "purple"
-    }
+    {"t0": 0.56, "t1": 1.30, "icon": "hard-hat", "side": "L"},
+    {"t0": 1.36, "t1": 3.40, "icon": "calendar-range", "side": "L"},
+    {"t0": 4.64, "t1": 5.62, "icon": "building-2", "side": "L"},
+    {"t0": 6.69, "t1": 8.30, "icon": "cog", "side": "L"},
+    {"t0": 8.88, "t1": 11.65, "icon": "stairs-arrow-up-right", "side": "L"}
   ],
   "cards": [
-    {
-      "t0": 5.7,
-      "t1": 6.45,
-      "icon": "globe",
-      "title": "INGLÉS",
-      "sub": "EL IDIOMA DE LOS PROYECTOS"
-    },
-    {
-      "t0": 10.22,
-      "t1": 10.9,
-      "icon": "hard-hat",
-      "title": "OBRA",
-      "sub": "BIEN PLANEADA",
-      "color": "purple"
-    }
+    {"bloque": "3 cortinilla", "t0": 5.70, "t1": 6.45, "icon": "globe", "title": "INGLÉS", "sub": "EL IDIOMA DE LOS PROYECTOS"}
   ],
-  "brand": {
-    "t0": 11.68,
-    "t1": 13.0
-  },
-  "end": {
-    "dur": 3.0,
-    "l1": "AGENDA TU",
-    "stamp": "EVALUACIÓN",
-    "l3": "GRATIS.",
-    "url": "INGLESINDIVIDUAL.COM"
-  },
-  "shift_y": 250
+  "brand": {"bloque": "5 marca", "t0": 11.68, "t1": 13.0},
+  "end": {"bloque": "6 cierre", "dur": 2.5, "l1": "AGENDA TU", "stamp": "EVALUACIÓN", "l3": "GRATIS.", "url": "INGLESINDIVIDUAL.COM"}
 }

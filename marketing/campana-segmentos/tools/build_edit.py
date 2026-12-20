@@ -26,6 +26,27 @@ W, H, FPS = 1080, 1920, 30
 
 spec = json.load(open(sys.argv[1]))
 OUT = sys.argv[2]
+
+# ---------- Formato Dunno Reel v1: zona segura y reglas ----------
+SAFE = (60, 220, 960, 1500)  # x0, y0, x1, y1 — fuera quedan los botones/textos de TikTok y Reels
+
+def lint(spec):
+    errs = []
+    for h in spec["headlines"]:
+        n = sum(len(p["text"].split()) for p in h["parts"])
+        if n > 4: errs.append(f"titular de {n} palabras (máx. 4): {[p['text'] for p in h['parts']]}")
+    for h in spec["headlines"]:
+        ics = [i for i in spec.get("icons", []) if h["t0"] <= i["t0"] < h["t1"]]
+        if len(ics) > 2 or (len(ics) == 2 and {i["side"] for i in ics} != {"L", "R"}):
+            errs.append(f"más de 1 ícono por titular en {h['t0']}s")
+    if len(spec.get("cards", [])) > 2: errs.append("más de 2 cortinillas")
+    for c in spec.get("cards", []):
+        if len(c["title"].split()) > 1: errs.append(f"título de cortinilla de más de 1 palabra: {c['title']}")
+        if len(c.get("sub", "").split()) > 5: errs.append(f"subtítulo de cortinilla de más de 5 palabras: {c['sub']}")
+    if errs and not spec.get("ignore_format"):
+        sys.exit("Fuera del Formato Dunno Reel v1:\n- " + "\n- ".join(errs))
+
+lint(spec)
 SPEC_DIR = os.path.dirname(os.path.abspath(sys.argv[1]))
 A = os.path.expanduser(spec["assets"])
 C = {k: tuple(v) for k, v in spec.get("colors", {}).items()}
@@ -188,7 +209,7 @@ def draw_headline(fr, t, h):
     size = h.get("size", 112)
     while True:
         ims = [label(p["text"], DARK if p["style"] == "dark" else GREEN, size=size) for p in parts]
-        if sum(i.width for i in ims) + gap * (len(ims) - 1) <= W - 50 or size <= 70: break
+        if sum(i.width for i in ims) + gap * (len(ims) - 1) <= SAFE[2] - SAFE[0] or size <= 70: break
         size -= 6
     rows = [ims]
     exit_k = clamp((h["t1"] - t) / 0.12)
@@ -211,7 +232,7 @@ def draw_icon(fr, t, ic):
     if not (ic["t0"] <= t < ic["t1"]): return
     e = out_back((t - ic["t0"]) / 0.32, 2.4) * clamp((ic["t1"] - t) / 0.15)
     b = badge(ic["icon"], PURPLE if ic.get("color") == "purple" else GREEN, ic.get("d", 150))
-    cx = 130 if ic["side"] == "L" else W - 160  # fuera de la columna de botones de TikTok/Reels
+    cx = SAFE[0] + 85 if ic["side"] == "L" else SAFE[2] - 85  # dentro de la zona segura
     cy = ic.get("y", spec.get("icons_y", 800)) + 8 * math.sin((t - ic["t0"]) * 3.2)
     paste_scaled(fr, b, cx, cy, e)
 
@@ -338,4 +359,24 @@ for i in range(nfr):
     enc.stdin.write(fr.convert("RGB").tobytes())
 
 enc.stdin.close(); enc.wait(); dec.kill()
+
+# ---------- audio: "whoosh" sintetizado en cada cortinilla y en la tarjeta final ----------
+hits = [c["t0"] - 0.12 for c in spec.get("cards", [])] + [audio_end - 0.12]
+if spec.get("whoosh", True) and hits:
+    tmp = OUT + ".tmp.mp4"; os.replace(OUT, tmp)
+    fc = ["[0:a]volume=1[v]"]
+    for k, h in enumerate(hits):
+        fc.append(f"anoisesrc=d=0.45:c=pink:r=48000,highpass=f=500,lowpass=f=5000,"
+                  f"afade=t=in:d=0.18,afade=t=out:st=0.18:d=0.27,volume=0.35,adelay={int(max(0, h) * 1000)}:all=1[w{k}]")
+    mix = "[v]" + "".join(f"[w{k}]" for k in range(len(hits)))
+    music = spec.get("music")
+    ins = ["-i", tmp]
+    if music:
+        ins += ["-stream_loop", "-1", "-i", path(music)]
+        fc.append(f"[1:a]volume={spec.get('music_gain', 0.12)},afade=t=out:st={total - 1:.2f}:d=1[m]"); mix += "[m]"
+    n_in = len(hits) + 1 + (1 if music else 0)
+    fc.append(f"{mix}amix=inputs={n_in}:duration=first:normalize=0[a]")
+    subprocess.check_call(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(fc), "-map", "0:v", "-map", "[a]",
+                           "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.3f}", "-movflags", "+faststart", OUT])
+    os.remove(tmp)
 print("ok", OUT, f"{total:.2f}s")
