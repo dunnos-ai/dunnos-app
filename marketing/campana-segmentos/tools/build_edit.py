@@ -211,8 +211,8 @@ def draw_icon(fr, t, ic):
     if not (ic["t0"] <= t < ic["t1"]): return
     e = out_back((t - ic["t0"]) / 0.32, 2.4) * clamp((ic["t1"] - t) / 0.15)
     b = badge(ic["icon"], PURPLE if ic.get("color") == "purple" else GREEN, ic.get("d", 150))
-    cx = 120 if ic["side"] == "L" else W - 120
-    cy = ic.get("y", 1010) + 8 * math.sin((t - ic["t0"]) * 3.2)
+    cx = 130 if ic["side"] == "L" else W - 160  # fuera de la columna de botones de TikTok/Reels
+    cy = ic.get("y", spec.get("icons_y", 800)) + 8 * math.sin((t - ic["t0"]) * 3.2)
     paste_scaled(fr, b, cx, cy, e)
 
 def card_frame(t, c):
