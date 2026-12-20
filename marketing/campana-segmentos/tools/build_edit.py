@@ -343,6 +343,15 @@ for i in range(nfr):
             top = base.crop((0, 0, W, 60)).resize((W, dy + 60), Image.BILINEAR).filter(ImageFilter.GaussianBlur(14))
             moved = Image.new("RGB", (W, H)); moved.paste(top, (0, 0)); moved.paste(base, (0, dy))
             base = moved
+        fs = spec.get("fit_scale")
+        if fs:  # reduce el video anclado abajo (pies completos) y rellena con el mismo cuadro desenfocado
+            bw, bh = int(W * fs), int(H * fs)
+            bg = base.resize((W // 8, H // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(4)).resize((W, H), Image.BILINEAR)
+            bg = Image.blend(bg, Image.new("RGB", (W, H), (0, 0, 0)), 0.15)
+            small = base.resize((bw, bh), Image.LANCZOS)
+            mask = Image.new("L", (bw, bh), 0); ImageDraw.Draw(mask).rectangle((18, 18, bw - 18, bh), fill=255)
+            bg.paste(small, ((W - bw) // 2, H - bh), mask.filter(ImageFilter.GaussianBlur(12)))
+            base = bg
         fr = base.convert("RGBA")
         card = next((c for c in spec.get("cards", []) if c["t0"] - 0.12 <= t < c["t1"] + 0.12), None)
         if card and card["t0"] <= t < card["t1"]:

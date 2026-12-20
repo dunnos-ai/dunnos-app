@@ -1,24 +1,127 @@
 {
-  "formato": "Dunno Reel v1",
-  "video": "../salida/video08_keen_buenosaires.mp4",
-  "words": "08_keen_words.json",
-  "assets": "/tmp/claude-0/s/203021271104/scratchpad/edit/assets",
-  "shift_y": 260,
-  "headlines": [
-    {"bloque": "1 gancho", "t0": 0.05, "t1": 2.70, "parts": [{"text": "MIL CURSOS", "style": "dark", "at": 0.10}, {"text": "¿SIN HABLAR?", "style": "green", "at": 2.16}]},
-    {"bloque": "2 dato", "t0": 3.80, "t1": 5.35, "parts": [{"text": "NO DAMOS", "style": "dark", "at": 3.84}, {"text": "CLASES", "style": "green", "at": 4.64}]},
-    {"bloque": "2 dato", "t0": 7.45, "t1": 9.55, "parts": [{"text": "MÁXIMO 6", "style": "dark", "at": 7.49}, {"text": "POR AULA", "style": "green", "at": 8.80}]},
-    {"bloque": "4 método", "t0": 9.60, "t1": 12.65, "parts": [{"text": "MÉTODO", "style": "dark", "at": 9.68}, {"text": "SISTEMATIZADO", "style": "green", "at": 10.12}]}
-  ],
-  "icons": [
-    {"t0": 0.10, "t1": 2.70, "icon": "book-open-check", "side": "L"},
-    {"t0": 4.16, "t1": 5.35, "icon": "ban", "side": "L"},
-    {"t0": 8.00, "t1": 9.55, "icon": "users", "side": "L"},
-    {"t0": 10.12, "t1": 12.65, "icon": "cog", "side": "L"}
-  ],
-  "cards": [
-    {"bloque": "3 cortinilla", "t0": 5.40, "t1": 6.30, "icon": "dumbbell", "title": "PRÁCTICA", "sub": "Y ENTRENAMIENTO"}
-  ],
-  "brand": {"bloque": "5 marca", "t0": 12.75, "t1": 14.40},
-  "end": {"bloque": "6 cierre", "dur": 2.5, "l1": "AGENDA TU", "stamp": "EVALUACIÓN", "l3": "GRATIS.", "url": "INGLESINDIVIDUAL.COM"}
+ "formato": "Dunno Reel v1",
+ "video": "../salida/video08_keen_buenosaires_x125.mp4",
+ "words": "08_keen_words_x125.json",
+ "assets": "/tmp/claude-0/s/203021271104/scratchpad/edit/assets",
+ "headlines": [
+  {
+   "bloque": "1 gancho",
+   "t0": 0.04,
+   "t1": 2.16,
+   "parts": [
+    {
+     "text": "MIL CURSOS",
+     "style": "dark",
+     "at": 0.08
+    },
+    {
+     "text": "¿SIN HABLAR?",
+     "style": "green",
+     "at": 1.728
+    }
+   ]
+  },
+  {
+   "bloque": "2 dato",
+   "t0": 3.04,
+   "t1": 4.28,
+   "parts": [
+    {
+     "text": "NO DAMOS",
+     "style": "dark",
+     "at": 3.072
+    },
+    {
+     "text": "CLASES",
+     "style": "green",
+     "at": 3.712
+    }
+   ]
+  },
+  {
+   "bloque": "2 dato",
+   "t0": 5.96,
+   "t1": 7.64,
+   "parts": [
+    {
+     "text": "MÁXIMO 6",
+     "style": "dark",
+     "at": 5.992
+    },
+    {
+     "text": "POR AULA",
+     "style": "green",
+     "at": 7.04
+    }
+   ]
+  },
+  {
+   "bloque": "4 método",
+   "t0": 7.68,
+   "t1": 10.12,
+   "parts": [
+    {
+     "text": "MÉTODO",
+     "style": "dark",
+     "at": 7.744
+    },
+    {
+     "text": "SISTEMATIZADO",
+     "style": "green",
+     "at": 8.096
+    }
+   ]
+  }
+ ],
+ "icons": [
+  {
+   "t0": 0.08,
+   "t1": 2.16,
+   "icon": "book-open-check",
+   "side": "L"
+  },
+  {
+   "t0": 3.328,
+   "t1": 4.28,
+   "icon": "ban",
+   "side": "L"
+  },
+  {
+   "t0": 6.4,
+   "t1": 7.64,
+   "icon": "users",
+   "side": "L"
+  },
+  {
+   "t0": 8.096,
+   "t1": 10.12,
+   "icon": "cog",
+   "side": "L"
+  }
+ ],
+ "cards": [
+  {
+   "bloque": "3 cortinilla",
+   "t0": 4.32,
+   "t1": 5.04,
+   "icon": "dumbbell",
+   "title": "PRÁCTICA",
+   "sub": "Y ENTRENAMIENTO"
+  }
+ ],
+ "brand": {
+  "bloque": "5 marca",
+  "t0": 10.2,
+  "t1": 11.552
+ },
+ "end": {
+  "bloque": "6 cierre",
+  "dur": 3.1,
+  "l1": "AGENDA TU",
+  "stamp": "EVALUACIÓN",
+  "l3": "GRATIS.",
+  "url": "INGLESINDIVIDUAL.COM"
+ },
+ "fit_scale": 0.84,
+ "velocidad": "x1.25 (voz y video)"
 }

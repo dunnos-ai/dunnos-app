@@ -81,7 +81,7 @@ Flows de ElevenLabs: video 01 `tlROBWYxnmdnw7aSDEKn` · video 02 `3OiY2px9oodft4
 | Reel Isaac · Chihuahua | Isaac sobre verde `3NA6ycMTF5mxjPGPF3Eg` + fotos reales de las sedes | HeyGen `ITglq5RxZMNRvu1136re` (11.9 s) + edición `tools/build_reel.py` | ~2,370 | Listo (13.6 s) |
 
 | 03 Enfermeras · Ciudad de Panamá | `ENFERMERA_DUNNO_V01` nuevo, `82FHfA20YejOiNX7wALx` (gpt-image-2.5, refs. Ale + ingeniero como especie/estilo) · voz Naty toma A `MtRNse9NL7JPTbY4q9mr` 16.2 s | HeyGen Avatar 6 Turbo `7Rjp6OisudZmAzRDHPy3`, 16.0 s · edición Formato v1 `specs/03_enfermera.json` | ~3,520 (voz 272 + escena 675 + HeyGen 2,575) | Listo (19.0 s) |
-| 08 Nuestro curso · Buenos Aires (Keen) | Keen de Drive (asset `dDD3zVzVc9q30TikvA7I`) → escena 1080×1920 con 6 sillas `6MRETrGb2logPzWlE8Dr` · voz Keen v2 toma A `zKI9y7CzTK3x9QsK26ov` 14.6 s | HeyGen Avatar 6 Turbo `M2CAt2sZj0IoSmgZn6Lu`, 14.4 s · edición Formato v1 `specs/08_keen.json` | ~3,210 (escenas 433 + 502 + HeyGen 2,272) | Listo (17.4 s) |
+| 08 Nuestro curso · Buenos Aires (Keen) | Keen de Drive (asset `dDD3zVzVc9q30TikvA7I`) → escena 1080×1920 con 6 sillas `6MRETrGb2logPzWlE8Dr` · voz Keen v2 toma A `zKI9y7CzTK3x9QsK26ov` 14.6 s | HeyGen Avatar 6 Turbo `M2CAt2sZj0IoSmgZn6Lu`, 14.4 s · edición Formato v1 `specs/08_keen.json` a x1.25 con `fit_scale` 0.84 (pies completos) | ~3,210 (escenas 433 + 502 + HeyGen 2,272) | Listo (15.1 s) |
 
 **Técnica "Dunnos en el mundo real":** generar al Dunno sobre verde croma (#00FF00) con su referencia, animarlo con HeyGen
 (conserva el verde), recortarlo con `chromakey` y ponerlo sobre fotos reales. Así el wordmark de Inglés Individual que aparece
@@ -194,6 +194,8 @@ Lo que cambia entre videos es el contenido (personaje, escena, textos, íconos);
 Muestra: `salida/video01_ingeniero_formato_v1.mp4` (spec `specs/01_ingeniero.json`).
 
 **Técnico:** 1080×1920, 30 fps, MP4 H.264/AAC, 15–20 s con cierre. Zona segura x 60–960, y 220–1500.
+
+**Cuerpo completo:** si el personaje sale de cuerpo entero, no usar `shift_y` (corta los pies); usar `fit_scale` ~0.84: reduce el video anclado abajo y rellena bordes con el mismo cuadro desenfocado.
 
 **Imagen de fondo inicial (regla del usuario, 20 dic 2026):** toda escena que entra a HeyGen se genera ya en vertical 9:16 a **1080×1920** (mínimo 720p). En gpt-image-2.5 usar `custom_width: 1080, custom_height: 1920` (no `aspect_ratio` + `1K`, que da 720×1280). Verificar el tamaño con `creative_get_flow_node` antes de animar. Salida final siempre 1080×1920, 30 fps, MP4 H.264 + AAC (o MOV); `build_edit.py` ya reescala/convierte el crudo de HeyGen (25 fps) a 30 fps.
 
