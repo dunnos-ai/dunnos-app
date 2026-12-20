@@ -132,10 +132,10 @@ footer{background:var(--navy);color:#C9D3F2;font-size:14px}
   <div class="wrap">
     <div>
       <div class="logo">dunnos<span>KIDS</span></div>
-      <h1>Un canal de canciones en inglés con 24 personajes listos para producir</h1>
-      <p>La familia Dunno lleva el método de Inglés Individual a YouTube: videos largos para cantar, recopilaciones para la tele y Shorts/Reels diarios. Los cuatro fundadores y los cuatro niños del Kids Club ya existen; esta biblia les pone nombre, suma la familia de casa, a Dunni, a seis perritos rescatados y a tres pajaritos, y lo organiza todo en una temporada.</p>
+      <h1>Un canal de canciones en inglés con 32 personajes listos para producir</h1>
+      <p>La familia Dunno lleva el método de Inglés Individual a YouTube: videos largos para cantar, recopilaciones para la tele y Shorts/Reels diarios. Los cuatro fundadores y los cuatro niños del Kids Club ya existen; esta biblia les pone nombre, suma la familia de casa, nueve peluches como Dunni, siete perritos rescatados y tres pajaritos, y lo organiza todo en una temporada.</p>
       <ul class="do">
-        <li><b>Esta semana:</b> generar las imágenes maestras de los 16 personajes nuevos con el prompt de cada ficha.</li>
+        <li><b>Esta semana:</b> generar las imágenes maestras de los 24 personajes nuevos con el prompt de cada ficha.</li>
         <li><b>Después:</b> producir el EP01 y sus 3 Shorts y publicar con el calendario de abajo.</li>
         <li><b>Regla de marca:</b> no hablamos de “clases”: es práctica y entrenamiento en inglés.</li>
       </ul>
@@ -158,8 +158,8 @@ footer{background:var(--navy);color:#C9D3F2;font-size:14px}
 
 <section class="band" id="elenco" style="padding-top:0">
   <div class="wrap">
-    <h2>El elenco: 24 personajes en seis grupos</h2>
-    <p class="lead">Todos son de la especie DUNNO (piel blanco puro, tronco corto, piernas y brazos largos, cabello y ojos marinos), menos los animales y Dunni, que es un peluche dentro del mundo DUNNO y por eso conserva su forma redonda. Ese es el equilibrio: el universo serio del brandbook y un toque tierno para los más chiquitos.</p>
+    <h2>El elenco: 32 personajes en seis grupos</h2>
+    <p class="lead">Todos son de la especie DUNNO (piel blanco puro, tronco corto, piernas y brazos largos, cabello y ojos marinos), menos los animales y los peluches: Dunni y sus amigos son juguetes dentro del mundo DUNNO y por eso conservan su forma redonda. Ese es el equilibrio: el universo serio del brandbook y un toque tierno para los más chiquitos.</p>
     <div class="groups" id="groups"></div>
   </div>
 </section>
@@ -188,7 +188,7 @@ footer{background:var(--navy);color:#C9D3F2;font-size:14px}
 <section class="band" id="shorts">
   <div class="wrap">
     <h2>Siete formatos de Shorts para publicar a diario</h2>
-    <p class="lead">Duran de 15 a 45 segundos, en vertical, con un solo personaje que mira a cámara. Cada uno termina con la misma frase de Dunni para que el canal se reconozca: “Dunno? Let’s find out!”.</p>
+    <p class="lead">Duran de 15 a 45 segundos, en vertical, con un solo personaje que mira a cámara. Cada uno lo presenta un peluche distinto y termina con la misma frase de Dunni para que el canal se reconozca: “Dunno? Let’s find out!”.</p>
     <div class="sf" id="sf"></div>
   </div>
 </section>
@@ -265,12 +265,26 @@ const G=[
    id:'Elderly male grandfather, kind bushy eyebrows, short rounded navy beard, no curled moustache.',out:'Lime knit vest over a red shirt, high-waisted navy trousers, navy flat cap, navy shoes.'},
   {n:'Nico',fit:['#FFEE15','#FFEE15'],r:'Baby brother',p:'El más chiquito (3 años). Mechón marino en la frente y overol amarillo. Repite una palabra por episodio.',say:'“Ball! Ball!”',sw:['#FFFFFF','#072A77','#FFEE15','#64D722'],
    id:'Toddler boy about three years old, still DUNNO proportions (short torso, long legs and arms, long fingers), NOT a baby face, single navy curl on the forehead.',out:'Yellow short overalls over a green striped tee, navy shoes.'}]},
- {g:'Los compañeros',d:'Para los más pequeños y para los Shorts. Dunni conserva el diseño de mi propuesta anterior.',items:[
-  {n:'Dunni',r:'Peluche de Lulú',svg:true,tag:'De mi propuesta',p:'Un peluche naranja con el “?” en la panza y una estrellita. Cobra vida cuando hay una pregunta y cierra cada Short.',say:'“Dunno? Let’s find out!”',sw:['#FC652E','#FFB08A','#FFD23F','#072A77'],
-   id:'Exception to the species: Dunni is a soft round plush toy, orange #FC652E body, light peach belly with a navy question mark, small yellow star on top, navy dot eyes. Matte felt texture. It is a toy inside the DUNNO world, not a DUNNO person.',out:'No clothing.'},
-  {n:'Bolo',r:'Puppy',p:'El perrito de la casa, blanco mate como los Dunnos, con orejas marinas y collar lima con placa “?”. Ladra en los episodios de animales.',say:'“Woof woof!”',sw:['#FFFFFF','#072A77','#BBF000'],
-   id:'Small friendly puppy in the DUNNO material language: pure white matte body, navy floppy ears, navy eyes, long legs for a dog, sculptural simplified shapes.',out:'Lime collar with a small navy tag.'}]},
- {g:'Los Rescatados',d:'Seis perritos adoptados de refugios. Cada uno vive con un Dunno y cuenta, con final feliz, cómo encontró su casa. Así sembramos la idea de rescatar y adoptar.',items:[
+ {g:'Los peluches',d:'Los primeros personajes que hice para la app, ahora como peluches. Cada niño Dunno tiene el suyo; cobran vida cuando hay una pregunta y cada uno guía un tema en los Shorts. Nombres cortitos, como Dunni.',items:[
+  {n:'Dunni',r:'Peluche de Lulú',plush:'dunni',tag:'De mi propuesta',p:'El peluche de Lulú y el anfitrión del canal. Cobra vida cuando hay una pregunta y cierra cada Short.',say:'“Dunno? Let’s find out!”',sw:[],
+   id:'Exception to the species: Dunni is a soft round plush toy, orange #FC652E body, light peach belly with a navy question mark, small yellow star on top, navy dot eyes with white highlights, rosy cheeks, tiny stubby arms and feet, the same rounded pear silhouette as Dunni. Matte felt texture. It is a toy inside the DUNNO world, not a DUNNO person.',out:'No clothing.'},
+  {n:'Mimi',r:'Peluche de Maddy',plush:'mom',tag:'De mi propuesta',p:'Rosita con moño. Es la guía de los colores: se pinta de un color distinto en cada Short.',say:'“Pink! Pink! I love pink!”',sw:[],
+   id:'Exception to the species: Mimi is a soft round plush toy, pink #FF8FB8 body, pale pink belly, magenta bow on top, navy dot eyes with white highlights, rosy cheeks, tiny stubby arms and feet, the same rounded pear silhouette as Dunni. Matte felt texture. It is a toy inside the DUNNO world, not a DUNNO person.',out:'No clothing.'},
+  {n:'Bobi',r:'Peluche de Ritter',plush:'dad',tag:'De mi propuesta',p:'Azul y con lentes. Cuenta todo lo que ve: es el de los números.',say:'“One, two, three… count with me!”',sw:[],
+   id:'Exception to the species: Bobi is a soft round plush toy, royal blue #01539D body, light blue belly, round navy glasses, navy dot eyes with white highlights, rosy cheeks, tiny stubby arms and feet, the same rounded pear silhouette as Dunni. Matte felt texture. It is a toy inside the DUNNO world, not a DUNNO person.',out:'No clothing.'},
+  {n:'Lili',r:'Peluche de Stella',plush:'sis',tag:'De mi propuesta',p:'Morada con dos coletas amarillas. Canta los coros con Stella.',say:'“La la la, sing along!”',sw:[],
+   id:'Exception to the species: Lili is a soft round plush toy, purple #9B7BFF body, lilac belly, two yellow pigtail puffs, navy dot eyes with white highlights, rosy cheeks, tiny stubby arms and feet, the same rounded pear silhouette as Dunni. Matte felt texture. It is a toy inside the DUNNO world, not a DUNNO person.',out:'No clothing.'},
+  {n:'Tiki',r:'Peluche de Tomi',plush:'bro',tag:'De mi propuesta',p:'Menta con gorra naranja. No se está quieto: el de las acciones.',say:'“Jump, jump, jump!”',sw:[],
+   id:'Exception to the species: Tiki is a soft round plush toy, mint #5ED6A6 body, pale mint belly, orange baseball cap, navy dot eyes with white highlights, rosy cheeks, tiny stubby arms and feet, the same rounded pear silhouette as Dunni. Matte felt texture. It is a toy inside the DUNNO world, not a DUNNO person.',out:'No clothing.'},
+  {n:'Nani',r:'Peluche de Pia',plush:'grandma',tag:'De mi propuesta',p:'Lima con chongo blanco. Le encanta la comida: el de food.',say:'“Yummy, yummy apple!”',sw:[],
+   id:'Exception to the species: Nani is a soft round plush toy, lime #C9D77F body, pale lime belly, small white bun on top, navy dot eyes with white highlights, rosy cheeks, tiny stubby arms and feet, the same rounded pear silhouette as Dunni. Matte felt texture. It is a toy inside the DUNNO world, not a DUNNO person.',out:'No clothing.'},
+  {n:'Popi',r:'Peluche de Abuelo Gus',plush:'grandpa',tag:'De mi propuesta',p:'Celeste con bigote blanco. Es del Abuelo Gus desde que era niño y cuenta del clima y las estaciones.',say:'“Is it sunny or rainy?”',sw:[],
+   id:'Exception to the species: Popi is a soft round plush toy, sky blue #7FD3FF body, pale blue belly, white moustache, navy dot eyes with white highlights, rosy cheeks, tiny stubby arms and feet, the same rounded pear silhouette as Dunni. Matte felt texture. It is a toy inside the DUNNO world, not a DUNNO person.',out:'No clothing.'},
+  {n:'Chiqui',r:'Peluche de Nico',plush:'baby',tag:'De mi propuesta',p:'Amarillo con chupón. Dice una sola palabra por episodio, igual que Nico.',say:'“Ball!”',sw:[],
+   id:'Exception to the species: Chiqui is a soft round plush toy, yellow #FFD23F body, cream belly, small blue pacifier, navy dot eyes with white highlights, rosy cheeks, tiny stubby arms and feet, the same rounded pear silhouette as Dunni. Matte felt texture. It is a toy inside the DUNNO world, not a DUNNO person.',out:'No clothing.'},
+  {n:'Coco',r:'Peluche de Clementina',plush:'pet',tag:'De mi propuesta',p:'Un perrito de peluche café con orejas largas. Clementina duerme con él y hace los sonidos de los animales.',say:'“Woof! Moo! Quack!”',sw:[],
+   id:'Exception to the species: Coco is a soft round plush toy, brown #D9A066 body, tan belly, long floppy dark brown ears, navy dot eyes with white highlights, rosy cheeks, tiny stubby arms and feet, the same rounded pear silhouette as Dunni. Matte felt texture. It is a toy inside the DUNNO world, not a DUNNO person.',out:'No clothing.'}]},
+ {g:'Los Rescatados',d:'Siete perritos adoptados de refugios. Cada uno vive con un Dunno y cuenta, con final feliz, cómo encontró su casa. Así sembramos la idea de rescatar y adoptar.',items:[
   {n:'Camilo',r:'Poodle',pet:{k:'poodle',c:'#FFFFFF',acc:'#BBF000'},tag:'Rescatado',p:'Lo encontraron en un parque buscando a su familia. Lo adoptaron Maddy y Lulú, y ahora es el guardián de la puerta de la casa Dunno.',say:'“Woof! Welcome home!”',sw:['#FFFFFF','#072A77','#BBF000'],
    id:'Camilo, a white standard poodle with neat sculptural pom-pom curls on head, ears, tail and ankles, proud friendly posture.',out:'Lime collar with a small navy heart tag.'},
   {n:'Lola',r:'Poodle',pet:{k:'poodle',c:'#FFFFFF',acc:'#FF5F94',bow:1,small:1},tag:'Rescatado',p:'Llegó al refugio junto con Camilo. Los adoptaron juntos porque no se querían separar. Es coqueta y le encanta bailar con Lulú.',say:'“Together is better!”',sw:['#FFFFFF','#072A77','#FF5F94'],
@@ -282,7 +296,9 @@ const G=[
   {n:'Rosendo',r:'Poodle gordito',pet:{k:'poodle',c:'#FFFFFF',acc:'#FFEE15',fat:1},tag:'Rescatado',p:'Lo adoptaron ya grandecito. Es el más tranquilo de todos, siempre está tomando la siesta y espera sus galletas de perro con la Abuela Bea.',say:'“Is that a dog cookie?”',sw:['#FFFFFF','#072A77','#FFEE15'],
    id:'Rosendo, a chubby round older white poodle, plump body, short soft pom-pom curls, sleepy happy half-closed eyes, a gentle grandpa vibe.',out:'Yellow bandana.'},
   {n:'Clementina',r:'Chihuahua con cara de galgo',pet:{k:'slim',c:'#FFFFFF',acc:'#64D722'},tag:'Rescatado',p:'Llegó muy flaquita y asustada; con paciencia aprendió a confiar. Es chiquita, con cara larga de galgo, y es la más rápida. Vive con Pia.',say:'“I’m small but I’m fast!”',sw:['#FFFFFF','#072A77','#64D722'],
-   id:'Clementina, a very small chihuahua mix with a long narrow greyhound-like snout, slender legs, large upright ears, alert sweet eyes.',out:'Green harness with a tiny navy tag.'}]},
+   id:'Clementina, a very small chihuahua mix with a long narrow greyhound-like snout, slender legs, large upright ears, alert sweet eyes.',out:'Green harness with a tiny navy tag.'},
+  {n:'Bolo',r:'Perrito de la casa',tag:'Rescatado',p:'El primero de la casa: lo adoptó toda la familia Dunno cuando era cachorro. Blanco mate, orejas marinas y collar lima con placa “?”. Es el jefe de la manada de rescatados.',say:'“Woof woof!”',sw:['#FFFFFF','#072A77','#BBF000'],
+   id:'Small friendly puppy in the DUNNO material language: pure white matte body, navy floppy ears, navy eyes, long legs for a dog, sculptural simplified shapes.',out:'Lime collar with a small navy tag.'}]},
  {g:'Los pajaritos del jardín',d:'Viven libres y visitan el comedero del Abuelo Gus. Nunca en jaula: enseñan a cuidar a los pájaros sin encerrarlos. Cantan los “tweet tweet” de los coros.',items:[
   {n:'Pío',r:'Canario',pet:{k:'bird',c:'#FFEE15',acc:'#FF5F94'},p:'El primero en despertar. Canta el “good morning” desde la ventana de Maddy y lleva el ritmo de las canciones.',say:'“Tweet! Good morning!”',sw:['#FFEE15','#072A77','#FF5F94'],
    id:'Pío, a small round canary bird in matte yellow #FFEE15, simplified sculptural feathers, navy eyes, tiny pink beak.',out:'No clothing.'},
@@ -296,9 +312,22 @@ const NEG=`Avoid human skin tones, pink ears, skin pores, photorealism, normal h
 $('master').textContent=MASTER;$('neg').textContent=NEG;
 const POSE='Three-quarter view, neutral standing pose with a small open-hand wave';
 const PET=`Original stylized 3D animal character for the DUNNO universe (no humans). Simplified sculptural shapes, matte satin materials, no realistic fur strands, navy expressive eyes, friendly expression, premium animated-feature lighting, neutral soft key light, clean contact shadows, neutral light gray studio background. Full body, three-quarter view, standing. No text, logo or watermark. Keep the exact same shapes, colors and accessories across all related images. Character: `;
-const promptFor=c=>c.pet?PET+c.id+' Accessory: '+c.out+'\n\nNEGATIVE: photorealism, realistic fur, scary, sad or hurt animal, cage, glossy plastic, extra legs, cropped feet, text.':(c.n==='Dunni'||c.n==='Bolo')
+const promptFor=c=>c.plush?`${c.id} Three-quarter view, sitting upright. Full body, neutral light gray studio background, premium animated-feature lighting, clean contact shadows. No text, logo or watermark. Keep the exact same shape and colors across all related images.`:c.pet?PET+c.id+' Accessory: '+c.out+'\n\nNEGATIVE: photorealism, realistic fur, scary, sad or hurt animal, cage, glossy plastic, extra legs, cropped feet, text.':(c.n==='Dunni'||c.n==='Bolo')
   ?`${c.id} ${c.out} ${POSE.replace('with a small open-hand wave','')}. Full body, neutral light gray studio background, premium animated-feature lighting, clean contact shadows. No text, logo or watermark.`
   :MASTER.replace('[IDENTITY]',c.id).replace('[OUTFIT]',c.out).replace('[POSE]',POSE)+'\n\nNEGATIVE: '+NEG;
+const PC={dunni:['#FC652E','#FFB08A','#FFD23F','star'],mom:['#FF8FB8','#FFD1E2','#F0569A','bow'],dad:['#01539D','#7FB3E8','#0B2F5E','glasses'],sis:['#9B7BFF','#D6C9FF','#FFD23F','pony'],bro:['#5ED6A6','#C6F2DF','#FC652E','cap'],grandma:['#C9D77F','#EEF3CC','#F4F4F4','bun'],grandpa:['#7FD3FF','#D4F0FF','#F4F4F4','mustache'],baby:['#FFD23F','#FFF0B3','#7FD3FF','pacifier'],pet:['#D9A066','#F3D6B5','#8A5A2B','ears']};
+const plushSVG=(k,label)=>{const [b,be,h,acc]=PC[k];let x='';
+ if(acc==='star')x=`<path d="M100 8l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="${h}" stroke="#E0A800" stroke-width="3" stroke-linejoin="round"/>`;
+ if(acc==='bow')x=`<path d="M100 40l-26-14v28zM100 40l26-14v28z" fill="${h}"/><circle cx="100" cy="40" r="8" fill="#fff"/>`;
+ if(acc==='glasses')x=`<g fill="none" stroke="${h}" stroke-width="5"><circle cx="78" cy="98" r="17"/><circle cx="122" cy="98" r="17"/><path d="M95 98h10"/></g>`;
+ if(acc==='pony')x=`<circle cx="150" cy="56" r="16" fill="${h}"/><circle cx="50" cy="56" r="16" fill="${h}"/>`;
+ if(acc==='cap')x=`<path d="M48 62q52-50 104 0z" fill="${h}"/><rect x="100" y="56" width="62" height="10" rx="5" fill="#D9481A"/>`;
+ if(acc==='bun')x=`<circle cx="100" cy="26" r="18" fill="${h}" stroke="#ddd"/>`;
+ if(acc==='mustache')x=`<path d="M78 128q22-14 44 0q-22 6-44 0z" fill="${h}" stroke="#ddd"/>`;
+ if(acc==='pacifier')x=`<circle cx="100" cy="132" r="9" fill="${h}"/><rect x="88" y="124" width="24" height="7" rx="3" fill="#01539D"/>`;
+ const ears=acc==='ears'?`<ellipse cx="46" cy="76" rx="16" ry="32" fill="${h}" transform="rotate(-20 46 76)"/><ellipse cx="154" cy="76" rx="16" ry="32" fill="${h}" transform="rotate(20 154 76)"/>`:'';
+ const mouth=acc==='pacifier'?'':`<path d="M84 124q16 16 32 0" stroke="#072A77" stroke-width="5" fill="#D9481A" stroke-linecap="round"/>`;
+ return `<svg viewBox="0 0 200 220" class="fig" aria-label="${label}"><ellipse cx="100" cy="212" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><ellipse cx="68" cy="200" rx="20" ry="12" fill="${b}"/><ellipse cx="132" cy="200" rx="20" ry="12" fill="${b}"/>${ears}<path d="M100 34c46 0 74 34 74 84 0 48-30 82-74 82s-74-34-74-82c0-50 28-84 74-84z" fill="${b}"/>${acc==='star'?`<path d="M60 52q40-30 80 0q-10-20-40-22q-30 2-40 22z" fill="${h}"/>`:''}<ellipse cx="100" cy="160" rx="44" ry="34" fill="${be}"/><ellipse cx="34" cy="138" rx="12" ry="22" fill="${b}" transform="rotate(25 34 138)"/><ellipse cx="166" cy="138" rx="12" ry="22" fill="${b}" transform="rotate(-25 166 138)"/><ellipse cx="78" cy="98" rx="10" ry="13" fill="#072A77"/><ellipse cx="122" cy="98" rx="10" ry="13" fill="#072A77"/><circle cx="81" cy="93" r="4" fill="#fff"/><circle cx="125" cy="93" r="4" fill="#fff"/><circle cx="62" cy="118" r="9" fill="#FF8FB8" opacity=".7"/><circle cx="138" cy="118" r="9" fill="#FF8FB8" opacity=".7"/>${mouth}<text x="100" y="172" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="30" fill="${b}">?</text>${acc!=='ears'?x:''}</svg>`};
 const dunniSVG=`<svg viewBox="0 0 200 220" class="fig" aria-label="Dunni"><ellipse cx="100" cy="212" rx="56" ry="8" fill="rgba(0,0,0,.12)"/><ellipse cx="68" cy="200" rx="20" ry="12" fill="#E85A26"/><ellipse cx="132" cy="200" rx="20" ry="12" fill="#FC652E"/><path d="M100 34c46 0 74 34 74 84 0 48-30 82-74 82s-74-34-74-82c0-50 28-84 74-84z" fill="#FC652E"/><path d="M60 52q40-30 80 0q-10-20-40-22q-30 2-40 22z" fill="#FFD23F"/><ellipse cx="100" cy="160" rx="44" ry="34" fill="#FFB08A"/><ellipse cx="34" cy="138" rx="12" ry="22" fill="#FC652E" transform="rotate(25 34 138)"/><ellipse cx="166" cy="138" rx="12" ry="22" fill="#FC652E" transform="rotate(-25 166 138)"/><ellipse cx="78" cy="98" rx="10" ry="13" fill="#072A77"/><ellipse cx="122" cy="98" rx="10" ry="13" fill="#072A77"/><circle cx="81" cy="93" r="4" fill="#fff"/><circle cx="125" cy="93" r="4" fill="#fff"/><circle cx="62" cy="118" r="9" fill="#FF8FB8" opacity=".7"/><circle cx="138" cy="118" r="9" fill="#FF8FB8" opacity=".7"/><path d="M84 124q16 16 32 0" stroke="#072A77" stroke-width="5" fill="#D9481A" stroke-linecap="round"/><text x="100" y="172" text-anchor="middle" font-family="Baloo 2,sans-serif" font-weight="800" font-size="30" fill="#FC652E">?</text><path d="M100 8l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z" fill="#FFD23F" stroke="#E0A800" stroke-width="3" stroke-linejoin="round"/></svg>`;
 const bolo=`<svg viewBox="0 0 160 140" class="fig" style="width:80%;height:70%" aria-label="Silueta pendiente de Bolo"><ellipse cx="80" cy="134" rx="52" ry="5" fill="rgba(0,0,0,.1)"/><rect x="36" y="62" width="78" height="34" rx="17" fill="#fff" stroke="#E2E2DC"/><rect x="42" y="86" width="10" height="44" rx="5" fill="#fff" stroke="#E2E2DC"/><rect x="98" y="86" width="10" height="44" rx="5" fill="#fff" stroke="#E2E2DC"/><path d="M36 72q-16-6-20-22" stroke="#E2E2DC" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="118" cy="50" r="24" fill="#fff" stroke="#E2E2DC"/><ellipse cx="100" cy="52" rx="8" ry="18" fill="#072A77"/><ellipse cx="136" cy="52" rx="8" ry="18" fill="#072A77"/><circle cx="112" cy="48" r="3" fill="#072A77"/><circle cx="124" cy="48" r="3" fill="#072A77"/><ellipse cx="118" cy="58" rx="5" ry="4" fill="#072A77"/><rect x="104" y="70" width="28" height="7" rx="3" fill="#BBF000"/></svg>`;
 const petSVG=c=>{const o=c.pet,col=o.c,st=col==='#FFFFFF'?'#DCDCD5':'#041A4D',eye=o.eye||'#072A77',a=o.acc;
@@ -320,8 +349,8 @@ const sil=c=>{if(c.n==='Bolo')return bolo;const h='#072A77',[a,b]=c.fit;return `
 const TAGC={'Rescatado':'#64D722','Existe':'#BBF000','Nombre nuevo':'#FFEE15','De mi propuesta':'#FFB08A','Por generar':'#FF5F94'};
 let k=0;const ALL=[];
 $('groups').innerHTML=G.map(g=>`<div><div class="gh"><h3 style="font-size:24px">${g.g}</h3><p class="muted">${g.d}</p></div><div class="grid">${g.items.map(c=>{
-  const i=k++;ALL.push(c);const tag=c.tag||'Por generar';
-  const ph=c.img?`<img src="img/${c.img}" alt="${esc(c.n)}" loading="lazy">`:(c.svg?dunniSVG:c.pet?petSVG(c):sil(c));
+  if(c.plush&&!c.sw.length)c.sw=PC[c.plush].slice(0,3);const i=k++;ALL.push(c);const tag=c.tag||'Por generar';
+  const ph=c.img?`<img src="img/${c.img}" alt="${esc(c.n)}" loading="lazy">`:(c.plush?plushSVG(c.plush,esc(c.n)):c.pet?petSVG(c):sil(c));
   return `<article class="ch"><div class="ph">${ph}<span class="tag" style="background:${TAGC[tag]}">${tag}</span></div><div class="bd"><h3>${c.n}<small>${c.r}</small></h3><p>${c.p}</p><span class="say">${c.say}</span><div class="sw">${c.sw.map(s=>`<i style="background:${s}" title="${s}"></i>`).join('')}</div>${c.id?`<button class="copy" data-char="${i}">Copiar prompt</button>`:''}</div></article>`}).join('')}</div></div>`).join('');
 
 /* ── Temporada ─────────────────────────────────── */
