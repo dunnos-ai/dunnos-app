@@ -1,0 +1,26 @@
+{
+  "formato": "Dunno Reel v1",
+  "video": "../salida/video03_enfermera_panama.mp4",
+  "words": "03_enfermera_words.json",
+  "assets": "/tmp/claude-0/s/203021271104/scratchpad/edit/assets",
+  "shift_y": 260,
+  "headlines": [
+    {"bloque": "1 gancho", "t0": 0.05, "t1": 2.35, "parts": [{"text": "¿ERES", "style": "dark", "at": 0.08}, {"text": "ENFERMERA?", "style": "green", "at": 0.40}]},
+    {"bloque": "2 dato", "t0": 2.35, "t1": 4.25, "parts": [{"text": "ESTADOS UNIDOS", "style": "dark", "at": 2.40}, {"text": "CANADÁ", "style": "green", "at": 3.36}]},
+    {"bloque": "2 dato", "t0": 4.25, "t1": 6.25, "parts": [{"text": "TODO EN INGLÉS", "style": "green", "at": 4.80}]},
+    {"bloque": "4 método", "t0": 9.40, "t1": 12.30, "parts": [{"text": "MÉTODO", "style": "dark", "at": 9.88}, {"text": "SISTEMATIZADO", "style": "green", "at": 10.36}]},
+    {"bloque": "4 método", "t0": 13.50, "t1": 14.75, "parts": [{"text": "TURNOS DE NOCHE", "style": "green", "at": 13.64}]}
+  ],
+  "icons": [
+    {"t0": 0.40, "t1": 2.35, "icon": "stethoscope", "side": "L"},
+    {"t0": 3.36, "t1": 4.25, "icon": "plane", "side": "L"},
+    {"t0": 4.80, "t1": 6.25, "icon": "languages", "side": "L"},
+    {"t0": 9.88, "t1": 12.30, "icon": "cog", "side": "L"},
+    {"t0": 13.64, "t1": 14.75, "icon": "moon", "side": "L"}
+  ],
+  "cards": [
+    {"bloque": "3 cortinilla", "t0": 6.30, "t1": 7.15, "icon": "clipboard-check", "title": "INGLÉS", "sub": "EXAMEN, ENTREVISTA Y PACIENTES"}
+  ],
+  "brand": {"bloque": "5 marca", "t0": 14.80, "t1": 16.24},
+  "end": {"bloque": "6 cierre", "dur": 2.5, "l1": "AGENDA TU", "stamp": "EVALUACIÓN", "l3": "GRATIS.", "url": "INGLESINDIVIDUAL.COM"}
+}

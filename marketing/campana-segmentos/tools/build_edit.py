@@ -250,7 +250,11 @@ def card_frame(t, c):
     ty = 1360 + 60 * (1 - out_cubic((lt - 0.08) / 0.3))
     paste_scaled(fr, tl, W / 2, ty, 1, alpha=clamp((lt - 0.08) / 0.15))
     if c.get("sub"):
-        sb = label(c["sub"], GREEN, size=c.get("sub_size", 84), padx=26, pady=10, radius=14)
+        ss = c.get("sub_size", 84)
+        while True:
+            sb = label(c["sub"], GREEN, size=ss, padx=26, pady=10, radius=14)
+            if sb.width - 28 <= SAFE[2] - SAFE[0] or ss <= 40: break
+            ss -= 4
         paste_scaled(fr, sb, W / 2, 1530, out_back((lt - 0.18) / 0.3), alpha=clamp((lt - 0.18) / 0.1))
     return fr
 

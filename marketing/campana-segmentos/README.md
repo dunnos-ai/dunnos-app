@@ -70,7 +70,7 @@ Nota de veracidad: si una ciudad no tiene sede real, presentarla como universo/f
 
 | 02 Doctores | `ALE_DUNNO_V01` | ALE DUNNO | `eHKem1ldxgPwj0vxBYB6` (11.8 s) / `B1sRTZpBAvrr8vlxbcxd` (12.4 s) | pendiente de elegir |
 
-Flows de ElevenLabs: video 01 `tlROBWYxnmdnw7aSDEKn` · video 02 `3OiY2px9oodft4TVhfRb`.
+Flows de ElevenLabs: video 01 `tlROBWYxnmdnw7aSDEKn` · video 02 `3OiY2px9oodft4TVhfRb` · video 03 `Sa4ssXN2b9lQm1l0cfo4`.
 
 ## Producción
 
@@ -79,6 +79,8 @@ Flows de ElevenLabs: video 01 `tlROBWYxnmdnw7aSDEKn` · video 02 `3OiY2px9oodft4
 | 01 Ingenieros · Monterrey | `iNF5NAmMLFPLVnT3FM7q` (gpt-image-2.5 + ref. ingeniero) | HeyGen Avatar 6 Turbo `qw40zXnrhBoyMXA2tNV9`, 12.8 s, 1080×1920 | ~2,185 | Listo para post (logo + subtítulos) |
 
 | Reel Isaac · Chihuahua | Isaac sobre verde `3NA6ycMTF5mxjPGPF3Eg` + fotos reales de las sedes | HeyGen `ITglq5RxZMNRvu1136re` (11.9 s) + edición `tools/build_reel.py` | ~2,370 | Listo (13.6 s) |
+
+| 03 Enfermeras · Ciudad de Panamá | `ENFERMERA_DUNNO_V01` nuevo, `82FHfA20YejOiNX7wALx` (gpt-image-2.5, refs. Ale + ingeniero como especie/estilo) · voz Naty toma A `MtRNse9NL7JPTbY4q9mr` 16.2 s | HeyGen Avatar 6 Turbo `7Rjp6OisudZmAzRDHPy3`, 16.0 s · edición Formato v1 `specs/03_enfermera.json` | ~3,520 (voz 272 + escena 675 + HeyGen 2,575) | Listo (19.0 s) |
 
 **Técnica "Dunnos en el mundo real":** generar al Dunno sobre verde croma (#00FF00) con su referencia, animarlo con HeyGen
 (conserva el verde), recortarlo con `chromakey` y ponerlo sobre fotos reales. Así el wordmark de Inglés Individual que aparece
