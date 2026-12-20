@@ -123,3 +123,41 @@ Al elegir una por personaje se guarda en la biblioteca y su `voice_id` queda fij
 | LORRY (teacher) | `ogTlVDiWa2634y020kp2` | `WWoo3cdxDjvcSfTxpouP` | `KI5JLQ2RsrOGXXd3dZT1` |
 | MADDY (student) | `H5yvoKiV99Tqp07ePWpl` | `9TWY66njqQryUcZaLTww` | `UT3jkIjDnD32nsQgZ6xB` |
 | RITTER (student) | `r76Jz192tQRHxGGUQnvq` | `VZLmtYgUd8FKBz7GhlcC` | `nPgWaruw0lcF4Jw0Haxx` |
+
+## Plantilla de variedad — estilo "ingeniero" (escena 3D completa)
+
+Una parte fija (identidad + estilo) y siete casillas que se cambian. Para que dos videos se vean distintos,
+se cambian al menos 3 casillas: escenario, plano y acción como mínimo.
+
+```
+IDENTITY (fixed): Use the attached [PERSONAJE] reference as an absolute identity lock: same face, hair,
+eyes, outfit and proportions. DUNNO species: pure white #FFFFFF matte satin skin with neutral gray shading
+only, no blush, very short torso, long legs, long gently curved arms, large hands with five elongated
+fingers, oversized rounded navy shoes.
+STYLE (fixed): premium animated-feature 3D film still, cinematic depth of field, soft key light,
+clean contact shadows, rich but controlled color, skin stays white. Vertical 9:16, empty space in the
+top third for a title. No text, no logos, no watermark.
+
+WORLD: [ESCENARIO] in [CIUDAD], [DETALLE LOCAL].
+PROPS: [UTILERÍA DE LA PROFESIÓN].
+LIGHT: [HORA / CLIMA].
+SHOT: [PLANO / LENTE].
+ACTION: [PERSONAJE] [ACCIÓN], looking into the lens, mouth slightly open as if starting to speak.
+```
+
+| Casilla | Opciones |
+|---|---|
+| ESCENARIO | su lugar de trabajo · aula de Inglés Individual · cafetería · azotea · coche/transporte · aeropuerto · su casa de noche |
+| DETALLE LOCAL | Cerro de la Silla (MTY) · Monserrate (Bogotá) · Ángel de la Independencia (CDMX) · Andes nevados (Santiago) · metrocable (Medellín) · Miraflores (Lima) |
+| UTILERÍA | casco y planos (ingeniero) · estetoscopio y bata (médico) · expedientes (abogado) · laptop con gráficas (contador) · maqueta (arquitecto) · celular y portafolio (ventas) · mochila (universitario) |
+| HORA / CLIMA | mañana dorada · mediodía nublado · atardecer naranja · noche con neón · lluvia en la ventana |
+| PLANO | medio frontal 35 mm · americano 3/4 · cenital bajo 24 mm (heroico) · sobre el hombro hacia la cámara · gran plano general con el Dunno pequeño |
+| ACCIÓN | señala a la cámara · se quita el casco y sonríe · camina hacia la cámara · se gira desde el escritorio · levanta 3 dedos · sostiene un cuaderno "English" en blanco |
+| GANCHO (voz) | "Si eres…" · "¿Sabías que…?" · "Lo que nadie te dice de…" · "POV: tu jefe te habla en inglés" · "3 errores de…" |
+
+Variaciones del bloque de animación (se agrega una línea al bloque base):
+- `Camera: slow push-in.` · `Camera: gentle orbit 15° to the right.` · `Camera: handheld documentary sway.`
+- `Halfway through, he turns from the desk to face the camera.` · `He walks two steps toward the camera while talking.`
+
+Antes de producir una serie, generar 4 keyframes de la misma escena con casillas distintas (una imagen ≈ créditos bajos)
+y elegir; solo la elegida pasa a HeyGen (≈150 créditos/s).
