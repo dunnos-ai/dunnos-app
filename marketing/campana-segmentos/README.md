@@ -208,3 +208,26 @@ para no tener que usar `shift_y`. Añadir al prompt: `Leave the top 30% of the f
 
 **Ganchos para rotar:** "¿Eres [profesión]?" · "Lo que nadie te dice de…" · "Deja de [error] si quieres [resultado]" ·
 "POV: tu jefe te habla en inglés" · "¿Sabías que [dato]?"
+
+## Biblioteca de personajes del usuario (Drive, 20 dic 2026)
+
+Carpeta de Drive `1m_cdeF_mI3XfqEZsxai3sEmGFxx0q8LF`. Copias locales en `refs/drive/` (fuera del repo, como las demás
+imágenes de personajes). Estas imágenes reemplazan a las fichas de fundadores generadas solo con texto: **toda escena nueva
+parte de una de estas referencias** (conectada con `connect_from`), no de un personaje generado desde cero.
+
+| Archivo local | Personaje | Drive ID | Uso sugerido |
+|---|---|---|---|
+| `KEEN_DUNNO_base.jpg` | KEEN — teacher (chongo, top lima, pantalón rosa) | `1PQbje0thK1duvFOWiF66ShKhbyOADqcD` | Conductora de "Nuestro curso", clases |
+| `KEEN_DUNNO_bailando.png` | KEEN — pose dinámica | `1ZpWUpJZcKVqH_x2Ur1t2hnTVaCUoDEmQ` | Cortinillas / celebración |
+| `KEEN_DUNNO_pingpong.png` | KEEN — ping-pong | `1HepH72PxqgHBmKnwOGFy7b7JJZo7N_9o` | "Práctica constante", conversación ida y vuelta |
+| `LORRY_DUNNO_base.jpg` | LORRY — teacher (bigote, chamarra amarilla) | `1lduB7UpNCg7HPdXnsBtZ8agOgMtdUvQx` | Teacher con humor, tips |
+| `MADDY_DUNNO_base.jpg` | MADDY — student (bob, playera de corazones) | `1FGpvl1sR6HltyQTXGZ7v8KwEh3EcjtsZ` | Universitarios |
+| `RITTER_DUNNO_base.jpg` | RITTER — student (camisa lima a rayas) | `16dhdXF5VSjGuxSvBqkemRsTUJrJ_46rW` | Universitarios, "POV" |
+| `EJECUTIVO_DUNNO.png` | Ejecutivo de traje | `1ID2VzyFTatTN-U1JDfYgq0a_JrcMgo6S` | Abogados, contadores, ventas |
+| `CORREDOR_DUNNO_verde_a/b.png`, `CORREDOR_DUNNO_marino.png` | Corredor (3 versiones) | `1PoIw2s68WY6oMkhE01nUfy_luv1X-HPS`, `1YuhBRitH9F_Zz3p8K7Teb8DF4YmRglX3`, `1OzwougtNwTmIuTvadoVcSlnvOL6exhTN` | "Avanza a tu ritmo", metas |
+| `ATLETA_DUNNO_corriendo/cansado.png` | Atleta afro con banda | `196ITFEOVSDc-Y4wz6iHZKdLPc0xHhyho`, `1qHDQocX1mvi335dWpX7yez_Kp4zIA9sy` | Antes/después: "cansado de no avanzar" |
+| `FRANCES_DUNNO.png` | Dunno francés | `1XU4z2lBYhTmPDEVgFxjnsA1Nc7SC6UU6` | Viajes, "el inglés te abre el mundo" |
+| `ALEMAN_DUNNO.png` | Dunno alemán | `1vDwuy4FfkjbO4g7Q6wDu5c1ay3l-k5rn` | Viajes, intercambio |
+| `AUDIFONOS_DUNNO.png` | Barbón con audífonos y boca de cierre | `14RHbB_Ow59PctFi3kYsRSN86jxPloF9o` | Gag "no entiendo / no me atrevo a hablar" — estilo distinto (contornos, piernas cortas), revisar antes de usar como conductor |
+
+Para usarlas en ElevenLabs hay que subirlas a la biblioteca de assets (como Isaac, ingeniero y Ale) y anotar aquí su asset id.
