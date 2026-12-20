@@ -1,6 +1,6 @@
 {
  "formato": "Dunno Reel v1",
- "video": "../salida/video08_keen_buenosaires_x125.mp4",
+ "video": "../salida/video08_keen_ampliada_x125.mp4",
  "words": "08_keen_words_x125.json",
  "assets": "/tmp/claude-0/s/203021271104/scratchpad/edit/assets",
  "headlines": [
@@ -122,6 +122,5 @@
   "l3": "GRATIS.",
   "url": "INGLESINDIVIDUAL.COM"
  },
- "fit_scale": 0.84,
  "velocidad": "x1.25 (voz y video)"
 }
