@@ -194,6 +194,8 @@ Muestra: `salida/video01_ingeniero_formato_v1.mp4` (spec `specs/01_ingeniero.jso
 
 **Técnico:** 1080×1920, 30 fps, MP4 H.264/AAC, 15–20 s con cierre. Zona segura x 60–960, y 220–1500.
 
+**Imagen de fondo inicial (regla del usuario, 20 dic 2026):** toda escena que entra a HeyGen se genera ya en vertical 9:16 a **1080×1920** (mínimo 720p). En gpt-image-2.5 usar `custom_width: 1080, custom_height: 1920` (no `aspect_ratio` + `1K`, que da 720×1280). Verificar el tamaño con `creative_get_flow_node` antes de animar. Salida final siempre 1080×1920, 30 fps, MP4 H.264 + AAC (o MOV); `build_edit.py` ya reescala/convierte el crudo de HeyGen (25 fps) a 30 fps.
+
 | Bloque | Tiempo | Contenido |
 |---|---|---|
 | 1 Gancho | 0–2 s | Dunno ya en movimiento + titular de 2 partes (negro + verde) que nombra al público |
@@ -223,7 +225,7 @@ parte de una de estas referencias** (conectada con `connect_from`), no de un per
 
 | Archivo local | Personaje | Drive ID | Uso sugerido |
 |---|---|---|---|
-| `KEEN_DUNNO_base.jpg` | KEEN — teacher (chongo, top lima, pantalón rosa) · ElevenLabs asset `dDD3zVzVc9q30TikvA7I` | `1PQbje0thK1duvFOWiF66ShKhbyOADqcD` | Conductora de "Nuestro curso", clases |
+| `KEEN_DUNNO_base.jpg` | KEEN — teacher (chongo, top lima, pantalón rosa) · ElevenLabs asset `dDD3zVzVc9q30TikvA7I` · escena 08 en 1080×1920 con 6 sillas: generación `6MRETrGb2logPzWlE8Dr` (nodo `p9nBCMcZC5ME5S2bd83I`, ~502 créditos) | `1PQbje0thK1duvFOWiF66ShKhbyOADqcD` | Conductora de "Nuestro curso", clases |
 | `KEEN_DUNNO_bailando.png` | KEEN — pose dinámica | `1ZpWUpJZcKVqH_x2Ur1t2hnTVaCUoDEmQ` | Cortinillas / celebración |
 | `KEEN_DUNNO_pingpong.png` | KEEN — ping-pong | `1HepH72PxqgHBmKnwOGFy7b7JJZo7N_9o` | "Práctica constante", conversación ida y vuelta |
 | `LORRY_DUNNO_base.jpg` | LORRY — teacher (bigote, chamarra amarilla) | `1lduB7UpNCg7HPdXnsBtZ8agOgMtdUvQx` | Teacher con humor, tips |
