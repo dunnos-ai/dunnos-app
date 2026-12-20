@@ -62,6 +62,14 @@ Nota de veracidad: si una ciudad no tiene sede real, presentarla como universo/f
 4. **Post:** wordmark oficial de Inglés Individual y de Dunnos compuestos encima (nunca generados),
    subtítulos DM Sans Bold, CTA final. Revisar QA del Prompt Maestro §08 (5 dedos, piel blanca, sin deriva).
 
+## Tomas de voz elegidas
+
+| Video | Personaje | Voz | Toma (generation_id) | Duración |
+|---|---|---|---|---|
+| 01 Ingenieros | `INGENIERO_DUNNO_V01` | Rafael | `admlCaJJUKKsm0680hPW` (toma B) | 12.9 s |
+
+Flow de ElevenLabs del video 01: `tlROBWYxnmdnw7aSDEKn`.
+
 ## Bloque de prompt — keyframe
 
 ```
