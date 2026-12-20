@@ -34,7 +34,7 @@ exacto del brandbook p. 07 + control negativo, siempre con la referencia de Isaa
 
 1. **Gancho (0–2 s):** "Si eres [profesión] de [rango de edad]…" — con un gesto visual del oficio.
 2. **Dolor (2–5 s):** la situación concreta donde el inglés le falta.
-3. **Método (5–9 s):** "método sistematizado", clases individuales, a tu ritmo.
+3. **Método (5–9 s):** "método sistematizado", práctica y entrenamiento, grupos de máximo 6.
 4. **Cierre (9–12 s):** "Inglés Individual. Te esperamos en [ciudad]." (CTA y logo se componen en post).
 
 ## Guiones — temporada 1 (voz: ISAAC GM)
@@ -42,13 +42,13 @@ exacto del brandbook p. 07 + control negativo, siempre con la referencia de Isaa
 | # | Segmento | Sede (escena) | Guion |
 |---|---|---|---|
 | 01 | Ingenieros 24–35 | Monterrey — sede industrial, vigas de acero, planos en la mesa | Si eres ingeniero de entre 24 y 35 años, sabes que los mejores proyectos se hablan en inglés. Con nuestro método sistematizado, avanzas paso a paso, como en una obra bien planeada. Inglés Individual. |
-| 02 | Médicos | Bogotá — sala de estudio luminosa, bata blanca colgada | Si eres doctor, ya leíste mil papers en inglés… pero ¿presentarlos en un congreso? Clases individuales, a tu horario de guardia. Inglés Individual: tu siguiente especialidad. |
+| 02 | Médicos | Bogotá — sala de estudio luminosa, bata blanca colgada | Si eres doctor, ya leíste mil papers en inglés… pero ¿presentarlos en un congreso? Aquí no tomas clases: practicas y entrenas, en grupos de máximo seis. Inglés Individual: tu siguiente especialidad. |
 | 03 | Abogados | Ciudad de México — oficina con cubos de vidrio y concreto | Si eres abogado, tus clientes ya cruzan fronteras. Tú también deberías. Inglés para negociar, redactar y convencer. Inglés Individual. |
 | 04 | Contadores / finanzas | Santiago de Chile — vista a la cordillera | Si eres contador y tu próximo jefe está en Nueva York, no basta con saber números. Nuestro curso te lleva de entender a hablar. Inglés Individual. |
-| 05 | Arquitectos / diseñadores | Medellín — terraza con plantas y luz cálida | Si eres arquitecto, tu portafolio ya habla inglés. Ahora te toca a ti. Un método claro, una clase a la vez. Inglés Individual. |
+| 05 | Arquitectos / diseñadores | Medellín — terraza con plantas y luz cálida | Si eres arquitecto, tu portafolio ya habla inglés. Ahora te toca a ti. Un método claro: práctica y entrenamiento, máximo seis por aula. Inglés Individual. |
 | 06 | Ventas / comercial | Lima — sala con neón "Think in English, Speak in English" | Si vendes, sabes que el que habla con el cliente cierra el trato. Habla con el mundo. Inglés Individual. |
 | 07 | Universitarios 18–23 | Guadalajara — mesas de madera clara, sillas negras | Si estás en la uni y quieres ese intercambio, ese internship, esa beca… empieza hoy. Inglés Individual. |
-| 08 | "Nuestro curso" (marca) | Buenos Aires — recepción blanca con wordmark | Nuestro curso no es una clase más. Es tu ritmo, tu nivel, tu meta. Por eso se llama Inglés Individual. |
+| 08 | "Nuestro curso" (marca) | Buenos Aires — recepción blanca con wordmark | ¿Ya tomaste mil cursos de inglés y sigues sin hablarlo? Aquí no damos clases: damos práctica y entrenamiento. Máximo seis personas por aula, con un método sistematizado para avanzar paso a paso. Eso es Inglés Individual. (voz Keen `zKI9y7CzTK3x9QsK26ov`, 14.6 s) |
 
 Nota de veracidad: si una ciudad no tiene sede real, presentarla como universo/ficción Dunno
 (sin dirección, sin "visítanos en") para no prometer una sucursal que no existe.
@@ -179,6 +179,12 @@ en `specs/NN_words.json`; (2) copiar `specs/01_ingeniero.json` y cambiar textos,
 íconos y cortinillas; (3) correr el script. `shift_y` baja al personaje cuando el video trae poco aire arriba.
 Carpeta `assets`: Anton.ttf, DMSans-Bold.ttf, SpaceMono-Bold.ttf, wordmark_black/white.png (wordmark oficial;
 el actual está recortado de la tarjeta final del reel v3) y el paquete npm `lucide-static` en `lucide/`.
+
+## Mensaje de marca (regla del usuario, 20 dic 2026)
+
+Inglés Individual **no da clases: da práctica y entrenamiento**, en grupos de **máximo 6 personas por aula**.
+Nunca escribir "clases", "clases individuales", "tu propio teacher" ni "maestro particular".
+Revisar con el usuario cualquier promesa de horario o resultado ("a tu horario", "en 3 meses") antes de publicar.
 
 ## Formato Dunno Reel v1 (estándar para TikTok e Instagram Reels) — aprobado 20 dic 2026
 
