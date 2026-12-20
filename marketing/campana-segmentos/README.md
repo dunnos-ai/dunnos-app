@@ -89,6 +89,58 @@ es el letrero real de la foto, nunca uno generado. Textos en DM Sans Bold/Black,
 
 Nota: `bytedance-omnihuman-v1.5` no está disponible en la región de la cuenta; HeyGen Avatar 6 Turbo es el modelo por defecto (≈150 créditos/s).
 
+## Siguiente: 02 Médicos · Bogotá (Ale Dunno) — prompts listos (20 dic 2026)
+
+**Guion (voz ALE DUNNO `TPhgPYo3ZqWKJ88xIrNn`, eleven_v4, ~15 s a velocidad normal → ~12 s a x1.25 + cierre 3.1 s ≈ 15 s):**
+
+```
+[warm, curious] Si eres doctor, ya leíste mil papers en inglés… pero ¿presentarlos en un congreso?
+[confident] Aquí no tomas clases: practicas y entrenas, en grupos de máximo seis,
+con un método sistematizado, paso a paso. [smiling] Inglés Individual: tu siguiente especialidad.
+```
+
+Las tomas de voz anteriores de Ale (`eHKem1ld…`, `B1sRTZpB…`) son de un guion previo: regenerar con este.
+
+**Escena (gpt-image-2.5-sunburst, ref. Ale asset `uePxI7Dw49FzGtZRZY0p`, `custom_width 1080`, `custom_height 1920`, quality high):**
+
+```
+Use the attached ALE DUNNO as an absolute identity lock: exact same face, long wavy navy hair worn loose
+over one shoulder, navy eyes and brows, cream short-sleeve jumpsuit with rolled cuffs, shirt collar and
+buttons, brown belt with gold buckle, three gold bangles on the right wrist, wide cuffed trousers, oversized
+rounded navy shoes. DUNNO species: pure white #FFFFFF matte satin skin with neutral gray shading only,
+NO blush, very short torso, long legs, long gently curved arms, large hands with five elongated fingers.
+Same matte felt-like fabric finish. Do not redesign her.
+WORLD: a bright modern English practice room in Bogotá: one light oak table with EXACTLY SIX black shell
+chairs (three on each side, none at the ends, no other chairs in the room), a white doctor's coat hanging
+on a black coat stand, a stethoscope and a stack of medical journals on the table, gray wood-plank floor,
+polished concrete walls, black-framed glass partition, large window with Bogotá's green Andes mountains
+and brick buildings under soft overcast light, plants.
+CEILING: visible concrete ceiling with two minimal black pendant lights.
+LIGHT: soft cool-neutral daylight from the window, gentle warm interior fill.
+SHOT (framing rule): wide frontal 28 mm, camera at chest height. Her FULL figure stands in the LOWER 60%
+of the frame, centered, with visible floor below her shoes (shoes about 12% above the bottom edge).
+The TOP 35% of the frame is clean ceiling and wall, nothing important there, reserved for titles.
+Nothing touches the frame edges.
+ACTION: she faces the camera with a warm, knowing smile, one open hand gesturing toward the table with
+the coat and journals behind her, mouth slightly open as if starting to speak.
+Premium animated-feature 3D render. Vertical 9:16 portrait, 1080x1920. No text, no letters, no logos,
+no watermark, no pink blush, no extra fingers.
+```
+
+**Animación (heygen-avatar6-turbo, 1080p, imagen + voz conectadas):**
+
+```
+Animate the exact input image. Ale Dunno speaks directly to camera in Spanish, matching the audio:
+natural lip sync, natural blinks, a playful raised eyebrow on the congress question, then a confident
+warm smile, broad but precise hand gestures that follow soft arcs, one gesture toward the table, the coat
+and the six chairs behind her, feet planted, full body always in frame, stable locked camera.
+No morphing, no extra fingers, no limb stretching, keep white skin, hair and costume identical every frame.
+```
+
+**Post:** acelerar el crudo x1.25 (`setpts=PTS/1.25`, `atempo=1.25`) y escalar tiempos de palabras; sin `shift_y` ni `fit_scale`.
+
+**Titulares (Formato v1):** ¿ERES / DOCTOR? (ícono stethoscope) → MIL PAPERS / EN INGLÉS (book-open) → ¿Y EN UN / CONGRESO? (presentation) → cortinilla PRÁCTICA / y entrenamiento (dumbbell) → MÁXIMO 6 / POR AULA (users) → MÉTODO / SISTEMATIZADO (cog) → marca → cierre.
+
 ## Bloque de prompt — keyframe
 
 ```
