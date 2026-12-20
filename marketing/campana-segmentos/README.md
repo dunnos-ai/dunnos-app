@@ -68,7 +68,17 @@ Nota de veracidad: si una ciudad no tiene sede real, presentarla como universo/f
 |---|---|---|---|---|
 | 01 Ingenieros | `INGENIERO_DUNNO_V01` | Rafael | `admlCaJJUKKsm0680hPW` (toma B) | 12.9 s |
 
-Flow de ElevenLabs del video 01: `tlROBWYxnmdnw7aSDEKn`.
+| 02 Doctores | `ALE_DUNNO_V01` | ALE DUNNO | `eHKem1ldxgPwj0vxBYB6` (11.8 s) / `B1sRTZpBAvrr8vlxbcxd` (12.4 s) | pendiente de elegir |
+
+Flows de ElevenLabs: video 01 `tlROBWYxnmdnw7aSDEKn` · video 02 `3OiY2px9oodft4TVhfRb`.
+
+## Producción
+
+| Video | Escena (gen. id) | Animación | Créditos | Estado |
+|---|---|---|---|---|
+| 01 Ingenieros · Monterrey | `iNF5NAmMLFPLVnT3FM7q` (gpt-image-2.5 + ref. ingeniero) | HeyGen Avatar 6 Turbo `qw40zXnrhBoyMXA2tNV9`, 12.8 s, 1080×1920 | ~2,185 | Listo para post (logo + subtítulos) |
+
+Nota: `bytedance-omnihuman-v1.5` no está disponible en la región de la cuenta; HeyGen Avatar 6 Turbo es el modelo por defecto (≈150 créditos/s).
 
 ## Bloque de prompt — keyframe
 
