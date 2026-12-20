@@ -33,12 +33,12 @@ Pega este bloque al inicio de cada prompt de imagen o video:
 | 8 | 35–40 s | Pero júntate con gente que ya habla, que practica, que se equivoca en voz alta… | But get close to people who already speak, who practice, who make mistakes out loud… | **en voz alta** |
 | 9 | 40–45 s | …y su fuego no te quema: te enciende. | …and their fire doesn't burn you: it lights you up. | **te enciende** / **lights you up** |
 | 10 | 45–52 s | A mí me pasó: [TU HISTORIA EN UNA FRASE, p. ej. "entré a un grupo que solo hablaba inglés y en tres meses dejé de traducir en mi cabeza"]. | It happened to me: [YOUR ONE-LINE STORY]. | **me pasó** |
-| 11 | 52–57 s | Por eso creamos Inglés Individual: practicas a tu ritmo, pero nunca solo. | That's why we built Inglés Individual: your own pace, never alone. | **nunca solo** / **never alone** |
+| 11 | 52–57 s | Por eso Inglés Individual no es clase: es práctica y entrenamiento en grupos de máximo 6. A tu ritmo, pero nunca solo. | That's why Inglés Individual isn't a class: it's practice and training in groups of six, max. Your own pace, never alone. | **nunca solo** / **never alone** |
 | 12 | 57–60 s | Comenta **FUEGO** y te mando cómo empezar. | Comment **FIRE** and I'll send you how to start. | **FUEGO** / **FIRE** |
 
 > **Ojo con la escena 6:** el dato es del estudio de Framingham (Fowler y Christakis, 2008: 4,739 personas seguidas 20 años; un amigo cercano feliz subía alrededor de un 25 % la probabilidad de ser feliz). Mide **felicidad**, no aprendizaje de idiomas. Por eso el guion dice "el ánimo se contagia" y no inventa una cifra sobre inglés. Si quieres poner el 25 %, que vaya ligado a felicidad.
 
-**Conteo aproximado:** unas 150 palabras en español, cerca de 58 s a ritmo de reel. Si te pasas, recorta primero la escena 8.
+**Conteo aproximado:** unas 160 palabras en español, cerca de 58 s a ritmo de reel. Si te pasas, recorta primero la escena 8.
 
 ---
 
@@ -77,7 +77,7 @@ Extreme close-up: a dim grey ember touching a bright orange ember; at the contac
 Isometric zigzag mountain path at night in layered paper style. Silhouettes walking up, each carrying a glowing speech-bubble ember in the chest, a big campfire waiting at the summit. One figure in the middle turns back to look at the viewer.
 
 **11 — Nunca solo**
-A large campfire seen from behind a circle of many silhouettes; the fire's sparks rise and form, subtly, a constellation shaped like a speech bubble. Warm, triumphant, cream glow at the top.
+A night valley with three or four small campfires, each with an intimate circle of exactly six silhouettes (los grupos de máximo 6); the sparks from every fire rise and join into one shared constellation shaped like a speech bubble.
 
 **12 — CTA**
 Same campfire scene, darker and calmer. Large empty space in the center for the keyword "FUEGO" in Syne ExtraBold with an orange-to-cream glow (added in editing, not generated). Bottom third: room for a fake comment card.
@@ -105,5 +105,11 @@ Same campfire scene, darker and calmer. Large empty space in the center for the 
 > Surround yourself with people who say "I'm just bad at English," and they drain your drive without you noticing.
 > But get close to people who already speak, who practice, who make mistakes out loud… and their fire doesn't burn you: it lights you up.
 > It happened to me: [your one-line story].
-> That's why we built Inglés Individual: your own pace, never alone.
+> That's why Inglés Individual isn't a class: it's practice and training in groups of six, max. Your own pace, never alone.
 > Comment **FIRE** and I'll send you how to start.
+
+---
+
+## 6. Imágenes generadas
+
+Las 12 escenas están en `guiones/imagenes/` (`escena-01-ilustrada.png` a `escena-12.png`, 720×1280) y en `storyboard.png` todas juntas. Se generaron en ElevenLabs con el modelo gpt-image-2.5-sunburst; arriba de los prompts de la sección 3 se usó un bloque de estilo "papel recortado + serigrafía" (ver el prompt de la escena 1 ilustrada en el lienzo "Reel Brasas – Inglés Individual").
