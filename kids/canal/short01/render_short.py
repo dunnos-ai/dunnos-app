@@ -5,14 +5,20 @@ parque y ciudad de niños. Dunni entra al final. Sin video de pago: todo el
 movimiento (saltos, estirar, agacharse, contoneo, sombra, transiciones) se
 calcula aquí.
 
+Termina con la tarjeta de marca (dunnos KIDS + Inglés Individual) de ../endcard.py.
+
 Uso:  python3 render_short.py <fuente.ttf> <salida.mp4>
       FRAMES=0,150,400 python3 render_short.py <fuente.ttf> <prefijo>   (solo PNG de prueba)
 """
 import math, os, subprocess, sys
 from multiprocessing import Pool
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+import endcard  # noqa: E402
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-W, H, FPS, DUR = 1080, 1920, 30, 30.0
+W, H, FPS = 1080, 1920, 30
+T_CARD = 29.4                      # entra la tarjeta final con los logos
+DUR = T_CARD + endcard.CARD
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT, OUT = sys.argv[1], sys.argv[2]
 NAVY, LIME, PINK, YELLOW, GREEN, WHITE = (7, 42, 119), (187, 240, 0), (255, 95, 148), (255, 238, 21), (100, 215, 34), (255, 255, 255)
@@ -225,6 +231,12 @@ RING = [LIME, PINK, YELLOW, GREEN]
 
 def frame(i):
     t = i / FPS
+    if t >= T_CARD:
+        img = endcard.compose(t, T_CARD, scene(T_CARD - 1 / FPS), FONT)
+        a = min(1.0, (DUR - t) / 0.35)
+        if a < 1:
+            img = Image.blend(Image.new('RGBA', (W, H), (255, 255, 255, 255)), img, max(0.0, a))
+        return img.convert('RGB').tobytes()
     img = scene(t)
     for n, T in enumerate(CUTS):                    # transición: círculo que se abre con anillo de color
         if n == 2:                                  # 20 s: mismo parque, el zoom ya hace la transición
@@ -243,7 +255,7 @@ def frame(i):
                 rd.ellipse((cx - r - w, cy - r - w, cx + r + w, cy + r + w), outline=RING[n] + (255,), width=w)
                 rd.ellipse((cx - r - 2 * w, cy - r - 2 * w, cx + r + 2 * w, cy + r + 2 * w), outline=WHITE + (255,), width=12)
             img = out
-    a = min(1.0, t / 0.25, (DUR - t) / 0.35)
+    a = min(1.0, t / 0.25)
     if a < 1:
         img = Image.blend(Image.new('RGBA', (W, H), (255, 255, 255, 255)), img, max(0.0, a))
     return img.convert('RGB').tobytes()
@@ -258,7 +270,7 @@ if __name__ == '__main__':
     cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
            '-i', f'{HERE}/cancion_stretch_with_maddy.mp3', '-map', '0:v', '-map', '1:a',
            '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-r', str(FPS),
-           '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', OUT]
+           '-c:a', 'aac', '-b:a', '192k', '-af', 'apad', '-t', f'{DUR:.2f}', '-movflags', '+faststart', OUT]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     with Pool(os.cpu_count()) as pool:
         for buf in pool.imap(frame, range(int(DUR * FPS)), chunksize=4):
