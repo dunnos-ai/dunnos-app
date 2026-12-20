@@ -32,6 +32,13 @@ def load_cut(name):
 
 
 MADDY = load_cut('maddy_recorte.png')
+import maddy_rig  # noqa: E402
+RIG = maddy_rig.MaddyRig()
+
+
+def maddy(t, amp):
+    """Maddy con el rig: saluda con el brazo (amp 0..1) y parpadea sola."""
+    return RIG.sprite(maddy_rig.wave_at(t) * amp if amp else 0.0, maddy_rig.blink_at(t))
 DUNNI = load_cut('dunni_recorte.png')
 FACE_M = (405, 175)                # cara de Maddy dentro del recorte
 PAD = 1.10                         # fondos un poco más grandes para el parallax
@@ -168,7 +175,7 @@ def scene(t):
         c = background('cuarto', t).convert('RGBA')
         y, sq = hop(t - 0.7, 2 * BEAT, 26) if t > 0.7 else (0.0, 0.0)
         sway = 5 * math.sin(2 * math.pi * t / (2 * BEAT))
-        place(c, MADDY, W / 2, FLOOR, 0.85 * back_out(t / 0.7), 1 + 0.06 * sq, 1 - 0.07 * sq, sway, lift=y)
+        place(c, maddy(t, 1.0), W / 2, FLOOR, 0.85 * back_out(t / 0.7), 1 + 0.06 * sq, 1 - 0.07 * sq, sway, lift=y)
         pill(c, 'Good morning!', 220, 120, NAVY, LIME, pop(t, 0.4))
         pill(c, 'Stretch with me!', 385, 84, NAVY, YELLOW, pop(t, 1.6))
     elif t < 12:                                    # juguetería · Stretch up high!
@@ -177,7 +184,7 @@ def scene(t):
         st = math.sin(2 * math.pi * (lt % (4 * BEAT)) / (4 * BEAT))   # -1 agachada · +1 estirada
         sx = 1 - 0.07 * max(0, st) + 0.06 * max(0, -st)
         sy = 1 + 0.13 * max(0, st) - 0.07 * max(0, -st)
-        place(c, MADDY, W / 2 + 40 * math.sin(lt * 0.8), FLOOR, 0.82, sx, sy,
+        place(c, maddy(t, 0.35), W / 2 + 40 * math.sin(lt * 0.8), FLOOR, 0.82, sx, sy,
               3 * math.sin(2 * math.pi * lt / (8 * BEAT)), lift=55 * max(0, st) ** 2)
         beat = abs(math.sin(math.pi * t / BEAT))
         pill(c, 'Stretch up high!', 210, 118, NAVY, LIME, pop(t, 4.1) * (1 + 0.05 * beat))
@@ -189,7 +196,7 @@ def scene(t):
         lt = t - 12
         bend = 0.5 - 0.5 * math.cos(2 * math.pi * (lt % (2 * BEAT)) / (2 * BEAT))   # 0..1..0
         side = 1 if int(lt / (2 * BEAT)) % 2 == 0 else -1
-        place(c, MADDY, W / 2, FLOOR, 0.84, 1 + 0.10 * bend, 1 - 0.18 * bend, side * 7 * bend)
+        place(c, maddy(t, 0.0), W / 2, FLOOR, 0.84, 1 + 0.10 * bend, 1 - 0.18 * bend, side * 7 * bend)
         beat = abs(math.sin(math.pi * t / BEAT))
         col = [PINK, GREEN, YELLOW, LIME][int(lt / (2 * BEAT)) % 4]
         pill(c, 'Touch your toes!', 210, 118, NAVY, col, pop(t, 12.1) * (1 + 0.05 * beat))
@@ -203,7 +210,7 @@ def scene(t):
         wig = math.sin(2 * math.pi * lt / BEAT)
         fx = W / 2 + 18 * math.sin(4 * math.pi * lt / BEAT) * k
         y, sq = hop(lt, BEAT, 14 * k)
-        place(c, MADDY, fx, fy, s, 1 + 0.04 * sq, 1 - 0.04 * sq, 6 * wig * k, shadow=k < 0.3, lift=y)
+        place(c, maddy(t, 0.6), fx, fy, s, 1 + 0.04 * sq, 1 - 0.04 * sq, 6 * wig * k, shadow=k < 0.3, lift=y)
         pill(c, 'Wiggle your nose!', 200, 116, NAVY, PINK, pop(t, 20.3), rot=4 * wig)
         if t > 24:
             sparkles(c, t, 24.0, 22, 3)
@@ -212,7 +219,7 @@ def scene(t):
         lt = t - 26
         c = background('ciudad', t).convert('RGBA')
         ym, sqm = hop(lt, 2 * BEAT, 40)
-        place(c, MADDY, 310, FLOOR + 10, 0.68, 1 + 0.06 * sqm, 1 - 0.07 * sqm,
+        place(c, maddy(t, 1.0), 310, FLOOR + 10, 0.68, 1 + 0.06 * sqm, 1 - 0.07 * sqm,
               4 * math.sin(2 * math.pi * lt / (2 * BEAT)), lift=ym)
         if lt > 0.35:
             yd, sqd = hop(lt - 0.85 + BEAT, 2 * BEAT, 45) if lt > 0.85 else (0.0, 0.0)

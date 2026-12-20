@@ -36,6 +36,13 @@ def load_cut(path):
 
 CAMILO = load_cut(f'{HERE}/camilo_recorte.png')
 MADDY = load_cut(f'{S01}/maddy_recorte.png')
+import maddy_rig  # noqa: E402
+RIG = maddy_rig.MaddyRig()
+
+
+def maddy(t, amp):
+    """Maddy con el rig: saluda con el brazo (amp 0..1) y parpadea sola."""
+    return RIG.sprite(maddy_rig.wave_at(t) * amp if amp else 0.0, maddy_rig.blink_at(t))
 PAD = 1.10
 BGS = {}
 for n in ('parque', 'cuarto', 'ciudad'):
@@ -233,7 +240,7 @@ def scene(t):
         rain(c, t, 1 - k)
         mx = -300 + (330 + 300) * ease((lt - 0.2) / 1.3)
         ym, sqm = hop(lt, BEAT, 34) if lt < 1.5 else hop(lt, 2 * BEAT, 24)
-        place(c, MADDY, mx, FLOOR, 0.72, 1 + 0.05 * sqm, 1 - 0.06 * sqm, 3 * math.sin(2 * math.pi * lt / (2 * BEAT)), lift=ym)
+        place(c, maddy(t, 1.0), mx, FLOOR, 0.72, 1 + 0.05 * sqm, 1 - 0.06 * sqm, 3 * math.sin(2 * math.pi * lt / (2 * BEAT)), lift=ym)
         happy = ease((lt - 1.0) / 0.6)
         yc, sqc = hop(lt, BEAT, 50 * happy)
         place(c, CAMILO, 790, FLOOR, 0.46, 1 + 0.07 * sqc, (0.95 + 0.05 * happy) - 0.07 * sqc,
@@ -248,7 +255,7 @@ def scene(t):
         lt = t - T_HOME
         c = background('cuarto', t).convert('RGBA')
         ym, sqm = hop(lt, 2 * BEAT, 40)
-        place(c, MADDY, 330, FLOOR, 0.72, 1 + 0.06 * sqm, 1 - 0.07 * sqm, 4 * math.sin(2 * math.pi * lt / (2 * BEAT)), lift=ym)
+        place(c, maddy(t, 0.6), 330, FLOOR, 0.72, 1 + 0.06 * sqm, 1 - 0.07 * sqm, 4 * math.sin(2 * math.pi * lt / (2 * BEAT)), lift=ym)
         yc, sqc = hop(lt + BEAT / 2, BEAT, 60)
         place(c, CAMILO, 790, FLOOR, 0.48, 1 + 0.08 * sqc, 1 - 0.09 * sqc, 6 * math.sin(2 * math.pi * lt / BEAT), lift=yc, flip=True)
         hearts(c, t, T_HOME + 0.3, 560, 1000, 9, 5)
@@ -262,7 +269,7 @@ def scene(t):
         c = background('ciudad', t).convert('RGBA')
         confetti(c, t, T_END + 0.2)
         ym, sqm = hop(lt, 2 * BEAT, 36)
-        place(c, MADDY, 300, FLOOR, 0.66, 1 + 0.06 * sqm, 1 - 0.07 * sqm, 4 * math.sin(2 * math.pi * lt / (2 * BEAT)), lift=ym)
+        place(c, maddy(t, 1.0), 300, FLOOR, 0.66, 1 + 0.06 * sqm, 1 - 0.07 * sqm, 4 * math.sin(2 * math.pi * lt / (2 * BEAT)), lift=ym)
         yc, sqc = hop(lt, BEAT, 55)
         place(c, CAMILO, 780, FLOOR, 0.45, 1 + 0.08 * sqc, 1 - 0.09 * sqc, 6 * math.sin(2 * math.pi * lt / BEAT), lift=yc, flip=True)
         woof(c, t, 28.75, 820, 900, 0.85)
