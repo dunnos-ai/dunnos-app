@@ -23,6 +23,21 @@ Respuestas siempre en español latino y concisas. Los diálogos del cartoon van 
 - En guiones y textos no se habla de "clases": es **práctica y entrenamiento** en inglés.
 - **Formato por defecto: 9:16, 1080×1920, 30 fps, MP4 H.264 + AAC** (Shorts/Reels). Para video largo: 16:9, 1920×1080.
 
+### Prompt DUNNO perfeccionado (aprobado por el usuario, 20 dic 2026)
+
+Con solo "pure white matte skin" y la imagen de Maddy, Nano Banana "humaniza" a los DUNNO. Salen con ojos grandes tipo anime, rubor, brazos y piernas normales, manos chicas, y de rodillas para esconder las piernas. Para que no pase:
+
+1. **Referencias, siempre dos:** la imagen maestra del personaje y la de especie `kids/canal/img/kids6.jpg` (los 6 niños del manual). En Higgsfield la de especie es el media_id `3b6a6015-e4b2-41dc-adcd-f63d38195d5e`. En los paneles, el frame clave va primero y `kids6.jpg` segundo.
+2. **Bloque fijo de anatomía**, pegado tal cual en cada prompt de imagen y de video que tenga un DUNNO:
+
+```
+[Name] is the DUNNO species exactly like the [name] reference and the six DUNNO kids reference: a surreal stylized toy-like 3D character, NOT a realistic or anime child. Pure white #FFFFFF matte skin like white paper with neutral gray shading only, no blush, no pink cheeks. Small simple navy dot eyes with a tiny highlight, simplified nose, small smile. Very short compact torso, VERY LONG thin stilt-like legs (more than half of the total height), unusually long gently curved arms whose hands reach the knees, large hands with five long elongated fingers, big rounded oversized navy shoes. Prioritize DUNNO species anatomy over realism.
+```
+
+3. **Poses que luzcan la silueta:** de pie, inclinado, estirando los brazos, abrazando con los brazos largos. Evita de rodillas o cortado a media pierna. Si se sienta, que sea con las piernas largas cruzadas y bien visibles.
+4. **Cuerpo completo**, con zapatos en cuadro: "full body, shoes visible". Agrega "Full-frame 9:16, no black bars".
+5. **Negativos** (`NEG` en `kids/canal/index.html`): anime eyes, blush, human skin tones, normal human limb ratios, long torso, short legs, short fingers, baby face.
+
 ## 0. Arranque
 
 1. Lee la idea. Si hay videos de referencia, sácales frames (ffmpeg `fps=4,tile=8x8`) y analízalos plano por plano con tiempos. Toma solo el concepto y la estructura, nunca copies a los personajes de la referencia.
