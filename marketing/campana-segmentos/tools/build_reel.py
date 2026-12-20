@@ -9,6 +9,7 @@ import subprocess, sys, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
+ISAAC_K = 1.15  # tamaño de Isaac respecto al corte original (+15 %)
 HERE = os.path.dirname(os.path.abspath(__file__))
 BG = os.path.join(HERE, "bg")
 PL = os.path.join(HERE, "plates"); os.makedirs(PL, exist_ok=True)
@@ -74,6 +75,7 @@ SEGS = [
 segfiles = []
 for i, (t0, t1, photo, s, anchor, zoom, plates) in enumerate(SEGS):
     dur = t1 - t0
+    s = s * ISAAC_K
     iw, ih = int(W * s) // 2 * 2, int(H * s) // 2 * 2
     ix = W - iw + 70 if anchor == "right" else -70
     iy = H - ih + 10
@@ -88,8 +90,8 @@ for i, (t0, t1, photo, s, anchor, zoom, plates) in enumerate(SEGS):
     fc = [
         f"[0]scale={W*2}:{H*2},zoompan=z='1+{zoom}*on/{nfr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},setsar=1[bg]",
         f"[1]fps={FPS}{',tpad=stop_mode=clone:stop_duration=4' if isaac_is_video else ''},scale={iw}:{ih},chromakey=0x00FF00:0.18:0.08,despill=type=green[is]",
-        f"[2]scale=-1:-1[sh]",
-        f"[bg][sh]overlay=x={ix + iw//2 - 350}:y={feet_y - 85}[b1]",
+        f"[2]scale={int(700*ISAAC_K)}:{int(160*ISAAC_K)}[sh]",
+        f"[bg][sh]overlay=x={ix + iw//2 - int(350*ISAAC_K)}:y={feet_y - int(85*ISAAC_K)}[b1]",
         f"[b1][is]overlay=x={ix}:y={iy}:shortest=1[v0]",
     ]
     last = "v0"
