@@ -81,6 +81,7 @@ Flows de ElevenLabs: video 01 `tlROBWYxnmdnw7aSDEKn` · video 02 `3OiY2px9oodft4
 | Reel Isaac · Chihuahua | Isaac sobre verde `3NA6ycMTF5mxjPGPF3Eg` + fotos reales de las sedes | HeyGen `ITglq5RxZMNRvu1136re` (11.9 s) + edición `tools/build_reel.py` | ~2,370 | Listo (13.6 s) |
 
 | 03 Enfermeras · Ciudad de Panamá | `ENFERMERA_DUNNO_V01` nuevo, `82FHfA20YejOiNX7wALx` (gpt-image-2.5, refs. Ale + ingeniero como especie/estilo) · voz Naty toma A `MtRNse9NL7JPTbY4q9mr` 16.2 s | HeyGen Avatar 6 Turbo `7Rjp6OisudZmAzRDHPy3`, 16.0 s · edición Formato v1 `specs/03_enfermera.json` | ~3,520 (voz 272 + escena 675 + HeyGen 2,575) | Listo (19.0 s) |
+| 08 Nuestro curso · Buenos Aires (Keen) | Keen de Drive (asset `dDD3zVzVc9q30TikvA7I`) → escena 1080×1920 con 6 sillas `6MRETrGb2logPzWlE8Dr` · voz Keen v2 toma A `zKI9y7CzTK3x9QsK26ov` 14.6 s | HeyGen Avatar 6 Turbo `M2CAt2sZj0IoSmgZn6Lu`, 14.4 s · edición Formato v1 `specs/08_keen.json` | ~3,210 (escenas 433 + 502 + HeyGen 2,272) | Listo (17.4 s) |
 
 **Técnica "Dunnos en el mundo real":** generar al Dunno sobre verde croma (#00FF00) con su referencia, animarlo con HeyGen
 (conserva el verde), recortarlo con `chromakey` y ponerlo sobre fotos reales. Así el wordmark de Inglés Individual que aparece
