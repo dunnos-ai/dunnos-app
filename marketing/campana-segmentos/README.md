@@ -223,7 +223,7 @@ parte de una de estas referencias** (conectada con `connect_from`), no de un per
 
 | Archivo local | Personaje | Drive ID | Uso sugerido |
 |---|---|---|---|
-| `KEEN_DUNNO_base.jpg` | KEEN — teacher (chongo, top lima, pantalón rosa) | `1PQbje0thK1duvFOWiF66ShKhbyOADqcD` | Conductora de "Nuestro curso", clases |
+| `KEEN_DUNNO_base.jpg` | KEEN — teacher (chongo, top lima, pantalón rosa) · ElevenLabs asset `dDD3zVzVc9q30TikvA7I` | `1PQbje0thK1duvFOWiF66ShKhbyOADqcD` | Conductora de "Nuestro curso", clases |
 | `KEEN_DUNNO_bailando.png` | KEEN — pose dinámica | `1ZpWUpJZcKVqH_x2Ur1t2hnTVaCUoDEmQ` | Cortinillas / celebración |
 | `KEEN_DUNNO_pingpong.png` | KEEN — ping-pong | `1HepH72PxqgHBmKnwOGFy7b7JJZo7N_9o` | "Práctica constante", conversación ida y vuelta |
 | `LORRY_DUNNO_base.jpg` | LORRY — teacher (bigote, chamarra amarilla) | `1lduB7UpNCg7HPdXnsBtZ8agOgMtdUvQx` | Teacher con humor, tips |
