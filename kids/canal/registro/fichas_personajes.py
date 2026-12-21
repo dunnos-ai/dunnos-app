@@ -223,18 +223,19 @@ def portada(c):
         y = para(c, t, 40, y, W - 80) - (6 if t else 8)
 
 
-out = sys.argv[1]
-c = canvas.Canvas(out, pagesize=letter)
-c.setTitle('Dunnos Kids · Fichas de personajes para reserva de derechos')
-portada(c)
-c.showPage()
-for i in range(0, len(P), 2):
-    ficha(c, H - 30, P[i])
-    if i + 1 < len(P):
-        ficha(c, H / 2 - 4, P[i + 1])
-    c.setFont('Helvetica', 7.5)
-    c.setFillColor(GRAY)
-    c.drawCentredString(W / 2, 14, f'Dunnos Kids · Fichas de personajes · {i // 2 + 2}')
+if __name__ == '__main__':
+    out = sys.argv[1]
+    c = canvas.Canvas(out, pagesize=letter)
+    c.setTitle('Dunnos Kids · Fichas de personajes para reserva de derechos')
+    portada(c)
     c.showPage()
-c.save()
-print(out, len(P), 'personajes')
+    for i in range(0, len(P), 2):
+        ficha(c, H - 30, P[i])
+        if i + 1 < len(P):
+            ficha(c, H / 2 - 4, P[i + 1])
+        c.setFont('Helvetica', 7.5)
+        c.setFillColor(GRAY)
+        c.drawCentredString(W / 2, 14, f'Dunnos Kids · Fichas de personajes · {i // 2 + 2}')
+        c.showPage()
+    c.save()
+    print(out, len(P), 'personajes')
