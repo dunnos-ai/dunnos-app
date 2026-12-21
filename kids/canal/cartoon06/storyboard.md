@@ -43,3 +43,7 @@ Shot 5 (8-10s): Bea drops the cookie and Rosendo catches it mid-air with a big h
 Shot 6 (10-12s): Bea sits in the rocking chair with a blanket, chubby Rosendo asleep in her lap with a crumb on his nose; she hugs him with her long arms, golden light, little hearts. Bea says softly: "I love you, Rosendo!"
 Sound: soft snoring, jar pop, zoom and skid, boing boing, crunchy chomp, happy bark, clear warm grandma English voice. No music, no text, no logos.
 ```
+
+## Resultado
+
+Una sola toma de Seedance (job `b7f1e5c6-12c4-4fba-a363-4c97dab6e5be`, 192 créditos): `toma1.mp4`. Versión final con tarjeta de marca: `cookie_rosendo.mp4`.
