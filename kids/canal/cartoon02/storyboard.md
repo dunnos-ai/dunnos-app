@@ -42,3 +42,7 @@ Shot 6 (10.5-12s): closer, Pia sits on the grass and wraps her very long arms ar
 Once Clementina takes Pia's shoe, Pia stays with one shoe until the end.
 Sound: rocket swoosh, happy barks, skid, plush squeak, cartoon boing, clear friendly kid-directed English voice. No music, no text, no logos.
 ```
+
+## Resultado
+
+Se hicieron 2 tomas de Seedance. **El usuario eligió la toma 1** (`fetch_clementina_toma1.mp4`).
