@@ -1,0 +1,446 @@
+{
+"song": "cancion_good_morning_sun.mp3",
+"duration": 120.02,
+"words": [
+{
+"start": 13.8,
+"text": "Good"
+},
+{
+"start": 13.96,
+"text": "morning,"
+},
+{
+"start": 14.34,
+"text": "good"
+},
+{
+"start": 14.5,
+"text": "morning."
+},
+{
+"start": 14.86,
+"text": "The"
+},
+{
+"start": 15.02,
+"text": "sun"
+},
+{
+"start": 15.52,
+"text": "says"
+},
+{
+"start": 16.079,
+"text": "hi."
+},
+{
+"start": 18.26,
+"text": "Open"
+},
+{
+"start": 18.64,
+"text": "your"
+},
+{
+"start": 18.82,
+"text": "eyes"
+},
+{
+"start": 19.18,
+"text": "and"
+},
+{
+"start": 19.36,
+"text": "look"
+},
+{
+"start": 19.86,
+"text": "at"
+},
+{
+"start": 20.1,
+"text": "the"
+},
+{
+"start": 20.3,
+"text": "sky."
+},
+{
+"start": 22.46,
+"text": "Stretch"
+},
+{
+"start": 23.16,
+"text": "up"
+},
+{
+"start": 23.56,
+"text": "high."
+},
+{
+"start": 24.66,
+"text": "Touch"
+},
+{
+"start": 25.22,
+"text": "your"
+},
+{
+"start": 25.7,
+"text": "toes."
+},
+{
+"start": 26.8,
+"text": "Wiggle,"
+},
+{
+"start": 27.32,
+"text": "wiggle,"
+},
+{
+"start": 27.88,
+"text": "wiggle"
+},
+{
+"start": 28.44,
+"text": "your"
+},
+{
+"start": 28.92,
+"text": "nose."
+},
+{
+"start": 39.5,
+"text": "Good"
+},
+{
+"start": 39.66,
+"text": "morning,"
+},
+{
+"start": 40.04,
+"text": "good"
+},
+{
+"start": 40.2,
+"text": "morning."
+},
+{
+"start": 40.6,
+"text": "Hooray,"
+},
+{
+"start": 41.12,
+"text": "hooray."
+},
+{
+"start": 41.88,
+"text": "It"
+},
+{
+"start": 42.42,
+"text": "is"
+},
+{
+"start": 42.66,
+"text": "a"
+},
+{
+"start": 42.84,
+"text": "brand-new"
+},
+{
+"start": 43.42,
+"text": "happy"
+},
+{
+"start": 43.94,
+"text": "day."
+},
+{
+"start": 48.42,
+"text": "Wake"
+},
+{
+"start": 48.82,
+"text": "up,"
+},
+{
+"start": 49.02,
+"text": "Nico."
+},
+{
+"start": 49.58,
+"text": "Wake"
+},
+{
+"start": 50.08,
+"text": "up,"
+},
+{
+"start": 50.34,
+"text": "please."
+},
+{
+"start": 51.34,
+"text": "Sun."
+},
+{
+"start": 52.52,
+"text": "Mommy,"
+},
+{
+"start": 53.54,
+"text": "Daddy,"
+},
+{
+"start": 54.64,
+"text": "Mimi"
+},
+{
+"start": 55.7,
+"text": "too."
+},
+{
+"start": 56.54,
+"text": "Good"
+},
+{
+"start": 56.8,
+"text": "morning,"
+},
+{
+"start": 57.6,
+"text": "good"
+},
+{
+"start": 57.88,
+"text": "morning."
+},
+{
+"start": 58.74,
+"text": "I"
+},
+{
+"start": 58.96,
+"text": "love"
+},
+{
+"start": 60.06,
+"text": "you."
+},
+{
+"start": 61.06,
+"text": "Good"
+},
+{
+"start": 61.34,
+"text": "morning."
+},
+{
+"start": 62.96,
+"text": "Good"
+},
+{
+"start": 63.24,
+"text": "morning."
+},
+{
+"start": 64.0,
+"text": "Hooray,"
+},
+{
+"start": 65.099,
+"text": "hooray."
+},
+{
+"start": 77.38,
+"text": "Your"
+},
+{
+"start": 77.7,
+"text": "turn."
+},
+{
+"start": 78.76,
+"text": "Say"
+},
+{
+"start": 79.56,
+"text": "good"
+},
+{
+"start": 79.76,
+"text": "morning."
+},
+{
+"start": 80.94,
+"text": "Great"
+},
+{
+"start": 81.38,
+"text": "job!"
+},
+{
+"start": 86.76,
+"text": "Stretch"
+},
+{
+"start": 87.44,
+"text": "up"
+},
+{
+"start": 87.84,
+"text": "high."
+},
+{
+"start": 88.94,
+"text": "Touch"
+},
+{
+"start": 89.5,
+"text": "your"
+},
+{
+"start": 89.98,
+"text": "toes."
+},
+{
+"start": 91.12,
+"text": "Wiggle,"
+},
+{
+"start": 92.18,
+"text": "wiggle,"
+},
+{
+"start": 93.24,
+"text": "wiggle"
+},
+{
+"start": 93.78,
+"text": "your"
+},
+{
+"start": 94.28,
+"text": "nose."
+},
+{
+"start": 95.36,
+"text": "Good"
+},
+{
+"start": 95.64,
+"text": "morning."
+},
+{
+"start": 97.24,
+"text": "Good"
+},
+{
+"start": 97.52,
+"text": "morning."
+},
+{
+"start": 97.98,
+"text": "Hooray,"
+},
+{
+"start": 98.3,
+"text": "hooray."
+},
+{
+"start": 99.74,
+"text": "It"
+},
+{
+"start": 100.28,
+"text": "is"
+},
+{
+"start": 100.48,
+"text": "a"
+},
+{
+"start": 100.68,
+"text": "brand-new"
+},
+{
+"start": 101.8,
+"text": "happy"
+},
+{
+"start": 102.88,
+"text": "day."
+},
+{
+"start": 103.92,
+"text": "Good"
+},
+{
+"start": 104.2,
+"text": "morning."
+},
+{
+"start": 105.8,
+"text": "Good"
+},
+{
+"start": 106.08,
+"text": "morning."
+},
+{
+"start": 106.56,
+"text": "Hooray,"
+},
+{
+"start": 106.86,
+"text": "hooray."
+},
+{
+"start": 108.34,
+"text": "It"
+},
+{
+"start": 108.86,
+"text": "is"
+},
+{
+"start": 109.06,
+"text": "a"
+},
+{
+"start": 109.26,
+"text": "brand-new"
+},
+{
+"start": 110.38,
+"text": "happy"
+},
+{
+"start": 111.44,
+"text": "day."
+},
+{
+"start": 111.68,
+"text": "Your"
+},
+{
+"start": 111.98,
+"text": "turn."
+},
+{
+"start": 113.08,
+"text": "Good"
+},
+{
+"start": 113.42,
+"text": "morning,"
+},
+{
+"start": 114.06,
+"text": "sun."
+}
+]
+}
