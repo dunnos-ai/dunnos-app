@@ -43,3 +43,7 @@ Shot 5 (8-10s): high angle from above: both lie on their backs and make snow ang
 Shot 6 (10-12s): Gus sits on the bench under a cozy blanket, Ramoncito curled up in his lap, Gus hugs him with his long arms, warm golden window light, little hearts. Gus says: "You're home, Ramoncito!"
 Sound: teeth chattering, cartoon pop, tiny footsteps in snow, happy barks, soft giggles, clear warm grandpa English voice. No music, no text, no logos.
 ```
+
+## Resultado
+
+Una sola toma de Seedance (job `84ba2cc2-3d41-40a2-9eb4-2d04ef96bcea`, 192 créditos): `toma1.mp4`. Versión final con tarjeta de marca: `brrr_ramoncito.mp4`.
