@@ -103,6 +103,17 @@ Shot N (...): [remate].
 Once [cambio de estado], it stays that way until the end.
 Sound: [SFX], clear friendly kid-directed English voices. No music, no text, no logos.
 ```
+### Movimiento ágil tipo Pixar (pedido del usuario, 21 dic 2026)
+
+El usuario quiere personajes **más ágiles y con más movimiento**. Las tomas lentas, con acciones suaves y una sola acción por clip, se ven "tiesas". Por eso:
+- **Un solo multi-shot de 12 s con cortes rápidos.** Evita varios clips de 8 s con una sola acción cada uno.
+- **Abre el prompt con esto:** `Pixar-style 3D animated slapstick comedy short with fast cuts and very lively, agile, exaggerated cartoon acting: strong anticipation, squash and stretch, overshoot, bouncy follow-through, snappy timing, expressive faces.`
+- **Verbos de acción concretos** en cada plano: bounces, snaps, flops, springs up, spins, plops down, bursts out laughing. Evita verbos neutros como "stands" o "looks".
+- **Que los DUNNO usen sus extremidades largas:** "uses her long limbs for big, bendy, energetic poses". Por ejemplo, brazos que se estiran, giran y abrazan a todos, y saltos con piernas de zancos.
+- **El secundario siempre reacciona:** Camilo, Dunni o quien esté en cuadro.
+- **SFX de cartoon:** boing, swoosh, squeak.
+- **Clips que acompañan una canción** (Shorts musicales): pide coreografía al ritmo ("on the beat") y cámara en movimiento (orbit, push-in).
+
 - Lanza 2–4 tomas del mismo prompt con `generate_video_batch`.
 - Si un job sale `ip_detected`, es un falso positivo: relánzalo una vez.
 - Si no hay créditos, llama `show_plans_and_credits` (intent `auto_refill`) y transmite su respuesta tal cual.
