@@ -44,3 +44,7 @@ Shot 5 (8-10s): Lola stands up on her hind legs and does a perfect graceful piro
 Shot 6 (10-12s): Lulú bends down on her long legs and holds Lola's front paws; they dance together in a circle, laughing, little hearts. Lulú says: "Together is better!" Lola gives a happy bark.
 Sound: whoosh, tiny boing, cartoon bonk, sparkle ding, happy bark, clear friendly kid-directed English voice. No music, no text, no logos.
 ```
+
+## Resultado
+
+Una sola toma de Seedance (job `c1c428c7-1315-428c-9533-cfc7608ad891`, 192 créditos): `toma1.mp4`. Versión final con tarjeta de marca: `spin_lola.mp4`.
