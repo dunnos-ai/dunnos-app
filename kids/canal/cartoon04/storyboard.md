@@ -43,3 +43,7 @@ Shot 5 (8-10s): reveal: Mago is sitting on top of Lorry's head wearing his top h
 Shot 6 (10-12s): Lorry kneels and wraps his very long arms around Mago in a big hug; Mago licks his cheek, sparkles and hearts. Lorry says: "I choose you, Mago!"
 Sound: magic sparkle, boing, whoosh, poof, happy barks, clear friendly kid-directed English voice. No music, no text, no logos.
 ```
+
+## Resultado
+
+Una sola toma de Seedance (job `415bca26-5b00-42c7-93bc-bb4ed87d67ef`, 192 créditos): `toma1.mp4`. Versión final con tarjeta de marca: `abracadabra_mago.mp4`.
