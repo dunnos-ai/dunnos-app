@@ -33,13 +33,19 @@ logo = endcard._logo('logo_dunnos_kids', 300)
 sh = Image.new('RGBA', (logo.width + 40, logo.height + 40), (0, 0, 0, 0))
 sh.paste((7, 42, 119, 200), (20, 20), logo.split()[3]); sh = sh.filter(ImageFilter.GaussianBlur(8))
 im.alpha_composite(sh, (18, 14)); im.alpha_composite(logo, (38, 34))
-# título
+# EP.1 bajo el logo
 d = ImageDraw.Draw(im)
-f1, f2 = ImageFont.truetype(F, 118), ImageFont.truetype(F, 150)
-d.text((W // 2, 520), 'GOOD MORNING,', font=f1, fill=WHITE, anchor='mm', stroke_width=12, stroke_fill=NAVY)
-d.text((W // 2 - 40, 640), 'SUN!', font=f2, fill=YELLOW, anchor='mm', stroke_width=14, stroke_fill=NAVY)
-# sello EP01 / English
-b = (W // 2 + 150, 600, W // 2 + 420, 680)
-d.rounded_rectangle(b, radius=40, fill=LIME, outline=NAVY, width=6)
-d.text(((b[0] + b[2]) // 2, 642), 'in English!', font=ImageFont.truetype(F, 46), fill=NAVY, anchor='mm')
+d.rounded_rectangle((44, 118, 190, 178), radius=30, fill=PINK, outline=WHITE, width=5)
+d.text((117, 150), 'EP.1', font=ImageFont.truetype(F, 44), fill=WHITE, anchor='mm')
+# título en español + subtítulo en inglés
+f1, f2 = ImageFont.truetype(F, 112), ImageFont.truetype(F, 150)
+d.text((560, 515), '¡BUENOS DÍAS,', font=f1, fill=WHITE, anchor='mm', stroke_width=12, stroke_fill=NAVY)
+d.text((420, 640), 'SOL!', font=f2, fill=YELLOW, anchor='mm', stroke_width=14, stroke_fill=NAVY)
+fp = ImageFont.truetype(F, 38)
+bx = (590, 606, 590 + int(d.textlength('Good morning, sun!', font=fp)) + 56, 676)
+d.rounded_rectangle(bx, radius=35, fill=LIME, outline=NAVY, width=6)
+d.text(((bx[0] + bx[2]) // 2, 643), 'Good morning, sun!', font=fp, fill=NAVY, anchor='mm')
+# logo Inglés Individual, esquina inferior derecha
+ii = endcard._logo('logo_ingles_individual', 250)
+im.alpha_composite(ii, (W - ii.width - 28, H - ii.height - 26))
 im.convert('RGB').save(sys.argv[1], quality=92)
