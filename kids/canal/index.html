@@ -236,7 +236,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const FMTS=[
- {t:'Episodio',big:'2–3 min',shape:[[64,96]],c:'var(--navy)',l:['Una canción, un tema (EP01, EP02…)','16:9 · 1920×1080','Se publica cada martes']},
+ {t:'Episodio',big:'~5 min',shape:[[64,96]],c:'var(--navy)',l:['Historia + canción + práctica, un tema (EP01, EP02…)','16:9 · 1920×1080','Se publica cada martes']},
  {t:'Recopilación',big:'20–45 min',shape:[[40,96],[40,96],[40,96],[40,96]],c:'var(--pink)',l:['Junta de 8 a 15 episodios','Pensada para la tele de la sala','Una al mes, con capítulos']},
  {t:'Short / Reel',big:'15–45 s',shape:[[54,96]],c:'var(--lime)',l:['Vertical 9:16 · 1080×1920','Coro o momento del episodio','Seis por semana']}
 ];

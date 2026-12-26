@@ -1,6 +1,6 @@
 # EP.2 · ¡Hola! ¿Cómo te llamas? — Hello, What's Your Name? 👋
 
-**Duración:** ~5:00 · **Formato:** 16:9 1920×1080, 30 fps · **Estilo:** cine animado tipo Pixar (cuerpo DUNNO 100 %, rostro +20 %, mundo Pixar)
+**Duración:** ~5:00 (formato nuevo de episodio: historia + canción + práctica; la canción dura ~2:00) · **Formato:** 16:9 1920×1080, 30 fps · **Estilo:** cine animado tipo Pixar (cuerpo DUNNO 100 %, rostro +20 %, mundo Pixar)
 **Lugar:** la sala de práctica del Dunnos Kids Club, al amanecer → mañana luminosa
 **Elenco:** Keen (guía) · Stella + Lili (peluche) · Ritter + Bobi (peluche) · Dunni · Rosita (pajarita libre)
 **Historia en una línea:** Hoy es *Hello Day* en el Kids Club: todos se presentan con su nombre, pero Ritter está tan nervioso que dice el nombre de su peluche… y aprende que equivocarse está bien y se vale intentarlo otra vez.
@@ -79,14 +79,17 @@ Los íconos se generan una vez en 3D estilo Pixar (Nano Banana) y se animan en e
 2. **¡Hola, soy Stella!** — entrada bailando (toma C) + coro
 3. **How old are you?** — pastel y números (toma F) + práctica
 4. **Pop the balloons!** — globos 1-2-3 (toma G)
-5. **Bye-bye, Rosita!** — coro final y Rosita volando libre (toma H)
+5. **Repeat after Stella** — Stella dice cada frase y deja pausa para repetir (toma C + práctica)
+6. **Bye-bye, Rosita!** — coro final y Rosita volando libre (toma H)
+
+Los tres Shorts del plan maestro (biblia, Temporada 1): *My name is…* (= Oops, Bobi!), *How old are you?* y *Repeat after Stella*.
 
 ## Créditos estimados
 
 | Paso | Herramienta | Créditos |
 |---|---|---|
 | Storyboard (fondo + 8 paneles + íconos) | Higgsfield Nano Banana | ~16 |
-| 8 tomas de 12 s | Higgsfield Seedance 2.5 | 1,536 |
+| 8 tomas de 12 s (referencias: panel + kids6 + personajes) | Higgsfield Seedance 2.5 | 1,536 |
 | Canción ~2:00 | ElevenLabs Music | ~825 |
 | Voces (~12 líneas) | ElevenLabs voz | ~300–500 |
 | Montaje, VFX, karaoke, práctica, 5 Reels | Local | 0 |

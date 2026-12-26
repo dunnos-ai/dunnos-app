@@ -1,0 +1,648 @@
+{
+"words": [
+{
+"text": "Hello,",
+"start": 10.22
+},
+{
+"text": "hello.",
+"start": 11.26
+},
+{
+"text": "How",
+"start": 12.36
+},
+{
+"text": "are",
+"start": 12.92
+},
+{
+"text": "you?",
+"start": 13.5
+},
+{
+"text": "I",
+"start": 14.62
+},
+{
+"text": "am",
+"start": 15.1
+},
+{
+"text": "Stella.",
+"start": 15.52
+},
+{
+"text": "Who",
+"start": 16.64
+},
+{
+"text": "are",
+"start": 17.24
+},
+{
+"text": "you?",
+"start": 17.8
+},
+{
+"text": "Wave",
+"start": 18.78
+},
+{
+"text": "your",
+"start": 19.36
+},
+{
+"text": "hand",
+"start": 19.84
+},
+{
+"text": "and",
+"start": 20.46
+},
+{
+"text": "say",
+"start": 20.9
+},
+{
+"text": "hello.",
+"start": 21.46
+},
+{
+"text": "Hello,",
+"start": 23.04
+},
+{
+"text": "hello.",
+"start": 24.12
+},
+{
+"text": "Here",
+"start": 25.22
+},
+{
+"text": "we",
+"start": 25.78
+},
+{
+"text": "go!",
+"start": 26.28
+},
+{
+"text": "What's",
+"start": 35.92
+},
+{
+"text": "your",
+"start": 36.48
+},
+{
+"text": "name?",
+"start": 36.96
+},
+{
+"text": "What's",
+"start": 38.08
+},
+{
+"text": "your",
+"start": 38.62
+},
+{
+"text": "name?",
+"start": 39.14
+},
+{
+"text": "Tell",
+"start": 40.18
+},
+{
+"text": "me,",
+"start": 40.76
+},
+{
+"text": "tell",
+"start": 41.26
+},
+{
+"text": "me,",
+"start": 41.84
+},
+{
+"text": "what's",
+"start": 42.32
+},
+{
+"text": "your",
+"start": 42.9
+},
+{
+"text": "name?",
+"start": 43.4
+},
+{
+"text": "My",
+"start": 44.5
+},
+{
+"text": "name",
+"start": 45.02
+},
+{
+"text": "is",
+"start": 45.32
+},
+{
+"text": "Stella!",
+"start": 45.52
+},
+{
+"text": "My",
+"start": 46.64
+},
+{
+"text": "name",
+"start": 47.18
+},
+{
+"text": "is",
+"start": 47.48
+},
+{
+"text": "Ritter!",
+"start": 47.7
+},
+{
+"text": "Nice",
+"start": 48.78
+},
+{
+"text": "to",
+"start": 49.34
+},
+{
+"text": "meet",
+"start": 49.82
+},
+{
+"text": "you,",
+"start": 50.3
+},
+{
+"text": "nice",
+"start": 50.86
+},
+{
+"text": "to",
+"start": 51.25
+},
+{
+"text": "meet",
+"start": 51.65
+},
+{
+"text": "you!",
+"start": 52.05
+},
+{
+"text": "Hello,",
+"start": 53.02
+},
+{
+"text": "hello,",
+"start": 53.74
+},
+{
+"text": "my",
+"start": 54.78
+},
+{
+"text": "name",
+"start": 54.98
+},
+{
+"text": "is...",
+"start": 55.26
+},
+{
+"text": "Bobi!",
+"start": 56.02
+},
+{
+"text": "Oops!",
+"start": 57.38
+},
+{
+"text": "That's",
+"start": 58.38
+},
+{
+"text": "my",
+"start": 58.6
+},
+{
+"text": "teddy!",
+"start": 58.84
+},
+{
+"text": "Let",
+"start": 59.92
+},
+{
+"text": "me",
+"start": 60.12
+},
+{
+"text": "try",
+"start": 60.28
+},
+{
+"text": "again!",
+"start": 60.54
+},
+{
+"text": "Hello,",
+"start": 61.34
+},
+{
+"text": "hello,",
+"start": 62.18
+},
+{
+"text": "my",
+"start": 62.98
+},
+{
+"text": "name",
+"start": 63.26
+},
+{
+"text": "is",
+"start": 63.56
+},
+{
+"text": "Ritter!",
+"start": 63.78
+},
+{
+"text": "Yes,",
+"start": 65.94
+},
+{
+"text": "you",
+"start": 66.48
+},
+{
+"text": "did",
+"start": 66.98
+},
+{
+"text": "it!",
+"start": 67.28
+},
+{
+"text": "Try",
+"start": 67.48
+},
+{
+"text": "again",
+"start": 67.9
+},
+{
+"text": "and",
+"start": 68.68
+},
+{
+"text": "win!",
+"start": 69.14
+},
+{
+"text": "What's",
+"start": 78.8
+},
+{
+"text": "your",
+"start": 79.34
+},
+{
+"text": "name?",
+"start": 79.82
+},
+{
+"text": "What's",
+"start": 80.92
+},
+{
+"text": "your",
+"start": 81.48
+},
+{
+"text": "name?",
+"start": 82.0
+},
+{
+"text": "Tell",
+"start": 83.04
+},
+{
+"text": "me,",
+"start": 83.62
+},
+{
+"text": "tell",
+"start": 84.12
+},
+{
+"text": "me,",
+"start": 84.7
+},
+{
+"text": "what's",
+"start": 85.18
+},
+{
+"text": "your",
+"start": 85.76
+},
+{
+"text": "name?",
+"start": 86.26
+},
+{
+"text": "My",
+"start": 87.36
+},
+{
+"text": "name",
+"start": 87.9
+},
+{
+"text": "is",
+"start": 88.2
+},
+{
+"text": "Stella!",
+"start": 88.38
+},
+{
+"text": "My",
+"start": 89.5
+},
+{
+"text": "name",
+"start": 90.04
+},
+{
+"text": "is",
+"start": 90.36
+},
+{
+"text": "Ritter!",
+"start": 90.56
+},
+{
+"text": "Nice",
+"start": 91.64
+},
+{
+"text": "to",
+"start": 92.2
+},
+{
+"text": "meet",
+"start": 92.68
+},
+{
+"text": "you,",
+"start": 93.02
+},
+{
+"text": "nice",
+"start": 93.7
+},
+{
+"text": "to",
+"start": 94.1
+},
+{
+"text": "meet",
+"start": 94.5
+},
+{
+"text": "you!",
+"start": 94.9
+},
+{
+"text": "How",
+"start": 95.64
+},
+{
+"text": "old",
+"start": 95.96
+},
+{
+"text": "are",
+"start": 96.56
+},
+{
+"text": "you?",
+"start": 97.06
+},
+{
+"text": "I",
+"start": 97.66
+},
+{
+"text": "am",
+"start": 97.76
+},
+{
+"text": "five!",
+"start": 98.06
+},
+{
+"text": "How",
+"start": 99.94
+},
+{
+"text": "old",
+"start": 100.24
+},
+{
+"text": "are",
+"start": 100.82
+},
+{
+"text": "you?",
+"start": 101.26
+},
+{
+"text": "I",
+"start": 101.88
+},
+{
+"text": "am",
+"start": 102.04
+},
+{
+"text": "six!",
+"start": 102.3
+},
+{
+"text": "Hold",
+"start": 104.46
+},
+{
+"text": "up",
+"start": 105.12
+},
+{
+"text": "your",
+"start": 105.3
+},
+{
+"text": "fingers,",
+"start": 105.52
+},
+{
+"text": "one,",
+"start": 106.68
+},
+{
+"text": "two,",
+"start": 107.12
+},
+{
+"text": "three!",
+"start": 107.62
+},
+{
+"text": "Count",
+"start": 108.74
+},
+{
+"text": "them,",
+"start": 109.32
+},
+{
+"text": "count",
+"start": 109.82
+},
+{
+"text": "them,",
+"start": 110.18
+},
+{
+"text": "count",
+"start": 110.88
+},
+{
+"text": "with",
+"start": 111.4
+},
+{
+"text": "me!",
+"start": 111.9
+},
+{
+"text": "What's",
+"start": 113.04
+},
+{
+"text": "your",
+"start": 113.36
+},
+{
+"text": "name?",
+"start": 113.62
+},
+{
+"text": "What's",
+"start": 114.1
+},
+{
+"text": "your",
+"start": 114.42
+},
+{
+"text": "name?",
+"start": 114.68
+},
+{
+"text": "Tell",
+"start": 115.18
+},
+{
+"text": "me,",
+"start": 115.5
+},
+{
+"text": "tell",
+"start": 115.74
+},
+{
+"text": "me,",
+"start": 116.04
+},
+{
+"text": "what's",
+"start": 116.26
+},
+{
+"text": "your",
+"start": 116.56
+},
+{
+"text": "name?",
+"start": 116.82
+},
+{
+"text": "My",
+"start": 117.2
+},
+{
+"text": "name",
+"start": 117.36
+},
+{
+"text": "is",
+"start": 117.64
+},
+{
+"text": "Stella!",
+"start": 117.82
+},
+{
+"text": "My",
+"start": 118.28
+},
+{
+"text": "name",
+"start": 118.44
+},
+{
+"text": "is",
+"start": 118.76
+},
+{
+"text": "Ritter!",
+"start": 118.94
+},
+{
+"text": "Nice",
+"start": 119.48
+},
+{
+"text": "to",
+"start": 119.78
+},
+{
+"text": "meet",
+"start": 120.0
+},
+{
+"text": "you!",
+"start": 120.28
+}
+]
+}
