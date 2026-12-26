@@ -47,7 +47,7 @@ dunnos kids, abecedario en inglés, abc song, abc en inglés para niños, alphab
 
 **Ajustes:** Contenido creado para niños = Sí · Idioma del video: inglés · Idioma de título y descripción: español · Categoría: Educación · Lista: Dunnos Kids · Temporada 1 · Contenido alterado o sintético = Sí (animación hecha con IA).
 
-**Miniatura:** pendiente (`thumbnail_ep03.jpg`, con "EP.3", título en español y logo de Inglés Individual abajo a la derecha).
+**Miniatura:** `thumbnail_ep03.jpg` (1280×720).
 
 ---
 
